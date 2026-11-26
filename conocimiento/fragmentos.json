@@ -1,0 +1,1006 @@
+{
+ "fragmentos": [
+  {
+   "fuente": "El agua de la alta montaña",
+   "titulo": "De dónde viene el agua de los ríos de la montaña",
+   "texto": "El agua de los ríos que nacen en el parque viene de varias fuentes a la vez. La precipitación (la lluvia, la llovizna y la niebla que atrapan las plantas) es la entrada principal de agua. Una parte se guarda como hielo en los glaciares, otra queda retenida en los suelos, musgos, turberas y lagunas del páramo, y otra se infiltra en la roca y forma aguas subterráneas que salen en nacimientos y manantiales. El caudal de un río es la suma de todo eso.",
+   "id": 0
+  },
+  {
+   "fuente": "El agua de la alta montaña",
+   "titulo": "Diferencias entre precipitación, glaciar, aguas subterráneas y regulación hídrica",
+   "texto": "La precipitación es el agua que cae o se condensa desde la atmósfera: es la fuente. El almacenamiento glaciar es agua guardada como hielo durante muchos años, que se derrite poco a poco y aporta agua sobre todo en épocas secas. Las aguas subterráneas son el agua que se infiltra y se mueve lentamente dentro del suelo y la roca, y alimentan los nacimientos aun cuando no llueve. La regulación hídrica es la capacidad del ecosistema (páramo, bosque, glaciar y suelo) de guardar el agua cuando sobra y soltarla de forma constante cuando falta.",
+   "id": 1
+  },
+  {
+   "fuente": "El agua de la alta montaña",
+   "titulo": "Qué cambia cuando un glaciar retrocede",
+   "texto": "Cuando un glaciar se reduce, al principio puede haber incluso más agua de deshielo, pero después ese aporte disminuye y los ríos que dependían de él llevan menos agua en las épocas secas y su caudal se vuelve más variable entre temporadas. También cambian el paisaje, la temperatura del agua y los lugares donde viven algunas plantas y animales.",
+   "id": 2
+  },
+  {
+   "fuente": "El agua de la alta montaña",
+   "titulo": "Por qué los ríos no se secan solo porque desaparezca el glaciar",
+   "texto": "En los nevados de Colombia la mayor parte del agua de los ríos viene de la lluvia, la niebla, el páramo y las aguas subterráneas, no del hielo. Por eso sería incorrecto afirmar que la desaparición de los glaciares significa que todos los ríos de la región se quedarán sin agua: muchos ríos nacen en páramos sin glaciar y siguen corriendo. Lo que sí se pierde es una reserva que ayudaba a regular el caudal en los meses secos. Por eso, conservar el páramo y los bosques, que también regulan el agua, se vuelve todavía más importante.",
+   "id": 3
+  },
+  {
+   "fuente": "Conservación, turismo y restauración",
+   "titulo": "Turismo que deja ingresos sin dañar los senderos",
+   "texto": "La actividad turística de naturaleza puede generar ingresos importantes para las comunidades campesinas vecinas del parque, pero el paso de muchas personas produce un deterioro progresivo de los senderos de páramo: compacta el suelo, los ensancha y abre caminos nuevos. Una estrategia para reducir el impacto ambiental sin eliminar la actividad económica combina varias medidas: cupos diarios según lo que el sendero aguanta, grupos pequeños con guías locales capacitados, rotar o cerrar por temporadas los tramos más dañados para que se recuperen, construir drenajes, escalones o pasarelas en las zonas más húmedas, cobrar una tarifa que financie el mantenimiento y la restauración, y monitorear el estado del sendero para ajustar las reglas. Así la comunidad sigue recibiendo ingresos y además tiene razones para cuidar el páramo.",
+   "id": 4
+  },
+  {
+   "fuente": "Conservación, turismo y restauración",
+   "titulo": "Restaurar con plantas de la misma zona",
+   "texto": "Para recuperar un terreno degradado dentro del parque no basta con que una planta sea nativa de Colombia: debe ser nativa de ese mismo lugar. Las plantas de una región tienen una procedencia genética propia, adaptada al clima, al suelo y a los polinizadores de allí. Traer una especie o una variedad de otra región puede alterar la composición natural del ecosistema, competir con las especies locales, volverse invasora o mezclarse con ellas (los frailejones, por ejemplo, pueden formar híbridos) y cambiar su genética. Por eso la restauración usa semillas y plantas de la misma zona, criadas en viveros locales, aunque tarde más.",
+   "id": 5
+  },
+  {
+   "fuente": "Conservación, turismo y restauración",
+   "titulo": "Por qué la restauración del páramo es lenta",
+   "texto": "En el páramo, recuperar rápido un terreno casi nunca es posible ni recomendable. Muchas veces lo más efectivo es quitar la causa del daño (el ganado, las quemas, el pisoteo, las plantas invasoras) y proteger el área para que se recupere sola, ayudándola con plantas nativas del lugar donde haga falta. Es un proceso de años o décadas, porque las plantas del páramo crecen muy despacio.",
+   "id": 6
+  },
+  {
+   "fuente": "Conservación, turismo y restauración",
+   "titulo": "Animales silvestres que comen basura",
+   "texto": "Cuando un animal silvestre se alimenta de restos de comida dejados por turistas, retirar esos residuos es necesario, pero no suficiente. El animal ya aprendió a asociar a las personas y los sitios de descanso con comida: puede volver una y otra vez, perder el miedo, acercarse a carreteras y a personas, volverse agresivo o enfermarse por comer cosas que no son su alimento. Además, la basura atrae a otros animales, como perros, que contagian enfermedades. Para solucionarlo también hace falta que todos los visitantes se lleven su basura, que nadie alimente a los animales, educar a los turistas y a los guías, y que los guardaparques vigilen y reporten los animales acostumbrados a la comida humana.",
+   "id": 7
+  },
+  {
+   "fuente": "Decisiones en grupo ante una emergencia",
+   "titulo": "La salud va antes que llegar al destino",
+   "texto": "En la montaña la prioridad siempre es la salud y la seguridad de las personas, no llegar a la cima ni al destino planeado. Si alguien del grupo tiene síntomas, el grupo se detiene, la persona no se queda sola y se decide con base en las señales de alarma, no en el cansancio ni en las ganas de seguir. Esta app no reemplaza a los guardaparques, a los guías ni a los equipos de rescate: ayuda a reconocer señales y recuerda qué hacer mientras llega la ayuda. Para revisar síntomas, usa \"Dime qué sientes\".",
+   "id": 8
+  },
+  {
+   "fuente": "Decisiones en grupo ante una emergencia",
+   "titulo": "Si alguien tiene mal de altura y el grupo quiere seguir",
+   "texto": "El dolor de cabeza con náuseas a gran altura no es \"normal por el esfuerzo\": puede ser mal agudo de montaña. Si además la persona pierde el equilibrio, no puede caminar en línea recta, está confundida o muy somnolienta, son señales de alarma de una forma grave: hay que dejar de subir y bajar de inmediato, acompañada por al menos otra persona, y llamar al 123. Nadie debe continuar el ascenso dejándola atrás ni dejarla bajar sola. Si los síntomas son leves, el grupo se detiene, la persona descansa, toma agua y se abriga, y si no mejora en unos 30 minutos o empeora, se baja.",
+   "id": 9
+  },
+  {
+   "fuente": "Decisiones en grupo ante una emergencia",
+   "titulo": "Hipotermia cuando se acerca la noche",
+   "texto": "Si alguien tiembla mucho, está muy frío, torpe o confundido, la prioridad cambia: atender a esa persona es más importante que llegar antes de que oscurezca. Busquen un lugar protegido del viento y la lluvia, cámbienle la ropa mojada por ropa seca, aíslenla del suelo, cúbranle la cabeza, el cuello y las manos, y dénle bebidas tibias y algo dulce solo si está despierta y puede tragar. No le froten la piel ni le den alcohol. Si deja de temblar, se confunde o se pone muy torpe, es una emergencia: llamen al 123. El grupo debe permanecer junto y, si hace falta, regresar por el camino conocido en vez de seguir.",
+   "id": 10
+  },
+  {
+   "fuente": "Decisiones en grupo ante una emergencia",
+   "titulo": "Si estás perdido, llueve, tienes poca batería y no hay señal",
+   "texto": "Detente: caminar sin saber hacia dónde aumenta el riesgo de caer o de alejarte más. Busca un lugar protegido del viento y la lluvia, abrígate y ponte la ropa impermeable antes de mojarte. Ahorra batería: baja el brillo, activa el modo avión y prende el teléfono solo para revisar la app o intentar una llamada. Intenta llamar al 123 desde un punto alto y despejado: una llamada de emergencia a veces entra por la red de otro operador. Quédate cerca del sendero si lo ves, usa ropa de color visible o un silbato para que te encuentren, y regresa solo si reconoces el camino con certeza. Si registraste tu visita y tu hora de regreso, los guardaparques sabrán dónde buscarte.",
+   "id": 11
+  },
+  {
+   "fuente": "Decisiones en grupo ante una emergencia",
+   "titulo": "Qué información priorizar en una emergencia",
+   "texto": "Primero, si hay señales de alarma: confusión, pérdida del equilibrio, falta de aire en reposo, labios morados, alguien que deja de temblar o que no responde. Segundo, las condiciones que pueden empeorar rápido: la lluvia, el frío, la niebla y la llegada de la noche. Tercero, los recursos del grupo: ropa seca, agua, comida, linterna y la batería de los teléfonos. Con eso se decide entre detenerse, regresar o pedir ayuda. Las decisiones médicas las toman los equipos de salud y rescate; la app no da diagnósticos.",
+   "id": 12
+  },
+  {
+   "fuente": "Otros animales del páramo y cómo observar fauna",
+   "titulo": "Ranas del páramo",
+   "texto": "En el páramo y el bosque altoandino viven ranas pequeñas adaptadas al frío. Muchas, como las del grupo Pristimantis, no pasan por la etapa de renacuajo: ponen los huevos en el musgo o en la hojarasca húmeda y de ellos salen ranitas ya formadas. Los anfibios son muy sensibles a la contaminación, al cambio climático y a enfermedades como el hongo quitridio; si desaparecen, es una señal de alarma. No las toques: el aceite y el bloqueador de las manos les hacen daño.",
+   "id": 13
+  },
+  {
+   "fuente": "Otros animales del páramo y cómo observar fauna",
+   "titulo": "Lagartijas y serpientes",
+   "texto": "A esta altura hay pocos reptiles por el frío. Las lagartijas que viven aquí suelen asolearse sobre las rocas en las mañanas para calentarse. Las serpientes son escasas en el páramo. No las molestes ni intentes atraparlas.",
+   "id": 14
+  },
+  {
+   "fuente": "Otros animales del páramo y cómo observar fauna",
+   "titulo": "Insectos y polinizadores",
+   "texto": "Los insectos son la base de la vida del páramo: abejorros, moscas, escarabajos y mariposas polinizan las flores de frailejones y otras plantas, y son alimento de aves como el caracara y de muchas otras especies. Los abejorros de páramo, grandes y peludos, pueden volar con temperaturas bajas gracias a que calientan sus músculos antes de despegar.",
+   "id": 15
+  },
+  {
+   "fuente": "Otros animales del páramo y cómo observar fauna",
+   "titulo": "Animales de las lagunas y ríos",
+   "texto": "En las lagunas y quebradas viven larvas de insectos, pequeños crustáceos y otros organismos que solo aguantan aguas limpias y frías; por eso sirven para medir la calidad del agua. Las truchas que hay en algunos ríos y lagunas de los Andes fueron traídas por las personas y compiten con la fauna nativa.",
+   "id": 16
+  },
+  {
+   "fuente": "Otros animales del páramo y cómo observar fauna",
+   "titulo": "Por qué la fauna del páramo es especial",
+   "texto": "Muchos animales del páramo solo viven en los Andes del norte, y algunos, como el periquito de los nevados y el chivito de los nevados, solo viven en la Cordillera Central de Colombia. Están adaptados a noches de heladas, sol intenso y poco oxígeno: pelajes densos, plumas abundantes, cuerpos que ahorran energía. Por eso son muy sensibles a cambios en su hábitat.",
+   "id": 17
+  },
+  {
+   "fuente": "Otros animales del páramo y cómo observar fauna",
+   "titulo": "Cómo observar fauna sin molestarla",
+   "texto": "Las mejores horas son temprano en la mañana y al final de la tarde. Camina despacio y en silencio, usa binoculares o el zoom de la cámara en vez de acercarte, y no uses flash. No reproduzcas cantos grabados para atraer aves: las estresa y las aleja de sus nidos. No alimentes ni persigas a ningún animal, y mantente en el sendero.",
+   "id": 18
+  },
+  {
+   "fuente": "Otros animales del páramo y cómo observar fauna",
+   "titulo": "Reportar avistamientos",
+   "texto": "Si ves un cóndor, un oso andino, una danta, un periquito de los nevados, un chivito de los nevados u otro animal raro, anota el lugar y la hora y cuéntaselo a un guardaparques: esos registros ayudan a monitorear las especies amenazadas. Si encuentras un animal herido, no lo toques ni lo muevas: avisa al guardaparques.",
+   "id": 19
+  },
+  {
+   "fuente": "Otros animales del páramo y cómo observar fauna",
+   "titulo": "Animales domésticos",
+   "texto": "Los perros y otras mascotas pueden perseguir, herir o contagiar enfermedades a la fauna silvestre, y su olor espanta a muchos animales. Confirma con el parque si se permite su ingreso; en la mayoría de áreas protegidas no se permite.",
+   "id": 20
+  },
+  {
+   "fuente": "Aves del Parque Los Nevados",
+   "titulo": "Cóndor andino",
+   "texto": "El cóndor andino (Vultur gryphus) es una de las aves voladoras más grandes del mundo: con las alas abiertas puede medir más de tres metros. Es negro, con grandes manchas blancas en las alas, un collar de plumas blancas en el cuello y la cabeza sin plumas. Los machos tienen una cresta carnosa sobre el pico. Aparece en el escudo de Colombia como símbolo nacional. Es Vulnerable según la UICN y muy escaso en Colombia.",
+   "id": 21
+  },
+  {
+   "fuente": "Aves del Parque Los Nevados",
+   "titulo": "Alimentación y vuelo del cóndor",
+   "texto": "El cóndor es carroñero: se alimenta de animales muertos y así ayuda a limpiar el ecosistema y a evitar enfermedades. Casi no bate las alas: planea aprovechando las corrientes de aire caliente y el viento de las montañas, recorriendo grandes distancias. Se reproduce muy despacio (una cría cada uno o dos años) y puede vivir varias décadas. Por eso el envenenamiento y la cacería lo afectan tanto. En Colombia ha habido programas para reintroducirlo en los Andes, incluida la región de Los Nevados.",
+   "id": 22
+  },
+  {
+   "fuente": "Aves del Parque Los Nevados",
+   "titulo": "Cómo distinguir el cóndor del águila y del gallinazo",
+   "texto": "El cóndor es mucho más grande, planea con las alas muy abiertas y con las plumas de las puntas separadas como dedos, y muestra manchas blancas en la parte de arriba de las alas. El águila paramuna es más pequeña, tiene el vientre blanco y una cola corta en forma de cuña. Los gallinazos son más pequeños, todos negros o con la cabeza roja, y no tienen el collar blanco. Si ves un cóndor, repórtalo a un guardaparques.",
+   "id": 23
+  },
+  {
+   "fuente": "Aves del Parque Los Nevados",
+   "titulo": "Águila paramuna",
+   "texto": "El águila paramuna o águila mora (Geranoaetus melanoleucus) es una rapaz grande con el dorso y el pecho gris oscuro, el vientre blanco y la cola corta en forma de cuña. Caza conejos, roedores y otros animales del páramo planeando con el viento, a veces quedándose casi quieta en el aire. Los jóvenes son cafés y moteados, distintos a los adultos. Obsérvala de lejos y no te acerques a los nidos.",
+   "id": 24
+  },
+  {
+   "fuente": "Aves del Parque Los Nevados",
+   "titulo": "Caracara paramuno o curiquingue",
+   "texto": "El caracara paramuno o curiquingue (Phalcoboenus carunculatus) es una rapaz mediana negra con el pecho rayado de blanco, la cara desnuda roja o anaranjada y las patas amarillas. A diferencia de otras rapaces, pasa mucho tiempo caminando en el suelo, buscando insectos, gusanos y otros alimentos entre los pajonales, a menudo en parejas o en grupos. Es curioso y puede acercarse a las personas: no le ofrezcas comida.",
+   "id": 25
+  },
+  {
+   "fuente": "Aves del Parque Los Nevados",
+   "titulo": "Periquito de los nevados",
+   "texto": "El periquito de los nevados (Bolborhynchus ferrugineifrons) es un loro pequeño de color verde con una franja rojiza en la frente, junto al pico. Solo vive en Colombia, en los páramos de la Cordillera Central, y es Vulnerable según la UICN. Anda en grupos, se alimenta de semillas y flores, y depende de los frailejones y del páramo bien conservado. Es difícil de ver porque su color verde se confunde con la vegetación. No te acerques a sus nidos ni hagas ruido cerca de los grupos.",
+   "id": 26
+  },
+  {
+   "fuente": "Aves del Parque Los Nevados",
+   "titulo": "Chivito de los nevados",
+   "texto": "El chivito de los nevados (Oxypogon stuebelii) es un colibrí de pico corto. El macho tiene una cresta y una barbita blanca de plumas bajo el pico, que recuerda la barba de un chivo; de ahí su nombre. Solo vive en el Parque Los Nevados y sus alrededores, y está amenazado. Vive a gran altura, en el páramo y el superpáramo, y se posa con frecuencia en los frailejones, de cuyas flores toma néctar; también come pequeños insectos. Obsérvalo sin flash y sin acercarte a las flores donde se alimenta.",
+   "id": 27
+  },
+  {
+   "fuente": "Aves del Parque Los Nevados",
+   "titulo": "Pato de torrentes",
+   "texto": "El pato de torrentes (Merganetta armata) es un pato delgado que vive en ríos de montaña rápidos y de aguas limpias. Nada y bucea contra la corriente con mucha habilidad y descansa sobre las rocas. El macho tiene la cabeza blanca con rayas negras y la hembra el pecho anaranjado. Como solo vive en ríos limpios, verlo indica que el agua es de buena calidad. No arrojes nada al agua.",
+   "id": 28
+  },
+  {
+   "fuente": "Aves del Parque Los Nevados",
+   "titulo": "Colibríes del páramo",
+   "texto": "Además del chivito, en el parque viven otros colibríes de alta montaña. Para aguantar el frío de la noche, muchos colibríes entran en un estado parecido a la hibernación (torpor): bajan su temperatura y su ritmo cardíaco para ahorrar energía, y se reactivan con el sol de la mañana. Son polinizadores importantes de las plantas del páramo.",
+   "id": 29
+  },
+  {
+   "fuente": "Aves del Parque Los Nevados",
+   "titulo": "Otras aves comunes",
+   "texto": "Algunas aves que se ven con facilidad en el parque son la mirla grande (un pájaro oscuro de pico y patas anaranjadas), el gorrión copetón (pequeño, con un collar rojizo y una cresta corta), tángaras de colores, semilleros y pájaros carpinteros. En las lagunas pueden verse patos y otras aves acuáticas.",
+   "id": 30
+  },
+  {
+   "fuente": "Mamíferos pequeños y medianos del parque",
+   "titulo": "Musarañas",
+   "texto": "Las musarañas parecen ratones pequeños de hocico largo y puntiagudo, ojos diminutos y orejas casi escondidas en el pelaje, pero no son roedores: son parientes de los topos. En los Andes de Colombia viven las musarañas de orejas cortas (género Cryptotis), el único grupo de musarañas de Suramérica. Comen lombrices, insectos, arañas y larvas que buscan entre el musgo y la hojarasca. Gastan tanta energía que tienen que comer casi todo el tiempo: pueden comer cada día cerca de su propio peso. Viven escondidas bajo la vegetación del bosque altoandino y el páramo húmedo, por eso casi nunca se ven.",
+   "id": 31
+  },
+  {
+   "fuente": "Mamíferos pequeños y medianos del parque",
+   "titulo": "Ratones de páramo",
+   "texto": "Los ratones de páramo son roedores silvestres nativos, distintos de los ratones de las casas. En el parque viven varias especies de los géneros Thomasomys y Akodon, entre otros: son de pelaje denso y oscuro, que los protege del frío, y hacen caminos y madrigueras entre los pajonales, los cojines y las raíces de los frailejones. Comen semillas, brotes, hongos e insectos. Son el alimento principal de muchas aves rapaces, como el águila paramuna, y de comadrejas, zorros y pequeños felinos, así que sostienen buena parte de la cadena alimenticia del páramo.",
+   "id": 32
+  },
+  {
+   "fuente": "Mamíferos pequeños y medianos del parque",
+   "titulo": "Murciélagos del parque",
+   "texto": "En el parque viven varias especies de murciélagos, sobre todo en el bosque altoandino y en los bordes del páramo; en lo más alto y frío hay pocos. Según lo que comen se pueden agrupar así:\n- Murciélagos que comen frutos, como los de hombros amarillos (género Sturnira): dispersan semillas y ayudan a que el bosque se regenere.\n- Murciélagos que toman néctar, de hocico y lengua largos (género Anoura): polinizan flores de noche, como lo hacen los colibríes de día.\n- Murciélagos que comen insectos, como los murciélagos orejones (género Histiotus) y los pequeños murciélagos del género Myotis: cada noche se comen gran cantidad de polillas y mosquitos.\nSon los únicos mamíferos que vuelan. Descansan de día en huecos de árboles, grietas de rocas y cuevas. No los toques: si encuentras uno en el suelo, avisa a un guardaparques.",
+   "id": 33
+  },
+  {
+   "fuente": "Mamíferos pequeños y medianos del parque",
+   "titulo": "Zorro de monte",
+   "texto": "El zorro que se ve en el parque es el zorro perruno o zorro de monte (Cerdocyon thous): parecido a un perro mediano, de pelaje gris con tonos pardos, patas y orejas oscuras por detrás y cola espesa de punta negra. Es activo sobre todo al final de la tarde y de noche. Come de todo: ratones, conejos, insectos, frutos y huevos. A veces se acerca a los sitios donde la gente deja comida; no lo alimentes, porque se acostumbra, pierde el miedo y puede enfermar.",
+   "id": 34
+  },
+  {
+   "fuente": "Mamíferos pequeños y medianos del parque",
+   "titulo": "Comadreja andina",
+   "texto": "La comadreja andina (Neogale frenata) es un cazador pequeño de cuerpo muy largo y delgado, patas cortas, pelaje café en el lomo y amarillento o anaranjado en el vientre, con la cola larga de punta negra. Es muy ágil, entra en las madrigueras de los ratones y caza sobre todo roedores, conejos jóvenes y aves. Se mueve rápido entre las rocas y la vegetación, y puede estar activa de día.",
+   "id": 35
+  },
+  {
+   "fuente": "Mamíferos pequeños y medianos del parque",
+   "titulo": "Tigrillo",
+   "texto": "El tigrillo (género Leopardus) es un felino silvestre del tamaño de un gato doméstico, de pelaje amarillento o pardo con manchas negras en forma de rosetas. Vive sobre todo en el bosque altoandino y a veces sube al páramo. Es solitario y nocturno, y caza ratones, aves y lagartijas. Está amenazado por la pérdida de bosques y por el tráfico de animales: nunca se debe sacar del monte ni tener como mascota.",
+   "id": 36
+  },
+  {
+   "fuente": "Mamíferos pequeños y medianos del parque",
+   "titulo": "Cusumbo o coatí de montaña",
+   "texto": "El cusumbo o coatí de montaña (Nasuella olivacea) tiene el hocico largo y móvil, el pelaje pardo oliváceo y una cola larga con anillos más claros y oscuros. Anda en grupos por el bosque altoandino y el páramo, hurgando con el hocico en el suelo y la hojarasca en busca de lombrices, insectos y larvas, y también come frutos. Al remover la tierra ayuda a airear el suelo.",
+   "id": 37
+  },
+  {
+   "fuente": "Mamíferos pequeños y medianos del parque",
+   "titulo": "Guagua o tinajo de montaña",
+   "texto": "La guagua de montaña o tinajo de montaña (Cuniculus taczanowskii) es un roedor grande, del tamaño de un perro pequeño, de pelaje café oscuro con hileras de manchas blancas a los lados del cuerpo. Es nocturna, vive cerca de quebradas en el bosque altoandino y come frutos, semillas y raíces. La cacería la ha vuelto escasa.",
+   "id": 38
+  },
+  {
+   "fuente": "Mamíferos pequeños y medianos del parque",
+   "titulo": "Por qué cuidar a los animales pequeños",
+   "texto": "Los mamíferos pequeños casi no se ven, pero hacen trabajos que el páramo necesita: los murciélagos y roedores dispersan semillas y polinizan, las musarañas y los murciélagos controlan insectos, y los ratones alimentan a águilas, zorros, comadrejas y tigrillos. Los perros y los gatos que entran al parque los cazan y les transmiten enfermedades, y la basura atrae ratas y animales que no son del páramo.",
+   "id": 39
+  },
+  {
+   "fuente": "Mamíferos del Parque Los Nevados",
+   "titulo": "Oso andino u oso de anteojos",
+   "texto": "El oso andino (Tremarctos ornatus) es el único oso de Suramérica. Se reconoce por su pelaje negro o café oscuro con manchas claras alrededor de los ojos, el hocico y el pecho, que parecen unas gafas; el dibujo es distinto en cada individuo. Los machos son bastante más grandes que las hembras y pueden pesar más de 100 kilos. Está clasificado como Vulnerable por la UICN: lo amenazan la pérdida de bosques y páramos, la cacería y los conflictos con ganaderos.",
+   "id": 40
+  },
+  {
+   "fuente": "Mamíferos del Parque Los Nevados",
+   "titulo": "Qué come el oso andino",
+   "texto": "Aunque es un carnívoro por su origen, el oso andino come sobre todo plantas: el corazón tierno de las puyas y de los frailejones, bromelias, frutos, hojas y raíces. Ocasionalmente come insectos, carroña o animales pequeños. Es buen trepador y a veces arma plataformas de ramas en los árboles para comer o descansar. Al comer plantas y frutos dispersa semillas, por eso se le llama jardinero del bosque.",
+   "id": 41
+  },
+  {
+   "fuente": "Mamíferos del Parque Los Nevados",
+   "titulo": "Rastros del oso andino",
+   "texto": "Es tímido y muy difícil de ver. Es más fácil encontrar sus rastros: puyas y frailejones con el centro arrancado, huellas, excrementos con restos de plantas y marcas de garras en los troncos. Si encuentras rastros frescos, no los sigas y avísale a un guardaparques.",
+   "id": 42
+  },
+  {
+   "fuente": "Mamíferos del Parque Los Nevados",
+   "titulo": "Qué hacer si ves un oso andino",
+   "texto": "Quédate en calma, no corras y no le des la espalda: aléjate despacio por donde viniste. No te acerques para la foto, no le ofrezcas comida y nunca te pongas entre una osa y su cría. Normalmente el oso se aleja solo si no se siente acorralado.",
+   "id": 43
+  },
+  {
+   "fuente": "Mamíferos del Parque Los Nevados",
+   "titulo": "Danta de montaña",
+   "texto": "La danta de montaña o tapir de montaña (Tapirus pinchaque) es la más pequeña de las dantas de América y la única que vive en la alta montaña. Aun así es el mamífero terrestre más grande del parque: un adulto mide cerca de 1,8 metros de largo y pesa entre 150 y 250 kilos. Tiene pelaje lanudo y espeso, negro o café oscuro, que la protege del frío, una nariz alargada en forma de trompa corta y un borde blanco en los labios. Está En peligro según la UICN. Vive en bosques altoandinos y páramos, donde come hojas, brotes y frutos y dispersa semillas de muchas plantas.",
+   "id": 44
+  },
+  {
+   "fuente": "Mamíferos del Parque Los Nevados",
+   "titulo": "Reproducción de la danta",
+   "texto": "La danta tiene una sola cría después de una gestación de cerca de trece meses. La cría nace con rayas y manchas claras que la camuflan entre la vegetación y las pierde con el tiempo. Como se reproduce tan despacio, cada danta que muere por cacería o atropellamiento afecta mucho a la población.",
+   "id": 45
+  },
+  {
+   "fuente": "Mamíferos del Parque Los Nevados",
+   "titulo": "Puma",
+   "texto": "El puma (Puma concolor) es el mayor depredador del parque. Es un felino grande de color pardo o canela uniforme, sin manchas, con la cola larga de punta oscura. Es solitario, se mueve sobre todo al amanecer, al atardecer y de noche, y caza venados, conejos y otros animales. Casi nunca se deja ver y evita a las personas. Si lo ves: no corras, hazte ver grande, habla fuerte y retrocede despacio sin darle la espalda; levanta en brazos a los niños.",
+   "id": 46
+  },
+  {
+   "fuente": "Mamíferos del Parque Los Nevados",
+   "titulo": "Venado de cola blanca",
+   "texto": "El venado de cola blanca (Odocoileus virginianus) tiene el pelaje gris pardo y la parte inferior de la cola blanca, que levanta como una bandera cuando huye para avisar a otros venados. Los machos tienen astas ramificadas que mudan cada año. En el páramo es más pequeño y de pelaje más denso que en tierra caliente. En los Andes está amenazado por la cacería. No lo persigas ni lo alimentes.",
+   "id": 47
+  },
+  {
+   "fuente": "Mamíferos del Parque Los Nevados",
+   "titulo": "Conejo de páramo",
+   "texto": "El conejo de páramo es un conejo silvestre pequeño (género Sylvilagus), de pelaje pardo grisáceo, orejas cortas y cola pequeña. Es más activo al amanecer y al atardecer y se esconde entre los pajonales. Es una presa importante para águilas, zorros y pumas, así que ayuda a sostener a los depredadores del páramo. No le des comida: la comida humana lo enferma.",
+   "id": 48
+  },
+  {
+   "fuente": "Mamíferos del Parque Los Nevados",
+   "titulo": "Otros mamíferos del parque",
+   "texto": "En el parque también viven zorros, comadrejas, pequeños felinos como el tigrillo, cusumbos (coatíes de montaña), guaguas de montaña, ratones de páramo, musarañas y varias especies de murciélagos (cada uno se describe en \"Mamíferos pequeños y medianos del parque\"). Muchos son nocturnos y tímidos, por eso pocas veces se ven. Los perros que entran al parque pueden perseguir y contagiar enfermedades a estos animales.",
+   "id": 49
+  },
+  {
+   "fuente": "Adaptaciones y cuidado de la flora del parque",
+   "titulo": "Pisos de vegetación según la altura",
+   "texto": "La vegetación del parque cambia con la altura. En la parte baja está el bosque altoandino o de niebla, con árboles cubiertos de musgos, donde crece la palma de cera. Más arriba, el páramo, con pajonales, frailejones, puyas, cojines y lagunas, y parches de bosque de colorado. Encima, el superpáramo, de arena y roca con plantas pequeñas y dispersas. Y en lo más alto, la zona de nieve y hielo de los nevados, casi sin plantas.",
+   "id": 50
+  },
+  {
+   "fuente": "Adaptaciones y cuidado de la flora del parque",
+   "titulo": "Cómo resisten las plantas el frío de la noche",
+   "texto": "En el páramo puede haber sol fuerte de día y heladas de noche, todos los días. Las plantas se adaptan de varias formas: hojas cubiertas de pelos que atrapan aire caliente (como el frailejón), hojas viejas que no se caen y abrigan el tallo, rosetas que protegen el centro de la planta, formas de cojín bajas y compactas que guardan el calor, y hojas pequeñas, duras y gruesas que pierden poca agua.",
+   "id": 51
+  },
+  {
+   "fuente": "Adaptaciones y cuidado de la flora del parque",
+   "titulo": "Cómo resisten las plantas el sol fuerte",
+   "texto": "A esta altura el sol tiene mucha radiación ultravioleta. Por eso muchas plantas tienen hojas plateadas o peludas que reflejan la luz, hojas gruesas con cera, o colores rojizos que funcionan como protector solar.",
+   "id": 52
+  },
+  {
+   "fuente": "Adaptaciones y cuidado de la flora del parque",
+   "titulo": "Por qué las plantas del páramo crecen tan despacio",
+   "texto": "El frío, las heladas, los suelos ácidos y la temporada corta de calor hacen que las plantas del páramo crezcan muy lento: un frailejón crece cerca de un centímetro por año y un cojín tarda décadas en formarse. Por eso un daño pequeño (una pisada, una hoja arrancada, una quema) tarda muchos años en recuperarse.",
+   "id": 53
+  },
+  {
+   "fuente": "Adaptaciones y cuidado de la flora del parque",
+   "titulo": "Plantas invasoras",
+   "texto": "Algunas plantas traídas de otros lugares, como pinos, eucaliptos, el retamo espinoso y ciertos pastos para ganado, invaden los páramos y bosques andinos, secan el suelo y desplazan a las plantas nativas. Por eso en el parque solo deben crecer especies nativas, y no se deben sembrar ni botar semillas o plantas traídas de afuera.",
+   "id": 54
+  },
+  {
+   "fuente": "Adaptaciones y cuidado de la flora del parque",
+   "titulo": "Incendios en el páramo",
+   "texto": "El pajonal seco arde muy rápido y un incendio puede destruir en minutos frailejones de cientos de años, cojines, turberas y los animales que viven allí. Las quemas también secan el suelo y liberan carbono. No hagas fogatas, no fumes y no dejes vidrios ni basura que puedan iniciar un fuego. Si ves humo, avisa al guardaparques o al 123.",
+   "id": 55
+  },
+  {
+   "fuente": "Adaptaciones y cuidado de la flora del parque",
+   "titulo": "Restauración del páramo",
+   "texto": "Parques Nacionales y otras entidades trabajan en restaurar zonas dañadas del páramo y del bosque: retiran ganado y plantas invasoras, siembran plantas nativas criadas en viveros y protegen las áreas para que se recuperen solas. Es un trabajo lento, porque las plantas nativas crecen muy despacio.",
+   "id": 56
+  },
+  {
+   "fuente": "Adaptaciones y cuidado de la flora del parque",
+   "titulo": "Qué no hacer con las plantas del parque",
+   "texto": "No arranques plantas, hojas, flores, musgos ni líquenes; no recojas semillas ni frutos; no despegues la corteza de los árboles; no camines fuera del sendero sobre cojines o turberas; y no te sientes ni te recuestes sobre los frailejones. Toma fotos y deja todo como lo encontraste.",
+   "id": 57
+  },
+  {
+   "fuente": "Árboles y bosques del Parque Los Nevados",
+   "titulo": "Palma de cera del Quindío",
+   "texto": "La palma de cera del Quindío (Ceroxylon quindiuense) es el árbol nacional de Colombia y una de las palmas más altas del mundo: puede pasar de 50 metros de altura. Tiene un tronco delgado, liso y blanquecino con anillos, cubierto de una capa de cera, y una copa pequeña de hojas en lo alto. Está En peligro según la UICN. Crece en las zonas más bajas del parque y sus alrededores, en el bosque de niebla de la Cordillera Central.",
+   "id": 58
+  },
+  {
+   "fuente": "Árboles y bosques del Parque Los Nevados",
+   "titulo": "Por qué la palma de cera está en peligro",
+   "texto": "Durante mucho tiempo se cortaron sus hojas para el Domingo de Ramos y se raspaba la cera de su tronco para hacer velas, y se taló el bosque para hacer potreros. Las palmas que quedan solas en los potreros no tienen quién las reemplace, porque las plántulas necesitan la sombra del bosque para crecer. Crece muy despacio: tarda décadas en formar tronco. Hoy está prohibido cortarla o usar sus hojas.",
+   "id": 59
+  },
+  {
+   "fuente": "Árboles y bosques del Parque Los Nevados",
+   "titulo": "La palma de cera y el loro orejiamarillo",
+   "texto": "La palma de cera es el hogar del loro orejiamarillo, un loro verde con las mejillas amarillas que anida en los troncos muertos de estas palmas y come sus frutos. El loro llegó a estar al borde de la extinción y se ha recuperado gracias a la protección de los palmares. Conservar la palma también es conservar al loro.",
+   "id": 60
+  },
+  {
+   "fuente": "Árboles y bosques del Parque Los Nevados",
+   "titulo": "Árbol de papel o colorado",
+   "texto": "El árbol de papel o colorado (género Polylepis) tiene el tronco y las ramas retorcidos y una corteza rojiza que se pela en láminas delgadas, como hojas de papel. Esas capas de corteza lo aíslan del frío y de las heladas. Sus hojas son muy pequeñas y de color verde oscuro. Forma bosques que crecen más alto que casi cualquier otro bosque del mundo, en los páramos y por encima de ellos. Estos bosques están amenazados en todos los Andes.",
+   "id": 61
+  },
+  {
+   "fuente": "Árboles y bosques del Parque Los Nevados",
+   "titulo": "Por qué son importantes los bosques de colorado",
+   "texto": "Los bosques de colorado son refugio de aves, insectos y otros animales en medio del páramo abierto, guardan agua y protegen el suelo de la erosión. Muchos fueron talados para leña o quemados, por eso hoy quedan en parches pequeños. No despegues su corteza: es lo que lo protege del frío.",
+   "id": 62
+  },
+  {
+   "fuente": "Árboles y bosques del Parque Los Nevados",
+   "titulo": "Bosque altoandino o bosque de niebla",
+   "texto": "Por debajo del páramo está el bosque altoandino, también llamado bosque de niebla porque pasa gran parte del tiempo cubierto de nubes. Sus árboles son de tamaño mediano, con troncos y ramas cubiertos de musgos, líquenes, helechos, bromelias y orquídeas. La niebla que se condensa en todas esas plantas gotea al suelo y alimenta las quebradas, por eso estos bosques también producen agua.",
+   "id": 63
+  },
+  {
+   "fuente": "Árboles y bosques del Parque Los Nevados",
+   "titulo": "Árboles y arbustos del bosque altoandino",
+   "texto": "Algunos árboles y arbustos típicos de los bosques altos de la Cordillera Central son el encenillo (de hojas compuestas y brotes rojizos), el sietecueros (de flores moradas), los cedrillos, los romerones y los chusques, que son bambúes delgados de montaña. En los bordes del bosque crecen arbustos con frutos como el mortiño y la uva camarona, que alimentan a muchas aves.",
+   "id": 64
+  },
+  {
+   "fuente": "Árboles y bosques del Parque Los Nevados",
+   "titulo": "Plantas que crecen sobre los árboles",
+   "texto": "En el bosque de niebla muchas plantas viven sobre los troncos y ramas de los árboles sin hacerles daño: se llaman epífitas. Las más conocidas son las bromelias (de la familia de la piña), que guardan agua en el centro de sus hojas y sirven de refugio a ranas e insectos, y las orquídeas, de las que Colombia es uno de los países con más especies del mundo. No las arranques: tardan años en crecer y casi siempre mueren fuera de su ambiente.",
+   "id": 65
+  },
+  {
+   "fuente": "Plantas del páramo",
+   "titulo": "Puya",
+   "texto": "Las puyas (género Puya) son plantas de la familia de la piña, las bromelias. Forman una roseta pegada al suelo, sin tronco alto, de hojas duras, rígidas y angostas con espinas en los bordes como dientes de sierra. Algunas florecen con una espiga alta llena de flores, que atrae colibríes e insectos. El oso andino arranca y come el corazón tierno de las puyas. Cuidado con las espinas de sus hojas: no las toques ni te recuestes cerca.",
+   "id": 66
+  },
+  {
+   "fuente": "Plantas del páramo",
+   "titulo": "Cómo diferenciar una puya de un frailejón",
+   "texto": "El frailejón tiene hojas suaves, peludas y plateadas, sin espinas, y con el tiempo forma un tronco alto cubierto de hojas secas. La puya tiene hojas duras, verdes o grisáceas, con espinas en los bordes, y casi siempre se queda pegada al suelo.",
+   "id": 67
+  },
+  {
+   "fuente": "Plantas del páramo",
+   "titulo": "Cojines del páramo",
+   "texto": "Los cojines son plantas que forman almohadas o colchones verdes, compactos y brillantes, muy bajos, en zonas húmedas y encharcadas del páramo. Uno de los más comunes es Distichia muscoides. Por dentro están llenos de agua y de restos de la misma planta. Guardan agua como una esponja y alimentan lagunas y ríos. Crecen muy despacio: una sola pisada deja huella por años, por eso no se debe caminar sobre ellos.",
+   "id": 68
+  },
+  {
+   "fuente": "Plantas del páramo",
+   "titulo": "Paja de páramo o pajonal",
+   "texto": "La paja de páramo (Calamagrostis effusa) es un pasto que crece en macollas o matas densas de hojas delgadas de color amarillo pajizo. Forma los pajonales que cubren gran parte del páramo. Protege el suelo de las heladas, del sol y de la erosión, y entre sus matas se refugian conejos, ratones, insectos y aves. El pajonal se quema con mucha facilidad: por eso no se hacen fogatas en el páramo.",
+   "id": 69
+  },
+  {
+   "fuente": "Plantas del páramo",
+   "titulo": "Musgo de turbera",
+   "texto": "El musgo de turbera (género Sphagnum) es un musgo esponjoso y empapado, de color verde claro, rojizo o amarillento, que cubre el suelo húmedo. Puede guardar muchas veces su propio peso en agua. Con los años, el musgo que muere se acumula sin descomponerse del todo y forma la turba, un suelo que guarda agua y mucho carbono. No lo arranques ni lo pises.",
+   "id": 70
+  },
+  {
+   "fuente": "Plantas del páramo",
+   "titulo": "Turberas",
+   "texto": "Las turberas son zonas encharcadas del páramo donde se acumulan musgos y cojines durante miles de años. Funcionan como enormes depósitos de agua y de carbono: si se secan o se pisan, ese carbono se libera al aire y se pierde el agua que regulan. Una turbera dañada tarda muchísimo en recuperarse.",
+   "id": 71
+  },
+  {
+   "fuente": "Plantas del páramo",
+   "titulo": "Líquenes",
+   "texto": "Los líquenes son la unión de un hongo con un alga: el hongo da la estructura y el alga hace la fotosíntesis. En el páramo se ven sobre rocas, troncos y el suelo, de colores blancos, grises, verdes o anaranjados. Crecen muy despacio y son sensibles a la contaminación, por eso indican que el aire es limpio.",
+   "id": 72
+  },
+  {
+   "fuente": "Plantas del páramo",
+   "titulo": "Flores del páramo",
+   "texto": "Entre los pajonales crecen muchas flores pequeñas: el chocho o lupino de páramo, con flores moradas en espiga; las gencianas, de flores en forma de campana; el chite, un arbusto de hojas diminutas y flores amarillas; las valerianas y distintas margaritas de páramo. Muchas flores se cierran cuando hace frío o está nublado y se abren con el sol. Son alimento de colibríes, abejorros y moscas.",
+   "id": 73
+  },
+  {
+   "fuente": "Plantas del páramo",
+   "titulo": "Arbustos con frutos del páramo",
+   "texto": "En los bordes del páramo y el bosque crecen arbustos con frutos como el mortiño, de bayas pequeñas y oscuras, que alimentan a aves como la mirla y a otros animales. No recojas frutos ni semillas en el parque: son el alimento de la fauna y la semilla de nuevas plantas.",
+   "id": 74
+  },
+  {
+   "fuente": "Plantas del páramo",
+   "titulo": "Plantas del superpáramo",
+   "texto": "Por encima del páramo, cerca de la nieve, está el superpáramo: suelos de arena y roca, heladas casi todas las noches y mucho viento. Allí solo crecen plantas pequeñas y dispersas, muchas en forma de cojín o de roseta pegada al suelo, musgos y líquenes. Cada planta allí puede tener muchísimos años, porque crecen poquito por año.",
+   "id": 75
+  },
+  {
+   "fuente": "Historia del Parque Los Nevados",
+   "titulo": "Los pueblos indígenas y las montañas",
+   "texto": "Mucho antes de la llegada de los españoles, los pueblos indígenas de la Cordillera Central, como los Quimbaya en las tierras del actual Eje Cafetero y otros pueblos hacia el Tolima, vivían en las laderas de estas montañas. Para muchas culturas andinas los nevados, las lagunas y los páramos eran lugares sagrados, origen del agua y morada de fuerzas de la naturaleza. Se han encontrado objetos de orfebrería y cerámica de estas culturas en la región.",
+   "id": 76
+  },
+  {
+   "fuente": "Historia del Parque Los Nevados",
+   "titulo": "Kumanday, el nombre indígena del Nevado del Ruiz",
+   "texto": "Según la tradición, el nombre indígena del Nevado del Ruiz era Kumanday, que suele traducirse como \"nariz blanca\" o \"montaña blanca\", por su cumbre cubierta de nieve. El nombre sigue vivo en la región: lo llevan colegios, empresas y rutas de montaña. El nombre de esta app, KumandAI, une Kumanday con la sigla de inteligencia artificial.",
+   "id": 77
+  },
+  {
+   "fuente": "Historia del Parque Los Nevados",
+   "titulo": "Los caminos que cruzaban la cordillera",
+   "texto": "Durante la Colonia y el siglo XIX, la Cordillera Central fue una barrera difícil entre el valle del río Cauca y el valle del río Magdalena. Arrieros con mulas cruzaban por caminos de herradura que pasaban cerca de los nevados, llevando mercancías, café y correo. Con la colonización antioqueña del siglo XIX se fundaron pueblos y ciudades en las laderas, como Manizales en 1849, y se abrieron más caminos y potreros hacia las partes altas.",
+   "id": 78
+  },
+  {
+   "fuente": "Historia del Parque Los Nevados",
+   "titulo": "El cable aéreo y las carreteras",
+   "texto": "A comienzos del siglo XX se construyó el cable aéreo de Manizales a Mariquita, que cruzaba la cordillera por las partes altas para llevar café hacia el río Magdalena y de ahí al exterior. Después llegaron las carreteras, como la que hoy va de Manizales hacia el Tolima pasando por el páramo de Letras, y la vía hacia el sector de Brisas y el Nevado del Ruiz, que hizo posible el turismo de alta montaña.",
+   "id": 79
+  },
+  {
+   "fuente": "Historia del Parque Los Nevados",
+   "titulo": "Cuándo se creó el parque",
+   "texto": "El Parque Nacional Natural Los Nevados se creó en 1974 por el Inderena, la entidad ambiental del Estado en esa época, para proteger los nevados, los páramos, los bosques altoandinos y el agua que nace en ellos. Fue uno de los primeros parques nacionales de Colombia en la alta montaña.",
+   "id": 80
+  },
+  {
+   "fuente": "Historia del Parque Los Nevados",
+   "titulo": "Quién administra el parque",
+   "texto": "Desde 1993, cuando se creó el Ministerio del Medio Ambiente y se reorganizó el sistema ambiental del país, el parque es administrado por Parques Nacionales Naturales de Colombia. Sus guardaparques vigilan el área, atienden a los visitantes, hacen monitoreo de fauna, flora y glaciares, y trabajan con las comunidades vecinas.",
+   "id": 81
+  },
+  {
+   "fuente": "Historia del Parque Los Nevados",
+   "titulo": "Campesinos y ganadería en el parque",
+   "texto": "Cuando se creó el parque ya había fincas, ganado y cultivos de papa en algunas de sus zonas altas. Desde entonces se busca reducir la ganadería y las quemas dentro del área protegida y llegar a acuerdos con las familias campesinas para conservar y restaurar el páramo, porque de él depende el agua de toda la región.",
+   "id": 82
+  },
+  {
+   "fuente": "Historia del Parque Los Nevados",
+   "titulo": "Laguna del Otún, humedal de importancia mundial",
+   "texto": "En 2008 el complejo de humedales de la Laguna del Otún, dentro del parque, fue declarado sitio Ramsar, es decir, un humedal de importancia internacional según la Convención de Ramsar. La laguna es de origen glaciar y de ella nace el río Otún, que abastece de agua a Pereira y Dosquebradas.",
+   "id": 83
+  },
+  {
+   "fuente": "Historia del Parque Los Nevados",
+   "titulo": "El turismo en el parque",
+   "texto": "Desde mediados del siglo XX el Nevado del Ruiz se volvió un destino para conocer la nieve, y el parque recibe visitantes de todo el país y del exterior. El acceso a las partes altas se ha cerrado o limitado varias veces por la actividad del volcán, y hoy el turismo se organiza con senderos habilitados, cupos y guías para reducir el impacto sobre el páramo.",
+   "id": 84
+  },
+  {
+   "fuente": "Historia del volcán Nevado del Ruiz y de los glaciares",
+   "titulo": "Un volcán activo",
+   "texto": "El Nevado del Ruiz es un estratovolcán activo de la Cordillera Central y, con una altura de más de 5.300 metros, la cumbre más alta del parque. Sus erupciones son peligrosas sobre todo porque su cumbre está cubierta de hielo: cuando el material caliente derrite parte del glaciar, se forman lahares, que son avalanchas de agua, lodo, rocas y ceniza que bajan por los ríos a gran velocidad y pueden llegar a decenas de kilómetros.",
+   "id": 85
+  },
+  {
+   "fuente": "Historia del volcán Nevado del Ruiz y de los glaciares",
+   "titulo": "Erupciones antiguas del Ruiz",
+   "texto": "Hay registros históricos de erupciones del Ruiz que produjeron lahares mucho antes de 1985, por ejemplo en 1595 y en 1845, cuando avalanchas de lodo bajaron por los ríos hacia el valle del Magdalena. Las crónicas de esas épocas describen ríos de lodo que arrasaron todo a su paso.",
+   "id": 86
+  },
+  {
+   "fuente": "Historia del volcán Nevado del Ruiz y de los glaciares",
+   "titulo": "La tragedia de Armero en 1985",
+   "texto": "El 13 de noviembre de 1985 el Nevado del Ruiz hizo una erupción relativamente pequeña, pero suficiente para derretir parte de su glaciar. Los lahares bajaron por los ríos y esa noche sepultaron casi por completo la ciudad de Armero, en el Tolima, y afectaron también a Chinchiná, en Caldas. Murieron más de 20.000 personas. Es el desastre volcánico más grave de la historia de Colombia y uno de los más graves del mundo en el siglo XX.",
+   "id": 87
+  },
+  {
+   "fuente": "Historia del volcán Nevado del Ruiz y de los glaciares",
+   "titulo": "Las lecciones de Armero",
+   "texto": "Antes de la tragedia ya había señales de actividad del volcán y existían mapas que mostraban el peligro para Armero, pero las alertas no llegaron a tiempo ni se hizo una evacuación. Armero dejó una lección mundial: vigilar los volcanes no basta si las advertencias no llegan con claridad a la gente y si no hay planes de evacuación.",
+   "id": 88
+  },
+  {
+   "fuente": "Historia del volcán Nevado del Ruiz y de los glaciares",
+   "titulo": "La vigilancia del volcán después de 1985",
+   "texto": "Después de la tragedia se creó el Observatorio Vulcanológico y Sismológico de Manizales, hoy parte del Servicio Geológico Colombiano, que vigila día y noche el Nevado del Ruiz y otros volcanes de la región con sismómetros, cámaras, sensores de gases y de deformación del suelo. También se creó en Colombia un sistema nacional para la prevención y atención de desastres.",
+   "id": 89
+  },
+  {
+   "fuente": "Historia del volcán Nevado del Ruiz y de los glaciares",
+   "titulo": "Los niveles de alerta del volcán",
+   "texto": "La actividad del volcán se informa con niveles de alerta por colores: verde (volcán activo en reposo), amarillo (cambios en la actividad), naranja (posible erupción en días o semanas) y rojo (erupción inminente o en curso). En los últimos años el Ruiz ha estado la mayor parte del tiempo en amarillo, y en 2023 subió a naranja durante algunos meses. Según el nivel, el parque puede cerrar sectores. Antes de ir, consulta el boletín del Servicio Geológico Colombiano.",
+   "id": 90
+  },
+  {
+   "fuente": "Historia del volcán Nevado del Ruiz y de los glaciares",
+   "titulo": "Actividad reciente del Ruiz",
+   "texto": "Desde 2010 el volcán ha tenido períodos de mayor actividad, con emisiones de ceniza y gases que a veces llegan hasta Manizales y otros municipios. Por eso el acceso a la cumbre del Ruiz ha estado restringido durante años y los recorridos en el parque se ajustan a las indicaciones de las autoridades.",
+   "id": 91
+  },
+  {
+   "fuente": "Historia del volcán Nevado del Ruiz y de los glaciares",
+   "titulo": "Cómo han cambiado los glaciares",
+   "texto": "Hace unos siglos los glaciares de los nevados eran mucho más grandes. Desde mediados del siglo XX se han reducido muy rápido por el calentamiento global y, en el caso del Ruiz, también por la actividad volcánica. Colombia ya perdió la mayor parte de la superficie de glaciares que tenía hace un siglo, y varios nevados del país se quedaron sin hielo. El glaciar de Santa Isabel es uno de los que más rápido se está derritiendo.",
+   "id": 92
+  },
+  {
+   "fuente": "Historia del volcán Nevado del Ruiz y de los glaciares",
+   "titulo": "El Paramillo del Quindío y el volcán El Cisne",
+   "texto": "No todas las cumbres del parque tienen nieve permanente: el Paramillo del Quindío, el Paramillo de Santa Rosa y el volcán El Cisne hoy no tienen glaciar. Sus nombres de \"paramillo\" vienen de que hoy son cumbres de páramo y roca.",
+   "id": 93
+  },
+  {
+   "fuente": "Historia del volcán Nevado del Ruiz y de los glaciares",
+   "titulo": "Por qué importa el retroceso de los glaciares",
+   "texto": "Los glaciares funcionan como reservas de agua que se sueltan poco a poco. Cuando desaparecen, el páramo queda como la principal fuente de agua de la región, y por eso cuidarlo es todavía más importante. Los guardaparques y científicos miden cada año cuánto retroceden los glaciares del parque.",
+   "id": 94
+  },
+  {
+   "fuente": "Normas y buenas prácticas en el parque",
+   "titulo": "Antes de ir",
+   "texto": "Las condiciones de ingreso (senderos abiertos, horarios, cupos, guía obligatorio y costos) cambian según la temporada y el nivel de alerta del volcán Nevado del Ruiz. Consulta la información oficial de Parques Nacionales Naturales de Colombia antes de viajar. Esta app no es una app oficial del parque.",
+   "id": 95
+  },
+  {
+   "fuente": "Normas y buenas prácticas en el parque",
+   "titulo": "En los senderos",
+   "texto": "Camina solo por los senderos habilitados: pisar fuera de ellos daña los frailejones, los cojines y el suelo que guarda el agua, y una pisada puede dejar huella por años. No te separes de tu grupo ni de tu guía.",
+   "id": 96
+  },
+  {
+   "fuente": "Normas y buenas prácticas en el parque",
+   "titulo": "Fauna",
+   "texto": "No alimentes a los animales: la comida humana los enferma y les cambia el comportamiento. No los persigas, no hagas ruido cerca de ellos y no te acerques a los nidos. Obsérvalos de lejos y sin flash. Si ves un oso andino, aléjate despacio, sin darle la espalda y sin correr. Si ves un puma, no corras: hazte ver grande, habla fuerte y retrocede despacio. Reporta los avistamientos de cóndores y de especies amenazadas a un guardaparques.",
+   "id": 97
+  },
+  {
+   "fuente": "Normas y buenas prácticas en el parque",
+   "titulo": "Plantas",
+   "texto": "No arranques plantas, hojas ni musgos, no despegues la corteza de los árboles y no te lleves semillas ni flores. No te sientes ni te recuestes sobre los frailejones para la foto.",
+   "id": 98
+  },
+  {
+   "fuente": "Normas y buenas prácticas en el parque",
+   "titulo": "Fuego y basura",
+   "texto": "Está prohibido hacer fogatas: el pajonal se quema con mucha facilidad y un incendio destruye en minutos lo que tardó siglos en crecer. Llévate toda tu basura de regreso, incluidas colillas y empaques pequeños. No arrojes nada a lagunas ni ríos.",
+   "id": 99
+  },
+  {
+   "fuente": "Normas y buenas prácticas en el parque",
+   "titulo": "Si encuentras basura en el sendero",
+   "texto": "Si encuentras basura que dejó otra persona y es seguro, recógela y llévatela de regreso en tu bolsa de basura: así evitas que un animal se la coma o que el viento la lleve a una laguna. No toques con las manos vidrios rotos, jeringas ni cosas cortantes o sucias; usa guantes o una bolsa, o déjalas y avísale a un guardaparques. Si es mucha basura o algo grande, cuéntale a un guardaparques o en la entrada dónde está.",
+   "id": 100
+  },
+  {
+   "fuente": "Normas y buenas prácticas en el parque",
+   "titulo": "Si ves a alguien molestando animales o dañando el parque",
+   "texto": "Si ves a una persona persiguiendo, alimentando, lastimando o cazando animales, arrancando plantas, haciendo una fogata o dejando basura, no te enfrentes ni pongas en riesgo tu seguridad. Si te sientes cómodo, puedes recordarle con amabilidad la norma: muchas veces la gente no sabe el daño que hace. Luego avisa a un guardaparques o en la entrada del parque y cuéntales qué pasó, dónde y cuándo. Si hay un incendio o un animal herido, llama al 123.",
+   "id": 101
+  },
+  {
+   "fuente": "Normas y buenas prácticas en el parque",
+   "titulo": "Emergencias",
+   "texto": "En una emergencia llama al 123 y avisa a un guardaparques. Registra tu visita y tu hora de regreso (con el QR de la estación) para que sepan dónde buscarte si no regresas.",
+   "id": 102
+  },
+  {
+   "fuente": "El páramo y los frailejones",
+   "titulo": "Qué es un páramo",
+   "texto": "El páramo es un ecosistema de alta montaña que está entre el límite superior del bosque y las nieves. Solo existe en los Andes del norte (Venezuela, Colombia, Ecuador y el norte de Perú) y en algunas montañas de Costa Rica y Panamá. Colombia tiene cerca de la mitad de los páramos del mundo. El clima cambia muy rápido: en un mismo día puede haber sol fuerte, niebla, lluvia y heladas.",
+   "id": 103
+  },
+  {
+   "fuente": "El páramo y los frailejones",
+   "titulo": "Por qué el páramo es una esponja de agua",
+   "texto": "Los suelos del páramo son oscuros, llenos de materia orgánica y muy porosos. Junto con los musgos y los cojines, retienen el agua de la lluvia y de la niebla y la sueltan despacio, incluso en época seca. Por eso de los páramos nacen muchos de los ríos que abastecen a las ciudades. Pisar fuera de los senderos compacta el suelo y le quita esa capacidad, que tarda muchos años en recuperarse.",
+   "id": 104
+  },
+  {
+   "fuente": "El páramo y los frailejones",
+   "titulo": "Qué es un frailejón",
+   "texto": "El frailejón es una planta típica del páramo, del grupo de las Espeletias (familia de las margaritas y los girasoles). En el Parque Los Nevados una de las especies más comunes es Espeletia hartwegiana. Hay más de cien especies de frailejones y muchas solo viven en una región o en un solo páramo.",
+   "id": 105
+  },
+  {
+   "fuente": "El páramo y los frailejones",
+   "titulo": "Cómo crece un frailejón",
+   "texto": "El frailejón crece muy despacio: alrededor de un centímetro por año. Por eso un frailejón de un metro puede tener cerca de cien años, y los más altos pueden tener varios siglos. Florece con flores amarillas parecidas a pequeñas margaritas.",
+   "id": 106
+  },
+  {
+   "fuente": "El páramo y los frailejones",
+   "titulo": "Cómo sobrevive al frío",
+   "texto": "Sus hojas son peludas o afelpadas: están cubiertas de pelos finos que les dan aspecto de terciopelo y atrapan una capa de aire que lo protege de las heladas de la noche y del sol fuerte del día. Las hojas viejas no se caen: se quedan pegadas al tallo como un abrigo que lo aísla del frío. Por eso no se deben arrancar sus hojas.",
+   "id": 107
+  },
+  {
+   "fuente": "El páramo y los frailejones",
+   "titulo": "El frailejón y el agua",
+   "texto": "Los frailejones capturan el agua de la niebla en sus hojas y la llevan al suelo, y su tallo guarda agua. Así ayudan a que el páramo regule el agua que baja a los ríos.",
+   "id": 108
+  },
+  {
+   "fuente": "El páramo y los frailejones",
+   "titulo": "Amenazas del páramo",
+   "texto": "Las principales amenazas son las quemas, la ganadería, los cultivos de papa, la minería, el cambio climático y el pisoteo fuera de los senderos. Algunos frailejones también se han visto afectados por plagas y enfermedades. Una fogata o una colilla puede quemar en minutos lo que tardó siglos en crecer.",
+   "id": 109
+  },
+  {
+   "fuente": "El páramo y los frailejones",
+   "titulo": "Otras plantas del páramo",
+   "texto": "Además de los frailejones, en el páramo hay pajonales (la paja de páramo, que protege el suelo), puyas (plantas con hojas en roseta y espinas en los bordes), cojines (plantas compactas que guardan agua como una esponja), musgos de turbera (Sphagnum, que retienen muchas veces su peso en agua) y pequeños arbustos.",
+   "id": 110
+  },
+  {
+   "fuente": "Parque Nacional Natural Los Nevados",
+   "titulo": "Qué es y dónde queda",
+   "texto": "El Parque Nacional Natural Los Nevados es un área protegida de Colombia, creada en 1974 y administrada por Parques Nacionales Naturales de Colombia. Está en la Cordillera Central, entre los departamentos de Caldas, Risaralda, Quindío y Tolima, cerca de Manizales, Pereira, Armenia e Ibagué. Tiene cerca de 58.000 hectáreas.",
+   "id": 111
+  },
+  {
+   "fuente": "Parque Nacional Natural Los Nevados",
+   "titulo": "Altitud",
+   "texto": "El parque va desde unos 2.600 metros sobre el nivel del mar, en el bosque altoandino, hasta más de 5.300 metros en la cumbre del volcán Nevado del Ruiz. Buena parte del recorrido de los visitantes está por encima de los 3.500 metros, donde el aire tiene menos oxígeno y es posible sentir mal de altura.\nAlturas aproximadas de los nevados con glaciar: el Nevado del Ruiz pasa de los 5.300 metros y es la cumbre más alta del parque; el Nevado del Tolima ronda los 5.200 metros; el Nevado de Santa Isabel está cerca de los 4.950 metros. Las cifras cambian un poco según la fuente y con el tiempo, porque el hielo de las cumbres se va perdiendo.",
+   "id": 112
+  },
+  {
+   "fuente": "Parque Nacional Natural Los Nevados",
+   "titulo": "Los nevados y volcanes",
+   "texto": "Las cumbres principales son el Nevado del Ruiz, el Nevado de Santa Isabel, el Nevado del Tolima, el Paramillo del Quindío y el Paramillo de Santa Rosa, además del volcán El Cisne. De ellas, tres conservan glaciar (nieve y hielo permanentes): el Ruiz, Santa Isabel y el Tolima; los paramillos y El Cisne ya no tienen hielo permanente. El Nevado del Ruiz es un volcán activo: su erupción de 1985 provocó la avalancha que destruyó Armero, una de las peores tragedias de la historia de Colombia. Por eso su actividad se vigila de forma permanente y el acceso a algunas zonas puede cerrarse según el nivel de alerta volcánica.",
+   "id": 113
+  },
+  {
+   "fuente": "Parque Nacional Natural Los Nevados",
+   "titulo": "Glaciares",
+   "texto": "Los glaciares de los nevados se han reducido mucho en las últimas décadas por el calentamiento global. Algunos, como el de Santa Isabel, están entre los que más rápido desaparecen en Colombia. Pisar el hielo o dejar basura cerca acelera su deterioro.",
+   "id": 114
+  },
+  {
+   "fuente": "Parque Nacional Natural Los Nevados",
+   "titulo": "Ecosistemas",
+   "texto": "En el parque hay cuatro grandes ambientes según la altura: el bosque altoandino (con árboles cubiertos de musgos), el páramo (pajonales, frailejones y lagunas), el superpáramo (suelo de arena y roca con pocas plantas) y la zona nival (nieve y hielo). Los bosques de árbol de papel o colorado (Polylepis) crecen más alto que casi cualquier otro bosque del mundo.",
+   "id": 115
+  },
+  {
+   "fuente": "Parque Nacional Natural Los Nevados",
+   "titulo": "Agua",
+   "texto": "El parque es una fábrica de agua. Los páramos, los musgos y los glaciares guardan el agua de la lluvia y la niebla y la sueltan poco a poco. De aquí nacen ríos que abastecen a muchas ciudades y municipios del Eje Cafetero y del Tolima. Entre sus lagunas más conocidas está la Laguna del Otún.",
+   "id": 116
+  },
+  {
+   "fuente": "Parque Nacional Natural Los Nevados",
+   "titulo": "Lugares conocidos",
+   "texto": "Algunos lugares visitados son el Valle de las Tumbas, la Laguna del Otún, el sector de Brisas y el centro de visitantes. Los senderos habilitados, los horarios y los requisitos de entrada cambian según la temporada y la actividad del volcán: confírmalos con el parque antes de ir.",
+   "id": 117
+  },
+  {
+   "fuente": "Procesos ecológicos del páramo",
+   "titulo": "Cómo se relacionan los frailejones, las plantas invasoras y la humedad del suelo",
+   "texto": "Los frailejones, los musgos, los cojines y el pajonal cubren el suelo del páramo, le dan sombra, atrapan el agua de la niebla y aportan materia orgánica que lo vuelve esponjoso. Cuando los frailejones disminuyen (por quemas, ganado, pisoteo, plagas o cambio climático), el suelo queda más expuesto al sol y al viento y se seca. Un suelo más seco y alterado favorece a plantas invasoras como el retamo espinoso, los pinos o pastos para ganado, que crecen rápido, consumen más agua y no dejan que los frailejones y las plantas nativas vuelvan a crecer. Así se forma un ciclo que se refuerza solo: menos plantas nativas, suelo más seco, más invasoras.",
+   "id": 118
+  },
+  {
+   "fuente": "Procesos ecológicos del páramo",
+   "titulo": "Qué pasa con la regulación del agua cuando el páramo se degrada",
+   "texto": "El páramo regula el agua: sus suelos y plantas la guardan en la época de lluvias y la sueltan poco a poco en la época seca, por eso los ríos que nacen allí llevan agua todo el año. Si el suelo pierde materia orgánica, se compacta o se seca, ya no retiene el agua: con las lluvias fuertes el agua corre de una vez, arrastra suelo y aumenta las crecientes, y en la época seca las quebradas llevan menos agua. Recuperar un suelo de páramo dañado puede tardar décadas, porque las plantas nativas crecen muy despacio.",
+   "id": 119
+  },
+  {
+   "fuente": "Procesos ecológicos del páramo",
+   "titulo": "Por qué la vegetación cambia entre sectores a la misma altura",
+   "texto": "Dos sectores ubicados a una altitud similar pueden presentar vegetación muy diferente sin que exista una alteración humana, porque la altura no es la única variable ambiental. Influyen la cantidad de lluvia y de niebla que recibe cada lado de la montaña, la orientación de la ladera (cuánto sol y viento le llegan), la pendiente, el tipo de suelo y de roca, el drenaje (si el agua se encharca o se escurre), la ceniza y la arena volcánica, la cercanía a lagunas y turberas, y perturbaciones naturales como heladas fuertes, derrumbes o erupciones antiguas.",
+   "id": 120
+  },
+  {
+   "fuente": "Procesos ecológicos del páramo",
+   "titulo": "Microclimas: laderas, viento y niebla",
+   "texto": "En la alta montaña cada ladera tiene su propio microclima. Una ladera que recibe la humedad de los vientos y la niebla tiene suelos más húmedos, con más musgos, cojines y frailejones; una ladera seca o muy expuesta al viento tiene más pajonal, arbustos pequeños o suelo desnudo. En los valles y hondonadas el aire frío se acumula de noche y las heladas son más fuertes. Por eso en un mismo día y a la misma altura se pueden ver paisajes muy diferentes.",
+   "id": 121
+  },
+  {
+   "fuente": "Procesos ecológicos del páramo",
+   "titulo": "Suelos, drenaje y recuperación",
+   "texto": "Los suelos volcánicos jóvenes, como la arena del sector del Ruiz, retienen poca agua y tienen pocos nutrientes, así que allí crecen pocas plantas y muy despacio. Los suelos viejos y oscuros, con mucha materia orgánica, guardan agua y sostienen pajonales, frailejones y turberas. Un lugar que tuvo una erupción, un derrumbe o una helada extrema puede verse diferente durante muchos años, mientras la vegetación se recupera por sí sola.",
+   "id": 122
+  },
+  {
+   "fuente": "Seguridad en la alta montaña",
+   "titulo": "Mal de altura",
+   "texto": "Por encima de unos 2.500 metros el aire tiene menos oxígeno. Si se sube rápido (por ejemplo en carro desde Manizales hasta el Valle de las Tumbas), el cuerpo no alcanza a adaptarse y puede aparecer el mal agudo de montaña: dolor de cabeza junto con náuseas o vómito, cansancio, mareo o mal sueño. Le puede pasar a cualquier persona, aunque esté en buen estado físico. Si tienes síntomas, usa la opción \"Dime qué sientes\" de la app.",
+   "id": 123
+  },
+  {
+   "fuente": "Seguridad en la alta montaña",
+   "titulo": "Qué hacer con síntomas leves",
+   "texto": "Detente y descansa, no sigas subiendo, toma agua y abrígate. Si los síntomas no mejoran en unos 30 minutos o empeoran, lo más efectivo es bajar. No te separes de tu grupo y avísale a tu guía.",
+   "id": 124
+  },
+  {
+   "fuente": "Seguridad en la alta montaña",
+   "titulo": "Señales de alarma",
+   "texto": "Confusión, dificultad para caminar en línea recta, mucho sueño, falta de aire estando en reposo, tos con espuma o labios morados son señales de una emergencia: hay que bajar de inmediato con ayuda y llamar al 123.",
+   "id": 125
+  },
+  {
+   "fuente": "Seguridad en la alta montaña",
+   "titulo": "Cómo prevenirlo",
+   "texto": "Sube despacio, pasa una noche a una altura intermedia si puedes, toma agua con frecuencia, come algo liviano, evita el alcohol y no hagas esfuerzos fuertes las primeras horas.",
+   "id": 126
+  },
+  {
+   "fuente": "Seguridad en la alta montaña",
+   "titulo": "Frío e hipotermia",
+   "texto": "En el páramo la temperatura puede bajar de cero grados, sobre todo de noche y con viento o lluvia. Lleva ropa en capas, chaqueta impermeable, guantes, gorro y medias secas de cambio. Si alguien tiembla mucho, abrígalo y protégelo del viento. Si deja de temblar, se confunde o se pone muy torpe, es una emergencia.",
+   "id": 127
+  },
+  {
+   "fuente": "Seguridad en la alta montaña",
+   "titulo": "Sol",
+   "texto": "A esta altura el sol quema mucho más aunque esté nublado. Usa bloqueador, gafas de sol y gorra, y repite el bloqueador durante el día.",
+   "id": 128
+  },
+  {
+   "fuente": "Seguridad en la alta montaña",
+   "titulo": "Clima y niebla",
+   "texto": "La niebla puede bajar en minutos y hacer perder el sendero. Quédate en los senderos señalizados, no te separes del grupo y revisa la hora de regreso. Si te pierdes, quédate en un lugar seguro y visible y llama al 123.",
+   "id": 129
+  },
+  {
+   "fuente": "Seguridad en la alta montaña",
+   "titulo": "Qué llevar",
+   "texto": "Agua, algo de comer, ropa abrigada en capas, impermeable, bloqueador, gafas de sol, botiquín básico, linterna, documento de identidad y el celular con batería cargada. La app funciona sin señal.",
+   "id": 130
+  },
+  {
+   "fuente": "Cómo preparar y hacer una caminata en los senderos",
+   "titulo": "Guía para caminar en el parque",
+   "texto": "En muchos senderos del parque el ingreso es solo con guía o con un prestador de servicios turísticos autorizado. El guía conoce el camino, lee el clima, sabe qué hacer ante el mal de altura y cuenta la historia y la naturaleza del lugar. Contrata guías locales reconocidos por el parque y no te metas por caminos sin autorización.",
+   "id": 131
+  },
+  {
+   "fuente": "Cómo preparar y hacer una caminata en los senderos",
+   "titulo": "A qué hora empezar la caminata",
+   "texto": "Conviene empezar temprano en la mañana: en el páramo el cielo suele estar más despejado al amanecer, y por la tarde llegan la niebla, la lluvia o el granizo. Fija una hora de regreso y cúmplela aunque no hayas llegado al destino. Lo importante no es llegar a la cima, sino volver bien.",
+   "id": 132
+  },
+  {
+   "fuente": "Cómo preparar y hacer una caminata en los senderos",
+   "titulo": "Ritmo y descansos al caminar en altura",
+   "texto": "En altura se camina despacio, a un ritmo en el que puedas hablar sin ahogarte. Haz pausas cortas, toma agua seguido y come algo cada cierto tiempo. Si alguien del grupo se siente mal, el grupo baja con esa persona: el mejor remedio para el mal de altura es descender. Usa la opción \"Dime qué sientes\" de la app si hay síntomas.",
+   "id": 133
+  },
+  {
+   "fuente": "Cómo preparar y hacer una caminata en los senderos",
+   "titulo": "Aclimatarse antes de una caminata larga",
+   "texto": "Antes de una caminata larga o de subir a más de 4.000 metros, es mejor pasar una o dos noches en un lugar de altura intermedia, como Manizales, Murillo o Santa Rosa de Cabal, y hacer primero un recorrido corto. Subir en un solo día desde tierra caliente hasta el páramo aumenta el riesgo de mal de altura.",
+   "id": 134
+  },
+  {
+   "fuente": "Cómo preparar y hacer una caminata en los senderos",
+   "titulo": "Equipo para el sendero",
+   "texto": "Para caminar en el páramo lleva botas impermeables con buen agarre, ropa por capas, chaqueta para la lluvia y el viento, gorro, guantes, bloqueador solar, gafas de sol, agua y comida. En travesías de varios días también hacen falta carpa, sleeping para bajo cero, estufa, linterna, botiquín y una bolsa para sacar toda la basura.",
+   "id": 135
+  },
+  {
+   "fuente": "Cómo preparar y hacer una caminata en los senderos",
+   "titulo": "Agua para tomar",
+   "texto": "Aunque el agua de las quebradas y lagunas del páramo se vea limpia, no la tomes sin tratarla: puede tener bacterias o parásitos de animales silvestres o del ganado, y cerca del volcán algunas aguas arrastran minerales y ceniza. Lleva desde casa toda el agua que vas a necesitar. Si en una travesía larga tienes que usar agua de una quebrada, hiérvela, fíltrala o usa pastillas para purificarla. En la altura el cuerpo pierde más agua al respirar, así que toma sorbos a menudo aunque no sientas sed.",
+   "id": 136
+  },
+  {
+   "fuente": "Cómo preparar y hacer una caminata en los senderos",
+   "titulo": "Barro, arena volcánica y ríos en el camino",
+   "texto": "Muchos senderos del páramo tienen tramos de barro y turba: camina por el centro del sendero aunque esté embarrado, porque rodear el charco abre caminos nuevos y daña la vegetación. En el sector del Ruiz el suelo es arena volcánica suelta, que resbala en las bajadas. Si hay que cruzar una quebrada crecida después de la lluvia, espera a que baje o devuélvete.",
+   "id": 137
+  },
+  {
+   "fuente": "Cómo preparar y hacer una caminata en los senderos",
+   "titulo": "Perderse en la niebla",
+   "texto": "Si la niebla tapa el camino, detente y espera a que aclare antes de seguir. Nunca salgas del sendero ni tomes atajos. Mantén al grupo junto. Si te pierdes, quédate en un lugar visible y protegido del viento, abrígate y llama al 123. Antes de salir, avisa a alguien a qué sendero vas y a qué hora piensas volver.",
+   "id": 138
+  },
+  {
+   "fuente": "Cómo preparar y hacer una caminata en los senderos",
+   "titulo": "Señalización y mapas del sendero",
+   "texto": "Sigue las señales y los mojones del parque. No confíes solo en el celular: en buena parte del parque no hay señal y la batería se descarga rápido con el frío. Lleva el mapa descargado antes de salir y guarda el celular en un lugar abrigado, cerca del cuerpo.",
+   "id": 139
+  },
+  {
+   "fuente": "Senderos y sectores del Parque Los Nevados",
+   "titulo": "Senderos habilitados y cómo saber cuáles están abiertos",
+   "texto": "El parque tiene varios sectores de ingreso y cada uno tiene sus propios senderos. Qué senderos están abiertos, los horarios, los cupos y si se necesita guía cambian según la temporada, el clima y el nivel de alerta del volcán Nevado del Ruiz. Antes de ir, consulta la información oficial de Parques Nacionales Naturales de Colombia y pregunta en la entrada. Esta app no es una app oficial del parque y no reemplaza esa información.",
+   "id": 140
+  },
+  {
+   "fuente": "Senderos y sectores del Parque Los Nevados",
+   "titulo": "Sector Brisas y Valle de las Tumbas",
+   "texto": "Es el sector más visitado y se llega por carretera desde Manizales. La vía sube por el páramo hasta el Valle de las Tumbas, un paisaje de arena volcánica, rocas y frailejones al pie del Nevado del Ruiz. Allí los recorridos suelen ser cortos, pero se hacen a más de 4.000 metros de altura, así que se camina despacio. El acceso hacia la cumbre del Ruiz ha estado restringido durante años por la actividad del volcán.",
+   "id": 141
+  },
+  {
+   "fuente": "Senderos y sectores del Parque Los Nevados",
+   "titulo": "Laguna del Otún",
+   "texto": "La Laguna del Otún es un lago de origen glaciar a casi 4.000 metros de altura, rodeado de páramo, en el sector de Risaralda y Tolima. Se puede llegar caminando desde el sector de Potosí, en un recorrido de varias horas por el páramo, o en travesías de varios días que suben por el valle del río Otún. Es un sitio Ramsar: no se puede nadar, pescar ni lavar nada en la laguna.",
+   "id": 142
+  },
+  {
+   "fuente": "Senderos y sectores del Parque Los Nevados",
+   "titulo": "Nevado de Santa Isabel",
+   "texto": "El Nevado de Santa Isabel tiene una altura de cerca de 4.950 metros y es el más bajo de los tres nevados con glaciar del parque. El ascenso se hace por el lado de Risaralda, con salida de madrugada, y llega hasta el borde del glaciar. Es una caminata larga y exigente en alta montaña, que se hace solo con guía autorizado y cuando el parque la tiene habilitada. Al hielo no se debe entrar: el glaciar se está derritiendo muy rápido y pisarlo lo daña y es peligroso por las grietas.",
+   "id": 143
+  },
+  {
+   "fuente": "Senderos y sectores del Parque Los Nevados",
+   "titulo": "Paramillo del Quindío y Nevado del Tolima",
+   "texto": "Por el lado del Quindío y del Tolima hay rutas de travesía de varios días que suben desde los bosques de niebla y el Valle de Cocora, o desde Ibagué, hasta los páramos del Paramillo del Quindío y del Nevado del Tolima. El Nevado del Tolima, un volcán de forma casi cónica, tiene una altura de unos 5.200 metros. Son recorridos para personas con experiencia en montaña, con guía, buen equipo, permiso del parque y aclimatación previa.",
+   "id": 144
+  },
+  {
+   "fuente": "Senderos y sectores del Parque Los Nevados",
+   "titulo": "Senderos para familias y principiantes",
+   "texto": "Para quien visita el parque por primera vez lo mejor es un recorrido corto y con guía en el sector de Brisas o cerca del centro de visitantes, donde se ven frailejones, el paisaje volcánico y a veces cóndores y colibríes. Los niños, las personas mayores y quienes tienen enfermedades del corazón o los pulmones deben consultar antes con un médico y no subir a las partes más altas.",
+   "id": 145
+  },
+  {
+   "fuente": "Catálogo de especies",
+   "titulo": "Oso andino (de anteojos)",
+   "texto": "Oso andino (de anteojos) (Tremarctos ornatus) es un mamífero del Parque Los Nevados. Cómo reconocerlo: oso grande de pelaje negro o café oscuro con manchas claras amarillentas o blancas alrededor de los ojos, el hocico y el pecho. Estado: Vulnerable (UICN). Es el único oso de Suramérica. Come sobre todo plantas, como el corazón de las puyas y los frailejones. Cómo comportarse: Aléjate despacio, sin darle la espalda y sin correr. No te acerques para la foto; avisa a un guardaparques del avistamiento.",
+   "id": 146
+  },
+  {
+   "fuente": "Catálogo de especies",
+   "titulo": "Danta de montaña",
+   "texto": "Danta de montaña (Tapirus pinchaque) es un mamífero del Parque Los Nevados. Cómo reconocerlo: mamífero robusto como un cerdo grande, pelaje lanudo negro o café oscuro, nariz alargada en forma de trompa corta, borde blanco en los labios y las orejas. Estado: En peligro (UICN). Dispersa semillas de muchas plantas del bosque altoandino y el páramo. Cómo comportarse: Mantén distancia y guarda silencio. Reporta el avistamiento al guardaparques: ayuda a su monitoreo.",
+   "id": 147
+  },
+  {
+   "fuente": "Catálogo de especies",
+   "titulo": "Puma",
+   "texto": "Puma (Puma concolor) es un mamífero del Parque Los Nevados. Cómo reconocerlo: felino grande de color pardo o canela uniforme, sin manchas, cola larga con la punta oscura. Estado: Preocupación menor (UICN). Es el mayor depredador del parque y rara vez se deja ver. Cómo comportarse: No corras. Hazte ver grande, habla fuerte y retrocede despacio. Mantén a los niños cerca y avisa a un guardaparques.",
+   "id": 148
+  },
+  {
+   "fuente": "Catálogo de especies",
+   "titulo": "Venado de cola blanca",
+   "texto": "Venado de cola blanca (Odocoileus virginianus) es un mamífero del Parque Los Nevados. Cómo reconocerlo: venado de pelaje gris pardo, parte inferior de la cola blanca, los machos con astas ramificadas. Estado: Preocupación menor (UICN); amenazado por cacería en los Andes. En el páramo es más pequeño y de pelaje más denso que en tierra caliente. Cómo comportarse: No lo persigas ni lo alimentes.",
+   "id": 149
+  },
+  {
+   "fuente": "Catálogo de especies",
+   "titulo": "Conejo de páramo",
+   "texto": "Conejo de páramo (Sylvilagus sp.) es un mamífero del Parque Los Nevados. Cómo reconocerlo: conejo pequeño de pelaje pardo grisáceo, orejas cortas y cola pequeña. Estado: Por confirmar. Es alimento de águilas, zorros y pumas. Cómo comportarse: No lo alimentes: la comida humana lo enferma.",
+   "id": 150
+  },
+  {
+   "fuente": "Catálogo de especies",
+   "titulo": "Cóndor andino",
+   "texto": "Cóndor andino (Vultur gryphus) es un ave del Parque Los Nevados. Cómo reconocerlo: ave enorme negra con grandes manchas blancas en las alas, collar blanco de plumas en el cuello y cabeza sin plumas; planea alto con las alas abiertas. Estado: Vulnerable (UICN); muy escaso en Colombia. Sus alas abiertas pueden medir más de 3 metros. Cómo comportarse: Repórtalo a un guardaparques: cada avistamiento cuenta para su conservación.",
+   "id": 151
+  },
+  {
+   "fuente": "Catálogo de especies",
+   "titulo": "Águila paramuna",
+   "texto": "Águila paramuna (Geranoaetus melanoleucus) es un ave del Parque Los Nevados. Cómo reconocerlo: rapaz grande con dorso y pecho gris oscuro, vientre blanco y cola corta en forma de cuña. Estado: Preocupación menor (UICN). Caza conejos y roedores del páramo planeando con el viento. Cómo comportarse: Obsérvala de lejos; no te acerques a los nidos.",
+   "id": 152
+  },
+  {
+   "fuente": "Catálogo de especies",
+   "titulo": "Caracara paramuno (curiquingue)",
+   "texto": "Caracara paramuno (curiquingue) (Phalcoboenus carunculatus) es un ave del Parque Los Nevados. Cómo reconocerlo: rapaz mediana negra con el pecho rayado de blanco, cara desnuda roja o anaranjada y patas amarillas; suele caminar en el suelo. Estado: Preocupación menor (UICN). Busca insectos y gusanos caminando entre los pajonales. Cómo comportarse: No le ofrezcas comida.",
+   "id": 153
+  },
+  {
+   "fuente": "Catálogo de especies",
+   "titulo": "Periquito de los nevados",
+   "texto": "Periquito de los nevados (Bolborhynchus ferrugineifrons) es un ave del Parque Los Nevados. Cómo reconocerlo: loro pequeño de color verde con una franja rojiza o café rojizo en la frente, junto al pico; anda en grupos. Estado: Vulnerable (UICN); solo vive en Colombia. Es endémico de la Cordillera Central de Colombia y depende de los frailejones. Cómo comportarse: No te acerques a sus nidos ni hagas ruido cerca de los grupos.",
+   "id": 154
+  },
+  {
+   "fuente": "Catálogo de especies",
+   "titulo": "Chivito de los nevados",
+   "texto": "Chivito de los nevados (Oxypogon stuebelii) es un ave del Parque Los Nevados. Cómo reconocerlo: colibrí de pico corto, con cresta y una barbita blanca de plumas bajo el pico en el macho; se posa en los frailejones. Estado: Amenazado; solo vive en este parque y sus alrededores (por confirmar categoría). Es uno de los colibríes que viven más alto en el mundo. Cómo comportarse: Obsérvalo sin flash y sin acercarte a las flores donde se alimenta.",
+   "id": 155
+  },
+  {
+   "fuente": "Catálogo de especies",
+   "titulo": "Pato de torrentes",
+   "texto": "Pato de torrentes (Merganetta armata) es un ave del Parque Los Nevados. Cómo reconocerlo: pato delgado que nada en ríos rápidos; el macho con cabeza blanca y rayas negras, la hembra con pecho anaranjado. Estado: Preocupación menor (UICN). Solo vive en ríos limpios y torrentosos: es indicador de agua de buena calidad. Cómo comportarse: No arrojes nada al agua.",
+   "id": 156
+  },
+  {
+   "fuente": "Catálogo de especies",
+   "titulo": "Frailejón",
+   "texto": "Frailejón (Espeletia hartwegiana) es una planta del Parque Los Nevados. Cómo reconocerlo: roseta de hojas afelpadas y plateadas o gris verdosas en la punta de un tronco alto y erguido, cubierto de hojas secas que cuelgan como una falda; hojas sin espinas; flores amarillas como margaritas; suelen verse muchos juntos en el páramo. Estado: Protegida dentro del parque. Crece alrededor de 1 cm por año: un frailejón de 1 metro puede tener cerca de 100 años. Capta agua de la niebla. Cómo comportarse: No arranques sus hojas: le sirven de abrigo contra las heladas. No te sientes ni te recuestes sobre ellos para la foto.",
+   "id": 157
+  },
+  {
+   "fuente": "Catálogo de especies",
+   "titulo": "Árbol de papel (colorado)",
+   "texto": "Árbol de papel (colorado) (Polylepis sp.) es una planta del Parque Los Nevados. Cómo reconocerlo: árbol con tronco y ramas retorcidas; corteza rojiza que se pela en láminas delgadas; hojas muy pequeñas verde oscuro. No es una roseta de hojas. Estado: Bosques amenazados en los Andes. Forma los bosques que crecen más alto en el mundo. Cómo comportarse: No despegues la corteza: protege al árbol del frío.",
+   "id": 158
+  },
+  {
+   "fuente": "Catálogo de especies",
+   "titulo": "Puya",
+   "texto": "Puya (Puya sp.) es una planta del Parque Los Nevados. Cómo reconocerlo: roseta sin tronco alto, pegada al suelo, de hojas duras, rígidas y angostas con espinas como dientes de sierra en los bordes; a veces con una vara floral alta y gruesa en el centro. Estado: Protegida dentro del parque. El oso andino come el corazón tierno de estas plantas. Cómo comportarse: Cuidado con las espinas de los bordes de las hojas.",
+   "id": 159
+  },
+  {
+   "fuente": "Catálogo de especies",
+   "titulo": "Cojines del páramo",
+   "texto": "Cojines del páramo (Distichia muscoides) es una planta del Parque Los Nevados. Cómo reconocerlo: plantas que forman almohadas o colchones verdes, compactos y brillantes, muy bajos, en zonas húmedas y encharcadas. Estado: Ecosistema frágil (turberas). Guardan agua como una esponja y alimentan lagunas y ríos. Cómo comportarse: No camines sobre ellos: una pisada deja huella por años.",
+   "id": 160
+  },
+  {
+   "fuente": "Catálogo de especies",
+   "titulo": "Paja de páramo",
+   "texto": "Paja de páramo (Calamagrostis effusa) es una planta del Parque Los Nevados. Cómo reconocerlo: pasto en macollas o matas densas de hojas delgadas, color amarillo pajizo. Estado: Ecosistema protegido. Protege el suelo del páramo y le da refugio a pequeños animales. Cómo comportarse: No hagas fogatas: el pajonal se quema con mucha facilidad.",
+   "id": 161
+  },
+  {
+   "fuente": "Catálogo de especies",
+   "titulo": "Musgo de turbera",
+   "texto": "Musgo de turbera (Sphagnum sp.) es una planta del Parque Los Nevados. Cómo reconocerlo: musgo esponjoso y empapado, verde claro, rojizo o amarillento, que cubre el suelo húmedo. Estado: Ecosistema frágil (turberas). Puede retener muchas veces su peso en agua. Cómo comportarse: No lo arranques ni lo pises.",
+   "id": 162
+  },
+  {
+   "fuente": "Catálogo de especies",
+   "titulo": "Palma de cera del Quindío",
+   "texto": "Palma de cera del Quindío (Ceroxylon quindiuense) es una planta del Parque Los Nevados. Cómo reconocerlo: palma muy alta y delgada de tronco liso blanquecino con anillos, copa pequeña de hojas en lo alto. Estado: En peligro (UICN); árbol nacional de Colombia. Puede pasar de 50 metros de altura. Crece en las zonas más bajas del parque y sus alrededores. Cómo comportarse: No cortes sus hojas: está prohibido.",
+   "id": 163
+  },
+  {
+   "fuente": "Catálogo de especies",
+   "titulo": "Chocho de páramo (lupino)",
+   "texto": "Chocho de páramo (lupino) (Lupinus alopecuroides) es una planta del Parque Los Nevados. Cómo reconocerlo: espiga floral alta, gruesa y erguida cubierta de pelos plateados como lana, con florecitas violeta entre los pelos; en la base, roseta de hojas plateadas divididas como dedos de una mano. Estado: Protegida dentro del parque. Florece una sola vez en su vida y después muere. La lana plateada que cubre la espiga protege sus flores del frío de la noche. Cómo comportarse: No la arranques ni cortes la espiga: ahí están sus semillas.",
+   "id": 164
+  },
+  {
+   "fuente": "Catálogo de especies",
+   "titulo": "Chite",
+   "texto": "Chite (Hypericum sp.) es arbusto del Parque Los Nevados. Cómo reconocerlo: arbusto bajo y ramificado de hojas pequeñísimas y angostas como agujas, con flores amarillas de cinco pétalos. Estado: Protegida dentro del parque. Es uno de los arbustos más comunes del páramo; sus hojas diminutas pierden poca agua con el sol y el viento. Cómo comportarse: No cortes sus ramas para hacer fuego: está prohibido hacer fogatas en el parque.",
+   "id": 165
+  },
+  {
+   "fuente": "Catálogo de especies",
+   "titulo": "Genciana de páramo",
+   "texto": "Genciana de páramo (Gentianella sp.) es una planta del Parque Los Nevados. Cómo reconocerlo: planta pequeña pegada al suelo con flores en forma de copa o campana, moradas o violeta. Estado: Protegida dentro del parque. Sus flores se cierran cuando se nubla o empieza a hacer frío, y se abren de nuevo con el sol. Cómo comportarse: Mira dónde pisas: es tan pequeña que se pisa sin querer fuera del sendero.",
+   "id": 166
+  }
+ ]
+}

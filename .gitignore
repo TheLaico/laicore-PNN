@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+*.db
+
+# Android
+app-android/**/build/
+app-android/.gradle/
+app-android/local.properties
+*.apk
+
+# Modelos (pesan GB)
+*.gguf
+*.task
+*.litertlm
+
+# Entrenamiento del clasificador: fotos descargadas y entorno
+entrenamiento/datos/
+entrenamiento/.venv/
+web-descargas/publicar/
+
+# Relieve 3D: entorno y teselas descargadas
+web-descargas/.venv-terreno/
+web-descargas/originales/terreno-teselas/

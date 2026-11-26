@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="es"><meta charset="utf-8"><title>Vista de la marca</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600&display=swap" rel="stylesheet">
+<script type="module" src="../../componentes/kumandai-marca.js"></script>
+<style>
+  body { margin: 0; background: #171A19; color: #AEB5B4; font: 14px system-ui; padding: 24px; display: grid; gap: 24px; }
+  .fila { display: flex; gap: 32px; align-items: end; flex-wrap: wrap; }
+  .panel { background: #292E2D; border-radius: 14px; padding: 18px; }
+  figure { margin: 0; text-align: center; display: grid; gap: 8px; justify-items: center; }
+</style>
+<div class="fila">
+  <figure><kumandai-marca ancho="420"></kumandai-marca><figcaption>marca completa · 420 px</figcaption></figure>
+</div>
+<div class="fila panel">
+  <figure><kumandai-marca ancho="160"></kumandai-marca><figcaption>160 px (navegación)</figcaption></figure>
+  <figure><kumandai-marca ancho="96" sin-texto></kumandai-marca><figcaption>96 px · solo emblema</figcaption></figure>
+  <figure><kumandai-marca ancho="40" sin-texto></kumandai-marca><figcaption>40 px</figcaption></figure>
+</div>
+</html>

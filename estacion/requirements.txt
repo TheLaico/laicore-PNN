@@ -1,0 +1,9 @@
+fastapi==0.165.0
+uvicorn[standard]==0.54.0
+sqlmodel==0.0.50
+APScheduler==3.11.3
+qrcode[pil]==8.2
+
+# Desarrollo y pruebas
+httpx==0.28.1
+pytest==9.2.0

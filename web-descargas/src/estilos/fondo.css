@@ -1,0 +1,64 @@
+﻿/*
+  Fondo de la portada: foto real del PNN Los Nevados (Wikimedia Commons, crédito en el pie de página)
+  separada en 4 capas apiladas, todas con la misma geometría para que encajen exactas:
+    cielo  → la foto completa (solo se ve el cielo; lo demás lo tapan las otras capas)
+    atras  → Nevado del Ruiz y laderas del fondo
+    medio  → la montaña del medio
+    frente → la loma verde de adelante
+  componentes/movimiento.js sube cada capa a distinta velocidad al bajar (la de adelante, más rápido):
+  parece un dron que desciende.
+  Encuadre: la foto (16:9) cubre la pantalla exactamente como la original, sin zoom extra. Debajo
+  de la foto cada archivo trae una prolongación (en la capa de adelante, un fundido a negro) que
+  empieza fuera de la pantalla: al subir las capas, eso es lo que aparece abajo, nunca un hueco.
+  Pesos: 1920 px ≈ 450 KB las cuatro; 2560 px ≈ 640 KB (pantallas grandes o de alta densidad).
+  La galería de abajo se encarga del fundido a negro.
+*/
+.fondo-paramo {
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  overflow: hidden;
+  pointer-events: none;
+  background: var(--fondo);
+  --x: 50%; /* encuadre horizontal: en celular se corre hacia la cumbre */
+}
+/* Plano propio para la loma de adelante: queda por encima del título de la portada (z 0) y por
+   debajo de los datos de la portada y del resto de secciones (z 2, en secciones.css). */
+.fondo-paramo--frente {
+  z-index: 1;
+  background: none;
+}
+
+.capa {
+  position: absolute;
+  inset: 0 0 auto 0;
+  height: 170%; /* deja sitio a la prolongación de abajo */
+  /* «cover» calculado sobre la pantalla y la parte 16:9 de la foto, no sobre la capa alta */
+  background: var(--img) var(--x) 0 / max(100vw, 100vh * 16 / 9) auto no-repeat;
+  transform-origin: 50% 100vh; /* crece desde el borde inferior de la pantalla */
+  will-change: transform;
+}
+/* Pie negro de la loma: continúa el fundido que trae la imagen (que llega al negro al 69 % de su
+   ancho mostrado) hacia abajo, sin fin. Al salir de la portada la loma sigue subiendo con la
+   galería y este negro es el fondo del mosaico: no hay una franja oscura que tape las montañas. */
+.capa--frente::after {
+  content: ""; position: absolute; left: 0; right: 0;
+  top: calc(max(100vw, 100vh * 16 / 9) * .69);
+  height: 400vh;
+  background: #050606;
+}
+.capa--cielo  { --img: url("../assets/fondos/capa-cielo-1920.webp"); }
+.capa--atras  { --img: url("../assets/fondos/capa-atras-1920.webp"); }
+.capa--medio  { --img: url("../assets/fondos/capa-medio-1920.webp"); }
+.capa--frente { --img: url("../assets/fondos/capa-frente-1920.webp"); }
+
+@media (min-width: 1921px), (min-resolution: 1.5dppx) {
+  .capa--cielo  { --img: url("../assets/fondos/capa-cielo-2560.webp"); }
+  .capa--atras  { --img: url("../assets/fondos/capa-atras-2560.webp"); }
+  .capa--medio  { --img: url("../assets/fondos/capa-medio-2560.webp"); }
+  .capa--frente { --img: url("../assets/fondos/capa-frente-2560.webp"); }
+}
+
+@media (max-width: 700px) {
+  .fondo-paramo { --x: 40%; }
+}

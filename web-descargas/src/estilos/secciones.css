@@ -1,0 +1,360 @@
+/* Estructura común de los apartados (Inicio, Acerca de, Características, Descargar). */
+@media (prefers-reduced-motion: no-preference) {
+  html { scroll-behavior: smooth; }
+}
+
+/* La sección ocupa todo el ancho (para que su fondo llegue a los bordes)
+   y el contenido se queda dentro de --ancho-max gracias al relleno lateral. */
+.seccion {
+  padding: 140px max(var(--margen), (100% - var(--ancho-max)) / 2 + var(--margen)) 96px;
+  min-height: 100vh;
+  min-height: 100dvh;
+}
+
+/* Solo para lectores de pantalla y buscadores */
+.visualmente-oculto {
+  position: absolute; width: 1px; height: 1px; margin: -1px; padding: 0;
+  overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; border: 0;
+}
+
+/* Portada: una palabra enorme en el centro, datos mínimos en las esquinas de abajo */
+/* La portada mide más que la pantalla: mientras se recorre, .portada-escena queda pegada arriba
+   y las capas del fondo «descienden» (componentes/movimiento.js). Más alto = descenso más lento. */
+.seccion--portada {
+  position: relative;
+  height: 170vh;
+  padding: 0;
+  /* dos escenas superpuestas en la misma celda: título (detrás de la loma) y datos (delante) */
+  display: grid; grid-template: 100% / 100%;
+}
+.portada-escena {
+  grid-area: 1 / 1; align-self: start;
+  position: sticky; top: 0;
+  height: 100vh; height: 100svh;
+  display: grid; place-items: center;
+  padding: 110px 0;
+}
+/* Marca invisible para la barra (ver kumandai-nav.js): «arriba hay cielo claro» solo durante el
+   descenso y un poco más; después la loma tapa el cielo y la barra no debe ponerse clara. */
+.portada-cielo {
+  position: absolute; top: 0; left: 0; width: 1px;
+  height: calc(100% - 85vh);
+  pointer-events: none;
+}
+
+/* Los datos (y todo lo que viene después de la portada) van delante de la loma de adelante */
+.portada-escena--datos { z-index: 2; pointer-events: none; }
+.portada-escena--datos .portada-pie { pointer-events: auto; }
+main > section:not(.seccion--portada), kumandai-pie { position: relative; z-index: 2; }
+
+/* Sin movimiento no hay descenso que recorrer: la portada vuelve a medir una pantalla */
+@media (prefers-reduced-motion: reduce) {
+  .seccion--portada { height: auto; }
+  /* sin la loma que sube, la galería pone su propio fundido a negro */
+  main .galeria { background: linear-gradient(180deg, rgb(5 6 6 / 0) 0, #050606 calc(var(--pad-arriba) - var(--antes))); }
+}
+.portada-centro { position: relative; isolation: isolate; will-change: transform, opacity; }
+/* En PC la loma de adelante sube hasta la mitad de la pantalla por la izquierda y tapaba la «N»:
+   el título se sube un poco (con top, porque transform lo maneja movimiento.js). */
+@media (min-width: 701px) {
+  .portada-centro { top: calc(-13vh + 15px); }
+}
+/* Sombra difusa SOLO detrás del título (no un velo sobre toda la foto): una elipse oscura
+   muy desenfocada que separa las letras blancas de la roca gris sin que se note como mancha. */
+.portada-centro::before {
+  content: ""; position: absolute; z-index: -1;
+  inset: -18% -12%;
+  background: radial-gradient(closest-side, rgb(14 16 15 / .55), rgb(14 16 15 / .3) 55%, rgb(14 16 15 / 0));
+  filter: blur(24px);
+  pointer-events: none;
+}
+
+.portada-titulo {
+  margin: 0; display: grid; justify-items: start;
+  font-weight: 700; line-height: .9; letter-spacing: -.045em;
+  color: #FFFFFF;
+  /* dos sombras: una corta que marca el borde de cada letra y una amplia que la despega */
+  text-shadow: 0 2px 6px rgb(14 16 15 / .35), 0 10px 60px rgb(14 16 15 / .55);
+}
+.portada-titulo__previo {
+  margin: 0 0 .05em .12em;
+  /* «Los» en cursiva pequeña de la misma familia, como en una portada de revista */
+  font-family: "Fraunces", Georgia, serif; font-style: italic;
+  font-size: clamp(26px, 3.4vw, 56px); font-weight: 700; letter-spacing: 0;
+  font-variation-settings: "opsz" 72, "SOFT" 100;
+  /* blanco con sombra suave: la foto va limpia, sin velos, y el texto se defiende solo */
+  color: #FFFFFF;
+  text-shadow: 0 1px 3px rgb(14 16 15 / .5), 0 2px 16px rgb(14 16 15 / .7);
+}
+/* Fraunces: serifa de exhibición con curvas suaves (eje SOFT al máximo), en peso fino a tamaño grande */
+.portada-titulo__palabra {
+  font-family: "Fraunces", Georgia, serif;
+  font-size: clamp(64px, 15vw, 248px);
+  font-weight: 700; letter-spacing: -.025em;
+  font-variation-settings: "opsz" 144, "SOFT" 100;
+}
+
+.portada-pie {
+  position: absolute; inset: auto 0 0 0;
+  padding: 0 max(var(--margen), (100% - var(--ancho-max)) / 2 + var(--margen)) 32px;
+  display: grid; grid-template-columns: 1fr auto 1fr; align-items: end; gap: 16px;
+  font-family: var(--fuente-ui); font-size: 13px; font-weight: 600; letter-spacing: .14em; text-transform: uppercase;
+  color: #FFFFFF;
+  text-shadow: 0 1px 2px rgb(14 16 15 / .7), 0 2px 14px rgb(14 16 15 / .8);
+  isolation: isolate;
+}
+/* Franja oscura difusa solo al pie de la portada: separa los datos de la roca clara
+   sin oscurecer el resto de la foto. */
+.portada-pie::before {
+  content: ""; position: absolute; z-index: -1; inset: -90px 0 0 0;
+  background: linear-gradient(180deg, rgb(14 16 15 / 0), rgb(14 16 15 / .38) 55%, rgb(14 16 15 / .6));
+  pointer-events: none;
+}
+.portada-pie__der { justify-self: end; text-align: right; }
+/* Enlaces que viajan (solo PC): fijos en pantalla; movimiento.js los lleva de abajo a la derecha
+   de la portada hasta la barra, junto a «Descargar». Ocultos hasta que el script los coloca. */
+.enlaces-viajeros {
+  position: fixed; left: 0; top: 0; z-index: 11;
+  display: flex; gap: clamp(20px, 2.4vw, 36px);
+  font-family: var(--fuente-ui); font-size: 13px; font-weight: 600;
+  letter-spacing: .14em; text-transform: uppercase; white-space: nowrap;
+  color: #FFFFFF;
+  text-shadow: 0 1px 2px rgb(14 16 15 / .7), 0 2px 14px rgb(14 16 15 / .8);
+  visibility: hidden;
+  will-change: transform;
+  transition: color .3s ease, text-shadow .3s ease;
+}
+.enlaces-viajeros.colocados { visibility: visible; }
+/* ya en la barra y la barra está sobre el cielo claro: texto oscuro, como el resto de la barra */
+.enlaces-viajeros.sobre-claro { color: #1C211F; text-shadow: none; }
+.enlaces-viajeros a {
+  position: relative; color: inherit; text-decoration: none; padding: 6px 0;
+}
+.enlaces-viajeros a::after {
+  content: ""; position: absolute; left: 0; right: 0; bottom: 0; height: 1px;
+  background: var(--destacado, #B49B62);
+  transform: scaleX(0); transform-origin: left; transition: transform .3s ease;
+}
+@media (hover: hover) { .enlaces-viajeros a:hover::after { transform: scaleX(1); } }
+.enlaces-viajeros a:focus-visible { outline: 1px solid var(--destacado); outline-offset: 4px; }
+@media (max-width: 1000px) { .enlaces-viajeros { display: none; } }
+.portada-bajar {
+  display: grid; justify-items: center; gap: 12px;
+  color: inherit; text-decoration: none;
+}
+/* Línea fina que «cae» hacia la galería */
+.portada-bajar::after {
+  content: ""; width: 1px; height: 44px;
+  background: linear-gradient(180deg, currentColor, transparent);
+  transform-origin: top;
+}
+@media (prefers-reduced-motion: no-preference) {
+  .portada-bajar::after { animation: caer 2.4s cubic-bezier(.65, 0, .35, 1) infinite; }
+}
+@keyframes caer {
+  0% { transform: scaleY(0); opacity: 1; }
+  60% { transform: scaleY(1); opacity: 1; }
+  100% { transform: scaleY(1); opacity: 0; }
+}
+.portada-bajar:focus-visible { outline: 1px solid var(--destacado); outline-offset: 6px; }
+
+@media (max-width: 700px) {
+  .portada-titulo__palabra { font-size: clamp(56px, 19vw, 120px); }
+  .portada-pie { font-size: 11px; padding-bottom: 24px; }
+  .portada-pie__der { display: none; } /* la rejilla conserva su columna: «Desliza» sigue centrado */
+}
+
+/* Galería: el páramo se funde a negro y aparecen cuatro fotos verticales escalonadas */
+.galeria {
+  position: relative;
+  /* margen lateral amplio: las fotos quedan rodeadas de negro */
+  /* arriba, un tramo largo de negro separa el mosaico de la foto de la portada */
+  --pad-arriba: clamp(180px, 16vw, 260px);
+  padding: var(--pad-arriba) max(var(--margen), 9vw) clamp(96px, 12vw, 160px);
+  /* Arriba es transparente: el negro lo pone el pie de la loma de adelante, que sube con esta
+     sección (movimiento.js) y se funde a negro. El negro propio empieza un poco antes del título
+     (--antes), donde la loma ya garantiza negro, para que no haya una cortina que suba. */
+  --antes: 160px;
+  background: linear-gradient(180deg, transparent calc(var(--pad-arriba) - var(--antes)), #050606 calc(var(--pad-arriba) - var(--antes)));
+  color: var(--texto);
+}
+.galeria-fotos {
+  list-style: none; margin: 0 auto; padding: 0;
+  /* el ancho también depende del alto de la pantalla: título, mosaico y texto caben juntos en PC */
+  max-width: min(880px, 100vh);
+  display: grid; grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: clamp(14px, 2vw, 28px);
+}
+/* Escalonado: cada foto baja un poco distinto */
+.galeria-foto { position: relative; --bajada: 0px; margin-top: var(--bajada); }
+.galeria-foto:nth-child(2) { --bajada: clamp(30px, 5vw, 70px); }
+.galeria-foto:nth-child(3) { --bajada: clamp(10px, 1.5vw, 20px); }
+.galeria-foto:nth-child(4) { --bajada: clamp(44px, 7vw, 96px); }
+.galeria-foto img {
+  display: block; width: 100%; height: auto; aspect-ratio: 2 / 3; object-fit: cover;
+  border-radius: 2px;
+  filter: saturate(.85);
+}
+/* Letra grande montada sobre el borde inferior de la foto */
+.galeria-letra {
+  position: absolute; left: 50%; bottom: 0;
+  transform: translate(-50%, 48%);
+  font-size: clamp(64px, 8vw, 132px); font-weight: 600; line-height: 1;
+  color: #F4F3EE;
+  text-shadow: 0 6px 30px rgb(14 16 15 / .45);
+  pointer-events: none;
+}
+.galeria-titulo {
+  margin: 0 0 clamp(32px, 4vh, 56px); text-align: center;
+  font-family: var(--fuente-ui); font-size: clamp(13px, 1.1vw, 16px); font-weight: 600;
+  letter-spacing: .32em; text-transform: uppercase;
+  color: #FFFFFF;
+  text-shadow: 0 1px 2px rgb(14 16 15 / .7), 0 2px 18px rgb(14 16 15 / .85);
+}
+.galeria-texto {
+  margin: clamp(90px, 7vw, 110px) auto 0; max-width: 52ch;
+  text-align: center; text-wrap: balance;
+  font-size: clamp(17px, 1.6vw, 22px); font-weight: 400; line-height: 1.6;
+  color: #E3E2DC;
+}
+
+/* Entrada escalonada (solo si el JS la activa y la persona no pidió menos movimiento) */
+/* Fotos 1 y 3 (las de arriba) llegan deslizándose desde abajo; fotos 2 y 4, desde arriba.
+   Cada foto se mueve entera (con su letra de RUIZ) y va apareciendo mientras viaja. */
+.galeria[data-entrada] .galeria-foto {
+  --desde: 180px;
+  opacity: 0; transform: translateY(var(--desde));
+  transition: opacity 1.6s ease, transform 2.4s cubic-bezier(.22, 1, .36, 1);
+  transition-delay: calc(var(--i, 0) * 220ms);
+}
+.galeria[data-entrada] .galeria-foto:nth-child(even) { --desde: -180px; }
+.galeria[data-entrada] .galeria-texto { opacity: 0; transform: translateY(24px); transition: opacity .9s ease .3s, transform .9s ease .3s; }
+.galeria[data-entrada].visible .galeria-foto,
+.galeria[data-entrada].visible .galeria-texto { opacity: 1; transform: none; }
+
+@media (max-width: 700px) {
+  .galeria { --pad-arriba: 210px; }
+  .galeria-fotos { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 72px 14px; }
+  .galeria-foto:nth-child(2) { --bajada: 48px; }
+  .galeria-foto:nth-child(3) { --bajada: 0px; }
+  .galeria-foto:nth-child(4) { --bajada: 48px; }
+  .galeria-letra { font-size: 22vw; }
+  .galeria-texto { margin-top: 120px; }
+}
+
+/* Después de la galería el páramo ya no se ve: fondo liso de la paleta */
+.seccion--solida { background: var(--fondo); }
+
+/* Sección clara: redefine la paleta solo dentro de ella. Todo lo que usa --fondo, --texto y
+   --texto-2 (incluido el relieve 3D) se adapta solo. */
+.seccion--clara {
+  --fondo: #F5F4EF;
+  --texto: #1C211F;
+  --texto-2: #5A6360;
+  color: var(--texto);
+}
+
+/* Acerca de: cabecera, tres columnas y aviso */
+.acerca-cabecera h2, .bloque-cabecera h2 {
+  margin: 0;
+  font-size: clamp(32px, 4vw, 56px); font-weight: 600; letter-spacing: -.02em; line-height: 1.05;
+  color: var(--texto);
+}
+.acerca-entrada, .bloque-entrada {
+  margin: 16px 0 0; max-width: 52ch; text-wrap: pretty;
+  font-size: clamp(17px, 1.5vw, 21px); line-height: 1.5;
+  color: var(--texto-2);
+}
+.acerca-columnas {
+  margin-top: clamp(40px, 5vw, 64px);
+  display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 0 clamp(28px, 3.5vw, 56px);
+}
+.acerca-item {
+  padding-top: 18px;
+  border-top: 1px solid color-mix(in srgb, var(--texto) 16%, transparent);
+}
+.acerca-item:first-child { border-top-color: var(--destacado); }
+.acerca-num {
+  font-family: var(--fuente-ui); font-size: 12px; letter-spacing: .12em;
+  color: var(--destacado);
+}
+.acerca-item h3 {
+  margin: 10px 0 0;
+  font-size: clamp(19px, 1.6vw, 22px); font-weight: 600; color: var(--texto);
+}
+.acerca-item p {
+  margin: 12px 0 0;
+  font-family: var(--fuente-ui); font-size: 15px; line-height: 1.65;
+  color: var(--texto-2);
+}
+.acerca-item strong { font-weight: 500; color: var(--texto); }
+.acerca-aviso {
+  margin: 36px 0 0; max-width: 70ch;
+  font-family: var(--fuente-ui); font-size: 13px; line-height: 1.5;
+  color: var(--texto-2);
+}
+@media (max-width: 900px) {
+  .acerca-columnas { grid-template-columns: 1fr; gap: 32px; }
+}
+
+/* Características: rejilla de 3×2 (2 columnas en tablet, 1 en celular), mismo lenguaje
+   de líneas finas que la portada y Acerca de */
+.caract-lista {
+  list-style: none; margin: clamp(40px, 5vw, 64px) 0 0; padding: 0;
+  display: grid; grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: clamp(36px, 4vw, 56px) clamp(28px, 3.5vw, 56px);
+}
+.caract-item {
+  padding-top: 20px;
+  border-top: 1px solid color-mix(in srgb, var(--texto) 14%, transparent);
+}
+.caract-item svg {
+  width: 26px; height: 26px; display: block;
+  fill: none; stroke: var(--destacado); stroke-width: 1.4; stroke-linecap: round; stroke-linejoin: round;
+}
+.caract-item h3 {
+  margin: 16px 0 0;
+  font-size: clamp(19px, 1.6vw, 22px); font-weight: 600; color: var(--texto);
+}
+.caract-item p {
+  margin: 10px 0 0;
+  font-family: var(--fuente-ui); font-size: 15px; line-height: 1.65;
+  color: var(--texto-2);
+}
+.caract-item em { font-style: italic; color: var(--texto); }
+
+/* Semáforo: tres puntos de color con su significado */
+.caract-semaforo { display: flex; flex-wrap: wrap; gap: 6px 16px; font-size: 13px !important; }
+.caract-semaforo span { display: inline-flex; align-items: center; gap: 7px; color: var(--texto); }
+.caract-semaforo span::before { content: ""; width: 8px; height: 8px; border-radius: 50%; }
+.caract-semaforo .verde::before { background: #5DBB63; }
+.caract-semaforo .amarillo::before { background: #E8C547; }
+.caract-semaforo .rojo::before { background: #E0604F; }
+
+@media (max-width: 1000px) {
+  .caract-lista { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (max-width: 640px) {
+  .caract-lista { grid-template-columns: 1fr; gap: 32px; }
+}
+
+/* Relieve 3D (apartado Acerca de) */
+.relieve {
+  margin: 56px 0 0;
+  display: grid; gap: 20px;
+}
+.relieve figcaption { max-width: 60ch; }
+.relieve h3 { margin: 0; font-size: clamp(20px, 2vw, 26px); font-weight: 600; color: var(--texto); }
+.relieve figcaption p { margin: 8px 0 0; color: var(--texto-2); line-height: 1.55; }
+@media (min-width: 1100px) {
+  .relieve { grid-template-columns: minmax(0, 2.2fr) minmax(260px, 1fr); align-items: end; gap: 40px; }
+}
+
+/* Provisional mientras se construye cada apartado */
+.seccion > .pendiente {
+  margin: 0;
+  font-size: clamp(28px, 4vw, 48px);
+  font-weight: 600;
+  color: var(--texto);
+}
+.seccion > .pendiente + p { color: var(--texto-2); margin-top: 12px; }

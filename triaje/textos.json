@@ -1,0 +1,103 @@
+{
+  "version": 1,
+  "estado": "borrador",
+  "revisado_por": null,
+  "aviso": "Esta orientación no reemplaza la atención médica.",
+  "niveles": {
+    "rojo": {
+      "titulo": "Baja ya y pide ayuda",
+      "mensaje": "Esto puede ser grave. Hay que bajar ahora mismo.",
+      "acciones": [
+        "Baja de inmediato y acompañado. No esperes a ver si mejora.",
+        "No dejes sola a la persona.",
+        "Avisa al guía o al guardaparques.",
+        "Si puedes, desactiva el modo avión y llama al 123."
+      ]
+    },
+    "amarillo": {
+      "titulo": "Detente y no subas más",
+      "mensaje": "Tus síntomas necesitan atención. No sigas subiendo.",
+      "acciones": [
+        "Detente y descansa al menos 30 minutos.",
+        "No subas más hasta que los síntomas desaparezcan.",
+        "Si no mejoras en 30 minutos, o empeoras, baja.",
+        "No te separes de tu grupo y avísale a tu guía."
+      ]
+    },
+    "verde": {
+      "titulo": "Puedes seguir, con precaución",
+      "mensaje": "Tus síntomas parecen leves. Cuídate y vigila si empeoran.",
+      "acciones": [
+        "Sube más despacio y descansa con frecuencia.",
+        "Si los síntomas empeoran o aparecen otros nuevos, vuelve a consultar."
+      ]
+    },
+    "sin_datos": {
+      "titulo": "No entendí tus síntomas",
+      "mensaje": "No pude reconocer lo que sientes. Respóndeme unas preguntas cortas.",
+      "acciones": [
+        "Responde el cuestionario de síntomas.",
+        "Si te sientes muy mal, estás confundido o te falta el aire estando quieto, baja ya y pide ayuda."
+      ]
+    }
+  },
+  "condiciones": {
+    "alarma_neurologica": [
+      "Si la persona está confundida o no puede caminar bien, no la dejes bajar sola: acompáñala o busca ayuda para moverla.",
+      "No le des comida ni bebida si está muy somnolienta o no responde bien."
+    ],
+    "alarma_respiratoria": [
+      "Que haga el menor esfuerzo posible mientras baja.",
+      "Al descansar, mantenla sentada y abrigada, no acostada."
+    ],
+    "perdida_conciencia": [
+      "Si no responde, acuéstala de lado sobre algo que la aísle del suelo (mochila o chaqueta).",
+      "Revisa que respire."
+    ],
+    "hipotermia_grave": [
+      "Mueve a la persona con suavidad y protégela del viento y del suelo frío.",
+      "Quítale la ropa mojada y abrígala, incluida la cabeza.",
+      "No le frotes los brazos ni las piernas."
+    ],
+    "mal_agudo_montana": [
+      "Toma agua y come algo liviano si lo toleras.",
+      "Evita el alcohol."
+    ],
+    "vomito": [
+      "Toma sorbos pequeños de agua con frecuencia.",
+      "Si vomitas más de una vez, baja."
+    ],
+    "alerta_respiratoria": [
+      "Si te falta el aire incluso estando quieto, o la tos trae flema rosada o con espuma, baja ya: es una señal grave."
+    ],
+    "ascenso_rapido": [
+      "Subiste muy rápido. El cuerpo necesita tiempo para adaptarse: quédate a esta altura o baja un poco."
+    ],
+    "hipotermia_leve": [
+      "Protégete del viento y de la lluvia.",
+      "Cámbiate la ropa mojada y ponte capas secas, gorro y guantes.",
+      "Toma algo caliente y dulce, y come algo.",
+      "Si dejas de temblar pero sigues con frío, o te confundes, es grave: baja ya."
+    ],
+    "congelacion": [
+      "No frotes la zona.",
+      "Caliéntala con el calor de tu cuerpo, por ejemplo con las manos bajo las axilas.",
+      "No la calientes si se puede volver a congelar antes de bajar.",
+      "Baja para que la revisen."
+    ],
+    "cefalea": [
+      "Toma agua y descansa unos minutos."
+    ],
+    "sintomas_leves_altura": [
+      "Bebe agua, come algo liviano y baja el ritmo."
+    ],
+    "deshidratacion": [
+      "Bebe agua en sorbos frecuentes, aunque no tengas sed.",
+      "Si tienes algo salado, cómelo."
+    ],
+    "frio_extremidades": [
+      "Mueve los dedos y ponte guantes o medias secas.",
+      "Si la piel se pone blanca, dura o sin sensibilidad, avisa al guía."
+    ]
+  }
+}

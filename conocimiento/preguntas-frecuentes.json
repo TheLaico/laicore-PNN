@@ -1,0 +1,203 @@
+{
+ "_nota": "Respuestas revisadas que la app da AL INSTANTE, sin pasar por el modelo, cuando la pregunta coincide con una de las 'variantes' (mismas palabras clave; ver PreguntasFrecuentes.kt). Deben decir lo mismo que los documentos de documentos/. Revisar con el parque antes de publicar.",
+ "preguntas": [
+  {
+   "id": "guia",
+   "variantes": ["¿Necesito guía?", "¿Necesito guía para caminar?", "¿Es obligatorio ir con guía?", "¿Puedo ir sin guía?", "¿Hay que contratar un guía?"],
+   "respuesta": "En muchos senderos del parque solo se puede entrar con un guía o un prestador de servicios turísticos autorizado. Además de conocer el camino, el guía lee el clima y sabe qué hacer si alguien se siente mal. Confirma los requisitos con el parque antes de ir, porque cambian según la temporada.",
+   "fuente": "Cómo preparar y hacer una caminata en los senderos › Guía para caminar en el parque"
+  },
+  {
+   "id": "oso",
+   "variantes": ["¿Qué hago si veo un oso?", "¿Qué hago si me encuentro un oso?", "¿Qué hago si aparece un oso?", "¿Qué hago si veo un oso de anteojos?", "¿Qué hago si veo un oso andino?"],
+   "respuesta": "Quédate en calma, no corras y no le des la espalda: aléjate despacio por donde viniste. No te acerques para la foto, no le ofrezcas comida y nunca te pongas entre una osa y su cría. Normalmente el oso se aleja solo si no se siente acorralado. Cuando estés a salvo, avisa a un guardaparques.",
+   "fuente": "Mamíferos del Parque Los Nevados › Qué hacer si ves un oso andino"
+  },
+  {
+   "id": "puma",
+   "variantes": ["¿Qué hago si veo un puma?", "¿Qué hago si me encuentro un puma?", "¿Qué hago si aparece un puma?"],
+   "respuesta": "No corras. Hazte ver grande, habla fuerte y retrocede despacio. Mantén a los niños cerca y avisa a un guardaparques. Es el mayor depredador del parque, pero rara vez se deja ver.",
+   "fuente": "Normas y buenas prácticas en el parque › Fauna"
+  },
+  {
+   "id": "fogata",
+   "variantes": ["¿Puedo hacer una fogata?", "¿Se pueden hacer fogatas?", "¿Por qué no se pueden hacer fogatas?", "¿Puedo prender fuego?"],
+   "respuesta": "No: está prohibido hacer fogatas en el parque. El pajonal se quema con mucha facilidad y un incendio destruye en minutos lo que tardó siglos en crecer. Tampoco dejes colillas.",
+   "fuente": "Normas y buenas prácticas en el parque › Fuego y basura"
+  },
+  {
+   "id": "mascotas",
+   "variantes": ["¿Puedo llevar a mi perro?", "¿Puedo llevar mascotas?", "¿Se permiten mascotas?", "¿Puedo ir con mi perro?", "¿Puedo ir con mi mascota?"],
+   "respuesta": "En la mayoría de áreas protegidas no se permite el ingreso de mascotas; confírmalo con el parque antes de ir. Los perros pueden perseguir, herir o contagiar enfermedades a la fauna silvestre, y su olor espanta a muchos animales.",
+   "fuente": "Otros animales del páramo y cómo observar fauna › Animales domésticos"
+  },
+  {
+   "id": "mal_altura",
+   "variantes": ["¿Qué es el mal de altura?", "¿Qué es el soroche?", "¿Qué hago si me da soroche?", "¿Qué hago si me da mal de altura?", "¿Cómo evito el mal de altura?"],
+   "respuesta": "El mal de altura, o soroche, aparece cuando se sube rápido por encima de unos 2.500 metros: dolor de cabeza junto con náuseas, cansancio o mareo. Si lo sientes, detente, descansa, toma agua y no sigas subiendo; si no mejora en unos 30 minutos, lo mejor es bajar. Para prevenirlo, sube despacio y evita el alcohol. Si tienes síntomas, usa «Dime qué sientes».",
+   "fuente": "Seguridad en la alta montaña › Mal de altura"
+  },
+  {
+   "id": "que_llevar",
+   "variantes": ["¿Qué debo llevar?", "¿Qué ropa debo llevar?", "¿Qué llevo?", "¿Qué necesito llevar?", "¿Qué ropa llevo?"],
+   "respuesta": "Agua, algo de comer, ropa abrigada en capas, chaqueta impermeable, guantes, gorro, bloqueador, gafas de sol, botiquín básico, linterna, documento de identidad y el celular cargado. Esta app funciona sin señal.",
+   "fuente": "Seguridad en la alta montaña › Qué llevar"
+  },
+  {
+   "id": "emergencia",
+   "variantes": ["¿Qué hago en una emergencia?", "¿A qué número llamo en una emergencia?", "¿Cuál es el número de emergencias?", "¿A quién llamo si hay un accidente?"],
+   "respuesta": "Llama al 123 y avisa a un guardaparques. Si alguien tiene confusión, falta de aire estando quieto o los labios morados, hay que bajar de inmediato con ayuda. Registrar tu visita con el QR de la estación ayuda a que sepan dónde buscarte.",
+   "fuente": "Normas y buenas prácticas en el parque › Emergencias"
+  },
+  {
+   "id": "perderse",
+   "variantes": ["¿Qué hago si me pierdo?", "¿Qué hago si me pierdo en la niebla?", "¿Qué hago si me extravío?"],
+   "respuesta": "Detente y espera a que aclare; nunca salgas del sendero ni tomes atajos. Mantén al grupo junto, busca un lugar visible y protegido del viento, abrígate y llama al 123. Antes de salir, avisa a alguien a qué sendero vas y a qué hora piensas volver.",
+   "fuente": "Cómo preparar y hacer una caminata en los senderos › Perderse en la niebla"
+  },
+  {
+   "id": "senal",
+   "variantes": ["¿Hay señal de celular?", "¿Hay señal en el parque?", "¿Hay internet en el parque?", "¿Funciona el celular en el parque?"],
+   "respuesta": "En buena parte del parque no hay señal, y con el frío la batería se descarga rápido. Esta app funciona sin internet. Lleva el mapa descargado y el celular en un lugar abrigado, cerca del cuerpo.",
+   "fuente": "Cómo preparar y hacer una caminata en los senderos › Señalización y mapas del sendero"
+  },
+  {
+   "id": "volcan_activo",
+   "variantes": ["¿El Nevado del Ruiz es un volcán activo?", "¿El Ruiz es un volcán activo?", "¿Es peligroso el volcán?", "¿El volcán está activo?"],
+   "respuesta": "Sí. El Nevado del Ruiz es un volcán activo y el Servicio Geológico Colombiano lo vigila día y noche. Según el nivel de alerta, el parque puede cerrar sectores, así que antes de ir consulta el boletín del volcán y la información oficial del parque.",
+   "fuente": "Historia del volcán Nevado del Ruiz y de los glaciares › Los niveles de alerta del volcán"
+  },
+  {
+   "id": "edad_frailejon",
+   "variantes": ["¿Cuántos años puede tener un frailejón?", "¿Cuánto vive un frailejón?", "¿Cuánto crece un frailejón?", "¿Qué edad tiene un frailejón?"],
+   "respuesta": "El frailejón crece apenas un centímetro al año, así que uno de un metro puede tener cerca de cien años, y los más altos, varios siglos. Por eso no hay que arrancarle las hojas ni sentarse sobre él.",
+   "fuente": "El páramo y los frailejones › Cómo crece un frailejón"
+  },
+  {
+   "id": "ingreso",
+   "variantes": ["¿Cuánto cuesta la entrada?", "¿Cuál es el horario?", "¿A qué hora abren?", "¿Cuánto vale entrar?", "¿Hay que pagar entrada?", "¿Cuál es el precio de la entrada?"],
+   "respuesta": "Los horarios, los cupos y los costos de ingreso cambian según la temporada y el nivel de alerta del volcán. Consulta la información oficial de Parques Nacionales Naturales de Colombia antes de viajar; esta app no es una app oficial del parque.",
+   "fuente": "Normas y buenas prácticas en el parque › Antes de ir"
+  },
+  {
+   "id": "alimentar",
+   "variantes": ["¿Puedo darle comida a los animales?", "¿Puedo alimentar a los animales?", "¿Les puedo dar comida a las aves?"],
+   "respuesta": "No. La comida humana enferma a los animales y les cambia el comportamiento. Obsérvalos de lejos, sin perseguirlos, sin hacer ruido y sin flash.",
+   "fuente": "Normas y buenas prácticas en el parque › Fauna"
+  },
+  {
+   "id": "plantas",
+   "variantes": ["¿Puedo llevarme una planta?", "¿Puedo llevarme una flor?", "¿Puedo arrancar un frailejón?", "¿Puedo coger flores?"],
+   "respuesta": "No. No arranques plantas, hojas, musgos ni flores, y no te lleves semillas. Muchas plantas del páramo tardan décadas en crecer y casi siempre mueren fuera de su ambiente.",
+   "fuente": "Normas y buenas prácticas en el parque › Plantas"
+  },
+  {
+   "id": "kumandai",
+   "variantes": ["¿Qué significa Kumanday?", "¿Qué significa KumandAI?", "¿Por qué se llama KumandAI?"],
+   "respuesta": "Kumanday es el nombre indígena del Nevado del Ruiz y suele traducirse como «nariz blanca» o «montaña blanca», por su cumbre cubierta de nieve. KumandAI une ese nombre con la sigla de inteligencia artificial.",
+   "fuente": "Historia del Parque Los Nevados › Kumanday, el nombre indígena del Nevado del Ruiz"
+  },
+  {
+   "id": "oficial",
+   "variantes": ["¿Esta app es oficial?", "¿Es la app oficial del parque?", "¿La app es del parque?"],
+   "respuesta": "No. Esta app no es oficial de Parques Nacionales Naturales de Colombia: es un proyecto independiente. Para horarios, cupos y normas, consulta siempre la información oficial del parque.",
+   "fuente": "Normas y buenas prácticas en el parque › Antes de ir"
+  },
+  {
+   "id": "frio",
+   "variantes": ["¿Qué tan frío hace?", "¿Hace mucho frío?", "¿Qué temperatura hace?", "¿Qué temperatura hace en el páramo?"],
+   "respuesta": "En el páramo la temperatura puede bajar de cero grados, sobre todo de noche y con viento o lluvia, y el sol quema mucho aunque esté nublado. Lleva ropa en capas, chaqueta impermeable, guantes, gorro, bloqueador y gafas de sol.",
+   "fuente": "Seguridad en la alta montaña › Frío e hipotermia"
+  },
+  {
+   "id": "basura",
+   "variantes": ["¿Dónde boto la basura?", "¿Qué hago con la basura?", "¿Puedo dejar basura?"],
+   "respuesta": "Llévate toda tu basura de regreso, incluidas las colillas y los empaques pequeños, y no arrojes nada a lagunas ni ríos.",
+   "fuente": "Normas y buenas prácticas en el parque › Fuego y basura"
+  },
+  {
+   "id": "paramo",
+   "variantes": ["¿Qué es el páramo?", "¿Qué es un páramo?", "¿Qué es el páramo de los nevados?"],
+   "respuesta": "El páramo es un ecosistema de alta montaña, entre el límite del bosque y las nieves, con pajonales, frailejones, cojines y lagunas. Solo existe en los Andes del norte y en algunas montañas de Centroamérica, y Colombia tiene cerca de la mitad de los páramos del mundo. Su clima cambia muy rápido: en un mismo día puede haber sol fuerte, niebla, lluvia y heladas.",
+   "fuente": "El páramo y los frailejones › Qué es un páramo"
+  },
+  {
+   "id": "paramo_agua",
+   "variantes": ["¿Por qué es importante el páramo?", "¿Para qué sirve el páramo?", "¿Por qué el páramo es una esponja?", "¿Por qué hay que cuidar el páramo?"],
+   "respuesta": "Porque es una fábrica de agua. Sus suelos oscuros y porosos, los musgos y los cojines retienen el agua de la lluvia y de la niebla y la sueltan despacio, incluso en época seca. Por eso de los páramos nacen muchos de los ríos que abastecen a las ciudades. Pisar fuera del sendero compacta el suelo y le quita esa capacidad por muchos años.",
+   "fuente": "El páramo y los frailejones › Por qué el páramo es una esponja de agua"
+  },
+  {
+   "id": "altura",
+   "variantes": ["¿Cuál es la montaña más alta del parque?", "¿Cuál es el nevado más alto?", "¿Qué altura tiene el parque?", "¿Qué tan alto es el Nevado del Ruiz?", "¿Cuánto mide el Nevado del Ruiz?"],
+   "respuesta": "La cumbre más alta es la del volcán Nevado del Ruiz, a más de 5.300 metros sobre el nivel del mar. El parque empieza en unos 2.600 metros, en el bosque altoandino, y buena parte de los recorridos están por encima de los 3.500 metros, donde hay menos oxígeno y se puede sentir mal de altura.",
+   "fuente": "Parque Nacional Natural Los Nevados › Altitud"
+  },
+  {
+   "id": "animales",
+   "variantes": ["¿Qué animales hay en el parque?", "¿Qué animales puedo ver?", "¿Qué animales puedo encontrar?", "¿Qué animales se ven en el parque?", "¿Cuáles son los animales del parque?","¿Qué fauna hay en el parque?", "¿Qué animales viven en el páramo?"],
+   "respuesta": "Entre los mamíferos están el oso andino, el puma, la danta de montaña, el venado de cola blanca y el conejo de páramo; entre las aves, el cóndor andino y colibríes como el chivito de los nevados. También hay ranas, zorros y tigrillos. Muchos son tímidos: para verlos, ve temprano en la mañana o al final de la tarde, en silencio, sin flash y sin salir del sendero.",
+   "fuente": "Otros animales del páramo y cómo observar fauna › Cómo observar fauna sin molestarla"
+  },
+  {
+   "id": "basura_encontrada",
+   "variantes": ["Encontré basura, ¿qué hago?", "Encontré basura en el sendero", "Encontré basura en el páramo","¿Qué hago si encuentro basura?", "¿Qué hago si veo basura en el sendero?", "¿Recojo la basura que encuentre?", "¿Debo recoger la basura de otros?", "Hay basura en el sendero"],
+   "respuesta": "Si es seguro, recógela y llévatela de regreso en tu bolsa de basura: así evitas que un animal se la coma o que el viento la lleve a una laguna. No toques con las manos vidrios rotos, jeringas ni cosas cortantes o sucias; usa guantes o una bolsa, o déjalas y avísale a un guardaparques. Si es mucha basura o algo grande, cuéntale a un guardaparques dónde está. ¡Gracias por cuidar el páramo!",
+   "fuente": "Normas y buenas prácticas en el parque › Si encuentras basura en el sendero"
+  },
+  {
+   "id": "reportar",
+   "variantes": ["¿Qué hago si una persona está molestando un animal?", "¿Qué hago si alguien molesta a un animal?", "¿Qué hago si veo a alguien persiguiendo animales?", "¿Qué hago si veo a alguien haciendo una fogata?", "¿Qué hago si alguien hace una fogata?", "¿Qué hago si alguien prende fuego?", "¿Qué hago si alguien caza animales?","¿Qué hago si alguien deja basura?", "¿Qué hago si alguien arranca plantas?", "¿Qué hago si veo a alguien cazando?", "¿Qué hago si veo a alguien dañando el parque?", "¿A quién le aviso si alguien daña el parque?"],
+   "respuesta": "No te enfrentes ni pongas en riesgo tu seguridad. Si te sientes cómodo, recuérdale la norma con amabilidad: muchas veces la gente no sabe el daño que hace. Luego avisa a un guardaparques o en la entrada del parque y cuéntales qué pasó, dónde y cuándo. Si hay un incendio o un animal herido, llama al 123.",
+   "fuente": "Normas y buenas prácticas en el parque › Si ves a alguien molestando animales o dañando el parque"
+  },
+  {
+   "id": "agua_tomar",
+   "variantes": ["¿Se puede tomar el agua del páramo?", "¿Se puede tomar agua de las quebradas?", "¿Se puede tomar agua del río?", "¿Se puede tomar agua de la laguna?", "¿El agua del páramo es potable?", "¿Puedo tomar agua de los ríos?", "¿Dónde consigo agua para tomar?"],
+   "respuesta": "Mejor no sin tratarla. Aunque el agua de quebradas y lagunas se vea limpia, puede tener bacterias o parásitos de animales o del ganado, y cerca del volcán algunas aguas arrastran minerales y ceniza. Lleva desde casa toda el agua que vas a necesitar y, si en una travesía tienes que usar agua de una quebrada, hiérvela, fíltrala o purifícala con pastillas. En la altura toma sorbos a menudo aunque no sientas sed.",
+   "fuente": "Cómo preparar y hacer una caminata en los senderos › Agua para tomar"
+  },
+  {
+   "id": "amenazados",
+   "variantes": ["¿Qué animales están en peligro de extinción?", "¿Qué animales están en peligro?", "¿Qué animales están amenazados?", "¿Hay animales en peligro de extinción?", "¿Qué especies están en peligro?"],
+   "respuesta": "La danta de montaña está En peligro según la UICN. El oso andino, el cóndor andino y el periquito de los nevados son Vulnerables, y el chivito de los nevados está amenazado y solo vive en este parque y sus alrededores. Entre las plantas, la palma de cera del Quindío también está En peligro. Si ves alguno, no te acerques y avísale a un guardaparques.",
+   "fuente": "Catálogo de especies › Danta de montaña"
+  },
+  {
+   "id": "cuantos_nevados",
+   "variantes": ["¿Cuántos nevados son?", "¿Cuántos nevados hay?", "¿Cuántos nevados tiene el parque?", "¿Cuáles son los nevados del parque?", "¿Qué nevados hay?"],
+   "respuesta": "Las cumbres principales del parque son seis: el Nevado del Ruiz, el Nevado de Santa Isabel, el Nevado del Tolima, el Paramillo del Quindío, el Paramillo de Santa Rosa y el volcán El Cisne. De ellas, tres conservan glaciar: el Ruiz, Santa Isabel y el Tolima. El Ruiz es un volcán activo y se vigila de forma permanente.",
+   "fuente": "Parque Nacional Natural Los Nevados › Los nevados y volcanes"
+  },
+  {
+   "id": "donde_queda",
+   "variantes": ["¿Dónde queda el parque?", "¿Dónde queda el Parque Los Nevados?","¿Qué tan grande es el parque?", "¿En qué departamentos está el parque?"],
+   "respuesta": "Está en la Cordillera Central de Colombia, entre Caldas, Risaralda, Quindío y Tolima, cerca de Manizales, Pereira, Armenia e Ibagué. Tiene cerca de 58.000 hectáreas, se creó en 1974 y lo administra Parques Nacionales Naturales de Colombia.",
+   "fuente": "Parque Nacional Natural Los Nevados › Qué es y dónde queda"
+  },
+  {
+   "id": "como_llegar",
+   "variantes": ["¿Cómo llego al parque?", "¿Cómo llego desde Manizales?", "¿Cómo llego al Nevado del Ruiz?", "¿Cómo llego al Valle de las Tumbas?", "¿Cómo se llega al parque?"],
+   "respuesta": "El sector más visitado, Brisas, se alcanza por carretera desde Manizales: la vía sube por el páramo hasta el Valle de las Tumbas, al pie del Nevado del Ruiz. Allí se camina a más de 4.000 metros, así que ve despacio. El acceso a la cumbre del Ruiz ha estado restringido por la actividad del volcán; confirma con el parque qué está abierto.",
+   "fuente": "Senderos y sectores del Parque Los Nevados › Sector Brisas y Valle de las Tumbas"
+  },
+  {
+   "id": "primera_vez",
+   "variantes": ["¿Cuál es el sendero más fácil?", "¿Qué sendero es fácil?", "¿Puedo ir con niños?", "¿Es mi primera vez, qué me recomiendas?", "¿Qué recorrido es para principiantes?"],
+   "respuesta": "Si es tu primera vez, lo mejor es un recorrido corto y con guía en el sector de Brisas o cerca del centro de visitantes, donde se ven frailejones, el paisaje volcánico y a veces cóndores y colibríes. Los niños, las personas mayores y quienes tienen enfermedades del corazón o los pulmones deben consultar antes con un médico y no subir a las partes más altas.",
+   "fuente": "Senderos y sectores del Parque Los Nevados › Senderos para familias y principiantes"
+  },
+  {
+   "id": "hora_salir",
+   "variantes": ["¿A qué hora es mejor ir?", "¿A qué hora debo salir?", "¿A qué hora empiezo la caminata?", "¿Es mejor ir en la mañana o en la tarde?"],
+   "respuesta": "Temprano en la mañana: al amanecer el cielo suele estar más despejado, y por la tarde llegan la niebla, la lluvia o el granizo. Fija una hora de regreso y cúmplela aunque no hayas llegado al destino. Lo importante no es llegar a la cima, sino volver bien.",
+   "fuente": "Cómo preparar y hacer una caminata en los senderos › A qué hora empezar la caminata"
+  },
+  {
+   "id": "acampar",
+   "variantes": ["¿Puedo acampar?", "¿Se puede acampar en el parque?", "¿Dónde puedo dormir?", "¿Puedo llevar carpa?"],
+   "respuesta": "No tengo la información de dónde se puede acampar: confírmalo con el parque antes de ir. Las travesías de varios días se hacen con guía y permiso del parque, y para ellas hace falta carpa, sleeping para bajo cero, estufa, linterna, botiquín y una bolsa para sacar toda la basura.",
+   "fuente": "Cómo preparar y hacer una caminata en los senderos › Equipo para el sendero"
+  }
+ ]
+}

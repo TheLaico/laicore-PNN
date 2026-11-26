@@ -1,0 +1,60 @@
+fotos por clase: {'oso_andino': 300, 'danta_montana': 300, 'puma': 300, 'venado_cola_blanca': 300, 'conejo_paramo': 300, 'condor_andino': 450, 'aguila_paramuna': 450, 'caracara_paramuno': 450, 'periquito_nevados': 255, 'chivito_nevados': 300, 'pato_torrentes': 300, 'frailejon': 300, 'polylepis': 300, 'puya': 300, 'cojines': 300, 'pajonal': 300, 'musgo_sphagnum': 300, 'palma_cera': 300, 'lupino_paramo': 300, 'chite': 300, 'genciana': 300, 'otro': 1987}
+[cabeza 1/6] pérdida 1.812 · validación 70.4% · 364 s
+[cabeza 2/6] pérdida 1.555 · validación 68.6% · 292 s
+[cabeza 3/6] pérdida 1.493 · validación 66.7% · 285 s
+[cabeza 4/6] pérdida 1.444 · validación 70.5% · 278 s
+[cabeza 5/6] pérdida 1.381 · validación 73.2% · 251 s
+[cabeza 6/6] pérdida 1.360 · validación 72.6% · 250 s
+[ajuste 1/6] pérdida 1.205 · validación 77.0% · 395 s
+[ajuste 2/6] pérdida 1.087 · validación 80.8% · 388 s
+[ajuste 3/6] pérdida 1.018 · validación 81.6% · 390 s
+[ajuste 4/6] pérdida 0.978 · validación 82.9% · 387 s
+[ajuste 5/6] pérdida 0.940 · validación 83.2% · 384 s
+[ajuste 6/6] pérdida 0.922 · validación 84.0% · 381 s
+C:\Users\rbx56\OneDrive\Desktop\WORK\HAKATHON\PNN-NEVADOS\entrenamiento\entrenar.py:201: DeprecationWarning: You are using the legacy TorchScript-based ONNX export. Starting in PyTorch 2.9, the new torch.export-based ONNX exporter has become the default. Learn more about the new export logic: https://docs.pytorch.org/docs/stable/onnx_export.html. For exporting control flow: https://pytorch.org/tutorials/beginner/onnx/export_control_flow_model_to_onnx_tutorial.html
+  torch.onnx.export(
+{
+  "validacion": 0.8398,
+  "por_clase": {
+    "oso_andino": "37/50",
+    "danta_montana": "40/41",
+    "puma": "41/51",
+    "venado_cola_blanca": "37/49",
+    "conejo_paramo": "45/52",
+    "condor_andino": "58/66",
+    "aguila_paramuna": "47/65",
+    "caracara_paramuno": "53/57",
+    "periquito_nevados": "43/49",
+    "chivito_nevados": "42/43",
+    "pato_torrentes": "36/38",
+    "frailejon": "45/47",
+    "polylepis": "34/38",
+    "puya": "35/40",
+    "cojines": "41/43",
+    "pajonal": "44/48",
+    "musgo_sphagnum": "38/42",
+    "palma_cera": "44/44",
+    "lupino_paramo": "28/30",
+    "chite": "42/49",
+    "genciana": "46/52",
+    "otro": "225/317"
+  },
+  "confusiones": [
+    "otro -> puma: 11",
+    "otro -> genciana: 9",
+    "aguila_paramuna -> condor_andino: 8",
+    "otro -> aguila_paramuna: 8",
+    "otro -> venado_cola_blanca: 7",
+    "oso_andino -> danta_montana: 6",
+    "aguila_paramuna -> otro: 6",
+    "otro -> caracara_paramuno: 6",
+    "otro -> condor_andino: 6",
+    "venado_cola_blanca -> otro: 5",
+    "otro -> conejo_paramo: 5",
+    "otro -> oso_andino: 5",
+    "otro -> periquito_nevados: 5",
+    "chite -> pajonal: 4",
+    "otro -> pajonal: 4"
+  ]
+}
+Exportado: C:\Users\rbx56\OneDrive\Desktop\WORK\HAKATHON\PNN-NEVADOS\especies\clasificador.onnx

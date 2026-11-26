@@ -1,0 +1,48 @@
+{
+  "arm_vertices": 182,
+  "cape_pieces": 19,
+  "tolerance_m": 0.0015,
+  "stalk_rings": 26,
+  "actions": {
+    "Blink": {
+      "max_vertices_inside": 0,
+      "worst_frame": 0,
+      "max_depth_mm": 0.0,
+      "frames_with_clipping": 0,
+      "frames": 13,
+      "stalk_leaf_crossings": 0,
+      "stalk_rings_touching_leaf": 0,
+      "stalk_min_clearance_mm": 20.9
+    },
+    "Greeting": {
+      "max_vertices_inside": 2,
+      "worst_frame": 19,
+      "max_depth_mm": 2.5,
+      "frames_with_clipping": 6,
+      "frames": 61,
+      "stalk_leaf_crossings": 0,
+      "stalk_rings_touching_leaf": 0,
+      "stalk_min_clearance_mm": 20.8
+    },
+    "Idle": {
+      "max_vertices_inside": 0,
+      "worst_frame": 0,
+      "max_depth_mm": 0.0,
+      "frames_with_clipping": 0,
+      "frames": 73,
+      "stalk_leaf_crossings": 0,
+      "stalk_rings_touching_leaf": 0,
+      "stalk_min_clearance_mm": 19.7
+    },
+    "Thinking": {
+      "max_vertices_inside": 1,
+      "worst_frame": 2,
+      "max_depth_mm": 2.0,
+      "frames_with_clipping": 4,
+      "frames": 73,
+      "stalk_leaf_crossings": 0,
+      "stalk_rings_touching_leaf": 0,
+      "stalk_min_clearance_mm": 20.5
+    }
+  }
+}

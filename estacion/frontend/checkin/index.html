@@ -1,0 +1,276 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Check-in · PNN Los Nevados</title>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><path d='M2 28 13 8l6 11 3-5 8 14z' fill='%231f5d4c'/><path d='m13 8 3 5.5-3-1.5-2.5 2z' fill='white'/></svg>">
+  <link rel="stylesheet" href="/comun/estilos.css">
+  <style>
+    .pestanas { display: flex; gap: 8px; margin-bottom: 20px; }
+    .pestanas button { flex: 1; background: #fff; color: var(--suave); border: 2px solid var(--borde); }
+    .pestanas button[aria-selected="true"] { color: var(--primario); border-color: var(--primario); background: #e6f0ec; }
+
+    .formulario { display: grid; grid-template-columns: 1fr 1fr; gap: 0 24px; }
+    .formulario .ancho { grid-column: 1 / -1; }
+    @media (max-width: 760px) { .formulario { grid-template-columns: 1fr; } }
+
+    .contador { display: flex; align-items: center; gap: 12px; }
+    .contador button { width: 64px; min-height: 64px; padding: 0; font-size: 1.6rem;
+      background: #fff; color: var(--primario); border-color: var(--borde); }
+    .contador output { min-width: 3ch; text-align: center; font-size: 2rem; font-weight: 700;
+      font-variant-numeric: tabular-nums; }
+
+    .exito { display: grid; grid-template-columns: auto 1fr; gap: 32px; align-items: center; }
+    .exito img { width: 300px; height: 300px; image-rendering: pixelated; border-radius: 8px;
+      border: 1px solid var(--borde); }
+    .exito .codigo { font-size: 3.2rem; color: var(--primario); }
+    .exito ol { padding-left: 1.2em; margin: 12px 0 0; }
+    .exito ol li { margin-bottom: 6px; }
+    @media (max-width: 760px) {
+      .exito { grid-template-columns: 1fr; justify-items: center; text-align: center; }
+      .exito img { width: min(300px, 80vw); height: auto; }
+      .exito ol { text-align: left; }
+    }
+
+    #codigoSalida { font-size: 2.4rem; text-align: center; text-transform: uppercase;
+      font-family: ui-monospace, Consolas, monospace; letter-spacing: 0.3em; }
+    .bienvenida { text-align: center; padding: 24px 0; }
+    .bienvenida .grande { font-size: 2rem; font-weight: 700; color: var(--verde); }
+  </style>
+</head>
+<body>
+  <header class="barra">
+    <div class="marca">PNN Los Nevados<small>Registro de visitantes</small></div>
+    <div class="espacio"></div>
+    <div class="dato" id="reloj">—</div>
+  </header>
+
+  <main class="contenedor">
+    <div class="pestanas" role="tablist">
+      <button role="tab" id="tabEntrada" aria-selected="true">Entrada</button>
+      <button role="tab" id="tabSalida" aria-selected="false">Salida</button>
+    </div>
+
+    <!-- ENTRADA -->
+    <section id="vistaEntrada" class="tarjeta">
+      <form id="formEntrada" class="formulario" novalidate>
+        <div class="campo">
+          <label for="responsable">Nombre del responsable del grupo</label>
+          <input id="responsable" autocomplete="off" required minlength="2" maxlength="80">
+        </div>
+        <div class="campo">
+          <label for="contacto">Celular de contacto <span class="ayuda">(opcional)</span></label>
+          <input id="contacto" inputmode="tel" autocomplete="off" maxlength="80">
+        </div>
+        <div class="campo">
+          <label>Personas en el grupo</label>
+          <div class="contador">
+            <button type="button" id="menos" aria-label="Una persona menos">−</button>
+            <output id="personas">1</output>
+            <button type="button" id="mas" aria-label="Una persona más">+</button>
+          </div>
+        </div>
+        <div class="campo">
+          <label for="sendero">Sendero</label>
+          <select id="sendero" required></select>
+        </div>
+        <div class="campo ancho">
+          <label for="regreso">Hora estimada de regreso a esta estación</label>
+          <input id="regreso" type="time" required style="max-width: 220px">
+          <div class="chips" id="atajos"></div>
+        </div>
+        <div class="campo ancho">
+          <div id="errorEntrada" class="error oculto" role="alert"></div>
+        </div>
+        <div class="ancho">
+          <button class="btn-primario btn-grande" id="registrar">Registrar entrada</button>
+        </div>
+      </form>
+
+      <div id="resultado" class="exito oculto">
+        <img id="qr" alt="Código QR de la visita">
+        <div>
+          <h2 id="saludo">¡Buen recorrido!</h2>
+          <p class="ayuda" style="margin: 8px 0 4px">Código de la visita</p>
+          <div class="codigo" id="codigo">—</div>
+          <p id="resumenVisita" style="margin: 8px 0 0"></p>
+          <ol>
+            <li>Abre la app <b>Guardián de altura</b> y escanea este QR.</li>
+            <li>Al volver, haz la salida con el código.</li>
+            <li>Si no regresas a tiempo, el guardaparques recibe una alerta.</li>
+          </ol>
+          <button class="btn-secundario" id="nuevo" style="margin-top: 16px">Registrar otro grupo</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- SALIDA -->
+    <section id="vistaSalida" class="tarjeta oculto">
+      <form id="formSalida" novalidate>
+        <div class="campo">
+          <label for="codigoSalida">Código de la visita</label>
+          <input id="codigoSalida" maxlength="6" autocomplete="off" autocapitalize="characters" spellcheck="false">
+        </div>
+        <div id="errorSalida" class="error oculto campo" role="alert"></div>
+        <button class="btn-primario btn-grande">Registrar salida</button>
+      </form>
+      <div id="bienvenida" class="bienvenida oculto">
+        <div class="grande">¡Bienvenidos de vuelta!</div>
+        <p id="detalleSalida"></p>
+        <button class="btn-secundario" id="otraSalida">Registrar otra salida</button>
+      </div>
+    </section>
+  </main>
+
+  <script src="/comun/api.js"></script>
+  <script>
+    const $ = (id) => document.getElementById(id);
+    let personas = 1;
+    let fechaEstacion = null;      // "2026-11-26"
+    let horaEstacion = null;       // Date con la hora de la estación
+    let temporizadorReinicio = null;
+
+    // ---------- Reloj de la estación (la fecha de regreso se toma de aquí) ----------
+    async function sincronizar() {
+      try {
+        const s = await api("/api/salud");
+        fechaEstacion = s.hora.slice(0, 10);
+        horaEstacion = s.hora;
+        $("reloj").textContent = `${horaCorta(s.hora)} · ${fechaEstacion}`;
+      } catch (_) { $("reloj").textContent = "Sin conexión con la estación"; }
+    }
+
+    // ---------- Pestañas ----------
+    function mostrarPestana(entrada) {
+      $("tabEntrada").setAttribute("aria-selected", entrada);
+      $("tabSalida").setAttribute("aria-selected", !entrada);
+      $("vistaEntrada").classList.toggle("oculto", !entrada);
+      $("vistaSalida").classList.toggle("oculto", entrada);
+      (entrada ? $("responsable") : $("codigoSalida")).focus();
+    }
+    $("tabEntrada").onclick = () => mostrarPestana(true);
+    $("tabSalida").onclick = () => mostrarPestana(false);
+
+    // ---------- Formulario de entrada ----------
+    function pintarPersonas() { $("personas").textContent = personas; }
+    $("menos").onclick = () => { personas = Math.max(1, personas - 1); pintarPersonas(); };
+    $("mas").onclick = () => { personas = Math.min(50, personas + 1); pintarPersonas(); };
+
+    async function cargarSenderos() {
+      const lista = await api("/api/senderos");
+      $("sendero").innerHTML = '<option value="">Elige un sendero…</option>' +
+        lista.map((s) => `<option>${escapar(s.nombre)}</option>`).join("");
+    }
+
+    // Atajos: "en 2 h", "en 3 h"… a partir de la hora de la estación.
+    function pintarAtajos() {
+      $("atajos").innerHTML = [2, 3, 4, 6].map((h) =>
+        `<button type="button" class="chip" data-horas="${h}">En ${h} h</button>`).join("");
+      $("atajos").querySelectorAll(".chip").forEach((b) => b.onclick = () => {
+        const [hh, mm] = horaCorta(horaEstacion).split(":").map(Number);
+        const total = Math.min(hh * 60 + mm + Number(b.dataset.horas) * 60, 23 * 60 + 59);
+        const redondeado = Math.min(Math.ceil(total / 15) * 15, 23 * 60 + 45);
+        $("regreso").value = `${String(Math.floor(redondeado / 60)).padStart(2, "0")}:${String(redondeado % 60).padStart(2, "0")}`;
+        $("atajos").querySelectorAll(".chip").forEach((c) => c.setAttribute("aria-pressed", c === b));
+      });
+    }
+    $("regreso").oninput = () => $("atajos").querySelectorAll(".chip").forEach((c) => c.setAttribute("aria-pressed", false));
+
+    function error(id, mensaje) {
+      $(id).textContent = mensaje;
+      $(id).classList.toggle("oculto", !mensaje);
+    }
+
+    $("formEntrada").onsubmit = async (e) => {
+      e.preventDefault();
+      error("errorEntrada", "");
+      const responsable = $("responsable").value.trim();
+      if (responsable.length < 2) return error("errorEntrada", "Escribe el nombre del responsable.");
+      if (!$("sendero").value) return error("errorEntrada", "Elige el sendero.");
+      if (!$("regreso").value) return error("errorEntrada", "Indica la hora de regreso.");
+
+      $("registrar").disabled = true;
+      try {
+        await sincronizar();
+        const v = await api("/api/visitas", {
+          method: "POST",
+          body: {
+            responsable,
+            personas,
+            sendero: $("sendero").value,
+            contacto: $("contacto").value.trim(),
+            regreso_estimado: `${fechaEstacion}T${$("regreso").value}:00`,
+          },
+        });
+        mostrarResultado(v);
+      } catch (err) {
+        error("errorEntrada", err.message);
+      } finally {
+        $("registrar").disabled = false;
+      }
+    };
+
+    function mostrarResultado(v) {
+      $("qr").src = v.qr_url;
+      $("codigo").textContent = v.codigo;
+      $("saludo").textContent = `¡Buen recorrido, ${v.responsable.split(" ")[0]}!`;
+      const gente = v.personas === 1 ? "1 persona" : `${v.personas} personas`;
+      $("resumenVisita").textContent = `${gente} · ${v.sendero} · regreso a las ${horaCorta(v.regreso_estimado)}`;
+      $("formEntrada").classList.add("oculto");
+      $("resultado").classList.remove("oculto");
+      // Si nadie toca la tablet, vuelve sola al formulario.
+      clearTimeout(temporizadorReinicio);
+      temporizadorReinicio = setTimeout(reiniciarEntrada, 3 * 60 * 1000);
+    }
+
+    function reiniciarEntrada() {
+      clearTimeout(temporizadorReinicio);
+      $("formEntrada").reset();
+      personas = 1; pintarPersonas();
+      $("atajos").querySelectorAll(".chip").forEach((c) => c.setAttribute("aria-pressed", false));
+      $("resultado").classList.add("oculto");
+      $("formEntrada").classList.remove("oculto");
+      $("responsable").focus();
+    }
+    $("nuevo").onclick = reiniciarEntrada;
+
+    // ---------- Salida ----------
+    $("codigoSalida").oninput = (e) => {
+      e.target.value = e.target.value.toUpperCase().replace(/[^A-Z0-9]/g, "");
+    };
+
+    $("formSalida").onsubmit = async (e) => {
+      e.preventDefault();
+      error("errorSalida", "");
+      const codigo = $("codigoSalida").value.trim();
+      if (codigo.length !== 6) return error("errorSalida", "El código tiene 6 caracteres.");
+      try {
+        const v = await api(`/api/visitas/${encodeURIComponent(codigo)}/checkout`, { method: "POST" });
+        $("detalleSalida").textContent =
+          `${v.responsable} · ${v.sendero} · salida a las ${horaCorta(v.salida)}`;
+        $("formSalida").classList.add("oculto");
+        $("bienvenida").classList.remove("oculto");
+        setTimeout(reiniciarSalida, 20 * 1000);
+      } catch (err) {
+        error("errorSalida", err.message);
+      }
+    };
+
+    function reiniciarSalida() {
+      $("formSalida").reset();
+      $("bienvenida").classList.add("oculto");
+      $("formSalida").classList.remove("oculto");
+    }
+    $("otraSalida").onclick = () => { reiniciarSalida(); $("codigoSalida").focus(); };
+
+    // ---------- Inicio ----------
+    (async () => {
+      await sincronizar();
+      pintarAtajos();
+      try { await cargarSenderos(); } catch (err) { error("errorEntrada", err.message); }
+      setInterval(sincronizar, 30 * 1000);
+    })();
+  </script>
+</body>
+</html>

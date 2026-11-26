@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!--
+      Android 12+ muestra su propia pantalla de arranque con el ícono. La dejamos solo en negro:
+      la pantalla de carga de KumandAI (ui/PantallaCarga.kt) empieza enseguida con el nevado opaco,
+      así no aparecen dos logos seguidos.
+    -->
+    <style name="Theme.KumandAI" parent="@android:style/Theme.Material.NoActionBar">
+        <item name="android:windowBackground">@color/kumandai_negro</item>
+        <item name="android:statusBarColor">@color/kumandai_negro</item>
+        <item name="android:navigationBarColor">@color/kumandai_negro</item>
+        <item name="android:colorAccent">@color/kumandai_dorado</item>
+        <item name="android:windowSplashScreenBackground">@color/kumandai_negro</item>
+        <item name="android:windowSplashScreenAnimatedIcon">@android:color/transparent</item>
+    </style>
+</resources>

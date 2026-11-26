@@ -1,0 +1,232 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Guardaparques · PNN Los Nevados</title>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><path d='M2 28 13 8l6 11 3-5 8 14z' fill='%231f5d4c'/><path d='m13 8 3 5.5-3-1.5-2.5 2z' fill='white'/></svg>">
+  <link rel="stylesheet" href="/comun/estilos.css">
+  <style>
+    .resumen { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; margin-bottom: 24px; }
+    .cifra { padding: 18px 20px; }
+    .cifra .valor { font-size: 2.2rem; font-weight: 700; font-variant-numeric: tabular-nums; }
+    .cifra .etiqueta { color: var(--suave); font-size: 0.9rem; }
+    .cifra.alerta { background: var(--rojo-fondo); border-color: #f2b8b5; }
+    .cifra.alerta .valor { color: var(--rojo); }
+    @media (max-width: 760px) { .resumen { grid-template-columns: repeat(2, 1fr); } }
+
+    .seccion { margin-bottom: 28px; }
+    .seccion > h2 { margin-bottom: 12px; display: flex; align-items: center; gap: 10px; }
+
+    .alerta-tarjeta {
+      border-left: 8px solid var(--rojo); padding: 18px 20px; margin-bottom: 12px;
+      display: grid; grid-template-columns: 1fr auto; gap: 8px 20px; align-items: start;
+    }
+    .alerta-tarjeta.atendida { border-left-color: var(--ambar); background: var(--ambar-fondo); }
+    .alerta-tarjeta .retraso { font-size: 1.6rem; font-weight: 700; color: var(--rojo); white-space: nowrap; }
+    .alerta-tarjeta.atendida .retraso { color: var(--ambar); }
+    .alerta-tarjeta .texto { font-size: 1.05rem; }
+    .alerta-tarjeta .meta { color: var(--suave); font-size: 0.9rem; }
+    .alerta-tarjeta .acciones { grid-column: 1 / -1; display: flex; gap: 10px; flex-wrap: wrap; }
+    .alerta-tarjeta .acciones input { flex: 1; min-width: 220px; padding: 10px 14px; font-size: 1rem; }
+    .alerta-tarjeta .acciones button { min-height: 48px; }
+    @media (max-width: 640px) { .alerta-tarjeta { grid-template-columns: 1fr; } }
+
+    .vacio { color: var(--suave); padding: 18px 20px; }
+
+    table { width: 100%; border-collapse: collapse; }
+    th, td { text-align: left; padding: 12px 14px; border-bottom: 1px solid var(--borde); }
+    th { font-size: 0.8rem; text-transform: uppercase; letter-spacing: 0.05em; color: var(--suave); }
+    td.num { font-variant-numeric: tabular-nums; }
+    .tabla { padding: 0; overflow-x: auto; }
+    .estado { display: inline-block; padding: 3px 10px; border-radius: 999px; font-size: 0.85rem; font-weight: 600; }
+    .estado.en_montana { background: #e6f0ec; color: var(--primario); }
+    .estado.retrasada { background: var(--rojo-fondo); color: var(--rojo); }
+
+    .energia .simulado { background: rgb(255 255 255 / 0.2); padding: 2px 8px; border-radius: 6px; font-size: 0.75rem; }
+    .sonido { min-height: 40px; padding: 0 14px; background: rgb(255 255 255 / 0.15); color: #fff;
+      border: 1px solid rgb(255 255 255 / 0.4); }
+    .conexion { background: var(--rojo); color: #fff; text-align: center; padding: 8px; font-weight: 600; }
+
+    @keyframes pulso { 50% { opacity: 0.55; } }
+    .nueva { animation: pulso 1s ease-in-out 4; }
+    @media (prefers-reduced-motion: reduce) { .nueva { animation: none; } }
+  </style>
+</head>
+<body>
+  <header class="barra">
+    <div class="marca">Panel del guardaparques<small>PNN Los Nevados · estación de entrada</small></div>
+    <div class="espacio"></div>
+    <div class="dato energia" id="energia">—</div>
+    <div class="dato" id="reloj">—</div>
+    <button class="sonido" id="sonido" aria-pressed="false">🔕 Activar sonido</button>
+  </header>
+  <div id="sinConexion" class="conexion oculto">Sin conexión con la estación. Reintentando…</div>
+
+  <main class="contenedor">
+    <div class="resumen">
+      <div class="tarjeta cifra" id="cifraAlertas"><div class="valor" id="nAlertas">0</div><div class="etiqueta">Grupos retrasados</div></div>
+      <div class="tarjeta cifra"><div class="valor" id="nGrupos">0</div><div class="etiqueta">Grupos en la montaña</div></div>
+      <div class="tarjeta cifra"><div class="valor" id="nPersonas">0</div><div class="etiqueta">Personas en la montaña</div></div>
+      <div class="tarjeta cifra"><div class="valor" id="proximo">—</div><div class="etiqueta">Próximo regreso</div></div>
+    </div>
+
+    <section class="seccion">
+      <h2>Alertas</h2>
+      <div id="alertas"></div>
+    </section>
+
+    <section class="seccion">
+      <h2>En la montaña</h2>
+      <div class="tarjeta tabla">
+        <table>
+          <thead><tr><th>Código</th><th>Responsable</th><th>Personas</th><th>Sendero</th><th>Regreso</th><th>Estado</th></tr></thead>
+          <tbody id="visitas"></tbody>
+        </table>
+      </div>
+    </section>
+  </main>
+
+  <script src="/comun/api.js"></script>
+  <script>
+    const $ = (id) => document.getElementById(id);
+    let conocidas = new Set();       // códigos en alerta ya vistos (para sonar solo con las nuevas)
+    let primeraCarga = true;
+    let sonidoActivo = false;
+    let audio = null;
+    const notasEscritas = {};        // conserva lo que el guardaparques escribe entre refrescos
+
+    // ---------- Sonido (los navegadores exigen un toque antes de reproducir) ----------
+    $("sonido").onclick = () => {
+      sonidoActivo = !sonidoActivo;
+      audio ??= new AudioContext();
+      $("sonido").textContent = sonidoActivo ? "🔔 Sonido activo" : "🔕 Activar sonido";
+      $("sonido").setAttribute("aria-pressed", sonidoActivo);
+      if (sonidoActivo) pitar(1);
+    };
+
+    function pitar(veces = 3) {
+      if (!sonidoActivo || !audio) return;
+      for (let i = 0; i < veces; i++) {
+        const o = audio.createOscillator(), g = audio.createGain();
+        o.frequency.value = 880; o.connect(g); g.connect(audio.destination);
+        const t = audio.currentTime + i * 0.45;
+        g.gain.setValueAtTime(0.0001, t);
+        g.gain.exponentialRampToValueAtTime(0.4, t + 0.02);
+        g.gain.exponentialRampToValueAtTime(0.0001, t + 0.3);
+        o.start(t); o.stop(t + 0.32);
+      }
+    }
+
+    // ---------- Alertas ----------
+    function pintarAlertas(alertas) {
+      // Guardar lo que esté escrito antes de redibujar.
+      document.querySelectorAll("[data-nota]").forEach((i) => notasEscritas[i.dataset.nota] = i.value);
+
+      if (!alertas.length) {
+        $("alertas").innerHTML = '<div class="tarjeta vacio">Sin alertas. Todos los grupos están dentro de su horario.</div>';
+        return;
+      }
+      $("alertas").innerHTML = alertas.map((a) => {
+        const atendida = !!a.alerta_atendida;
+        const nueva = !primeraCarga && !conocidas.has(a.codigo);
+        return `
+        <article class="tarjeta alerta-tarjeta ${atendida ? "atendida" : ""} ${nueva ? "nueva" : ""}">
+          <div>
+            <div class="texto">${escapar(a.resumen)}</div>
+            <div class="meta">Código <span class="codigo">${a.codigo}</span>
+              ${atendida ? ` · Atendida a las ${horaCorta(a.alerta_atendida)}${a.nota_guardaparques ? ": " + escapar(a.nota_guardaparques) : ""}` : ""}</div>
+          </div>
+          <div class="retraso">+${duracion(a.minutos_retraso)}</div>
+          <div class="acciones">
+            <input data-nota="${a.codigo}" placeholder="${atendida ? "Actualizar nota" : "Nota (p. ej. sale patrulla)"}" maxlength="300"
+              value="${escapar(notasEscritas[a.codigo] ?? "")}">
+            <button class="${atendida ? "btn-secundario" : "btn-peligro"}" data-atender="${a.codigo}">
+              ${atendida ? "Guardar nota" : "Marcar como atendida"}</button>
+            <button class="btn-secundario" data-salida="${a.codigo}">Ya salió</button>
+          </div>
+        </article>`;
+      }).join("");
+
+      document.querySelectorAll("[data-atender]").forEach((b) => b.onclick = async () => {
+        const codigo = b.dataset.atender;
+        const nota = document.querySelector(`[data-nota="${codigo}"]`).value;
+        b.disabled = true;
+        try {
+          await api(`/api/visitas/${codigo}/atender`, { method: "POST", body: { nota } });
+          document.querySelector(`[data-nota="${codigo}"]`).value = "";
+          delete notasEscritas[codigo];
+          b.blur();
+          await refrescar();
+        } catch (err) { alert(err.message); b.disabled = false; }
+      });
+      document.querySelectorAll("[data-salida]").forEach((b) => b.onclick = async () => {
+        if (!confirm(`¿Registrar la salida del grupo ${b.dataset.salida}?`)) return;
+        try {
+          await api(`/api/visitas/${b.dataset.salida}/checkout`, { method: "POST" });
+          await refrescar();
+        } catch (err) { alert(err.message); }
+      });
+    }
+
+    // ---------- Visitas en la montaña ----------
+    function pintarVisitas(visitas) {
+      $("visitas").innerHTML = visitas.length ? visitas.map((v) => `
+        <tr>
+          <td class="codigo">${v.codigo}</td>
+          <td>${escapar(v.responsable)}${v.contacto ? `<div class="ayuda">${escapar(v.contacto)}</div>` : ""}</td>
+          <td class="num">${v.personas}</td>
+          <td>${escapar(v.sendero)}</td>
+          <td class="num">${horaCorta(v.regreso_estimado)}</td>
+          <td><span class="estado ${v.estado}">${v.estado === "retrasada" ? "Retrasada" : "En la montaña"}</span></td>
+        </tr>`).join("")
+        : '<tr><td colspan="6" class="vacio">No hay grupos en la montaña.</td></tr>';
+
+      const pendientes = visitas.filter((v) => v.estado === "en_montana");
+      $("nGrupos").textContent = visitas.length;
+      $("nPersonas").textContent = visitas.reduce((s, v) => s + v.personas, 0);
+      $("proximo").textContent = pendientes.length ? horaCorta(pendientes[0].regreso_estimado) : "—";
+    }
+
+    // ---------- Ciclo de refresco ----------
+    async function refrescar() {
+      try {
+        const [salud, alertas, visitas] = await Promise.all([
+          api("/api/salud"), api("/api/alertas"), api("/api/visitas"),
+        ]);
+        $("sinConexion").classList.add("oculto");
+        $("reloj").textContent = horaCorta(salud.hora);
+
+        const nuevas = alertas.filter((a) => !conocidas.has(a.codigo));
+        if (!primeraCarga && nuevas.length) pitar();
+        // No redibujar mientras el guardaparques escribe una nota o pulsa un botón de una alerta,
+        // salvo que haya una alerta nueva (esa tiene prioridad).
+        const usando = $("alertas").contains(document.activeElement);
+        if (!usando || nuevas.length) pintarAlertas(alertas);
+        conocidas = new Set(alertas.map((a) => a.codigo));
+        primeraCarga = false;
+
+        $("nAlertas").textContent = alertas.length;
+        $("cifraAlertas").classList.toggle("alerta", alertas.length > 0);
+        document.title = (alertas.length ? `(${alertas.length}) ` : "") + "Guardaparques · PNN Los Nevados";
+        pintarVisitas(visitas);
+      } catch (_) {
+        $("sinConexion").classList.remove("oculto");
+      }
+    }
+
+    async function refrescarEnergia() {
+      try {
+        const e = await api("/api/energia");
+        $("energia").innerHTML = `⚡ ${e.voltaje_v.toFixed(1)} V · ${e.potencia_w.toFixed(1)} W` +
+          (e.simulado ? ' <span class="simulado">simulado</span>' : "");
+      } catch (_) { /* lo cubre el aviso de conexión */ }
+    }
+
+    refrescar();
+    refrescarEnergia();
+    setInterval(refrescar, 10 * 1000);
+    setInterval(refrescarEnergia, 5 * 1000);
+  </script>
+</body>
+</html>

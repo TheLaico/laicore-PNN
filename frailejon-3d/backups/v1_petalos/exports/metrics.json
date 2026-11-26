@@ -1,0 +1,130 @@
+{
+  "file": "exports\\frailejon.glb",
+  "file_bytes": 1458748,
+  "file_mb": 1.391,
+  "gltf_version": "2.0",
+  "generator": "Khronos glTF Blender I/O v5.3.43",
+  "extensions_used": [],
+  "gpu_vertices": 10520,
+  "triangles": 14300,
+  "primitives": [
+    {
+      "material": "M_Leaf",
+      "vertices": 7948,
+      "triangles": 9860,
+      "attributes": [
+        "JOINTS_0",
+        "NORMAL",
+        "POSITION",
+        "TEXCOORD_0",
+        "WEIGHTS_0"
+      ]
+    },
+    {
+      "material": "M_Body",
+      "vertices": 2014,
+      "triangles": 3488,
+      "attributes": [
+        "JOINTS_0",
+        "NORMAL",
+        "POSITION",
+        "TEXCOORD_0",
+        "WEIGHTS_0"
+      ]
+    },
+    {
+      "material": "M_Glow",
+      "vertices": 558,
+      "triangles": 952,
+      "attributes": [
+        "JOINTS_0",
+        "NORMAL",
+        "POSITION",
+        "TEXCOORD_0",
+        "WEIGHTS_0"
+      ]
+    }
+  ],
+  "materials": [
+    "M_Leaf",
+    "M_Body",
+    "M_Glow"
+  ],
+  "images": [
+    {
+      "name": "leaf_atlas",
+      "mime": "image/png",
+      "size": [
+        1024,
+        1024
+      ],
+      "bytes": 739404
+    },
+    {
+      "name": "body_palette",
+      "mime": "image/png",
+      "size": [
+        256,
+        256
+      ],
+      "bytes": 18252
+    }
+  ],
+  "joints": 15,
+  "joint_names": [
+    "root",
+    "leg.L",
+    "leg.R",
+    "spine",
+    "cape",
+    "head",
+    "eyes",
+    "leaf.L",
+    "leaf.R",
+    "leaf_back",
+    "leaf_top",
+    "upperarm.L",
+    "forearm.L",
+    "upperarm.R",
+    "forearm.R"
+  ],
+  "animations": [
+    {
+      "name": "Blink",
+      "channels": 45,
+      "duration_s": 0.5
+    },
+    {
+      "name": "Greeting",
+      "channels": 45,
+      "duration_s": 2.5
+    },
+    {
+      "name": "Idle",
+      "channels": 45,
+      "duration_s": 3
+    },
+    {
+      "name": "Thinking",
+      "channels": 45,
+      "duration_s": 3
+    }
+  ],
+  "blender_reimport": {
+    "ok": true,
+    "mesh_objects": 2,
+    "armatures": 1,
+    "triangles": 14380,
+    "actions": [
+      "Blink",
+      "Greeting",
+      "Idle",
+      "Thinking"
+    ],
+    "dimensions_m": [
+      0.646,
+      0.588,
+      0.959
+    ]
+  }
+}

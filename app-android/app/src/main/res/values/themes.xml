@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Fondo negro desde el arranque: sin destello blanco antes de que cargue Compose. -->
+    <style name="Theme.KumandAI" parent="@android:style/Theme.Material.NoActionBar">
+        <item name="android:windowBackground">@color/kumandai_negro</item>
+        <item name="android:statusBarColor">@color/kumandai_negro</item>
+        <item name="android:navigationBarColor">@color/kumandai_negro</item>
+        <item name="android:colorAccent">@color/kumandai_dorado</item>
+    </style>
+</resources>

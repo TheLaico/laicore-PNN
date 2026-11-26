@@ -1,0 +1,119 @@
+{
+  "version": 1,
+  "estado": "borrador",
+  "revisado_por": null,
+  "notas": [
+    "Claves de 'si' (todas las presentes deben cumplirse): cualquiera, todos, minimo {de, n}, altitud_min_m, ritmo_ascenso_min_m_h.",
+    "Altitud desconocida (sin GPS) => altitud_min_m se da por cumplida: en el parque casi todo está por encima de 2500 m.",
+    "Ritmo de ascenso desconocido => ritmo_ascenso_min_m_h NO se cumple (solo sirve para escalar de nivel).",
+    "El nivel final es el más grave entre las reglas que se cumplen."
+  ],
+  "reglas": [
+    {
+      "id": "alarma_neurologica",
+      "nivel": "rojo",
+      "condicion": "alarma_neurologica",
+      "si": {"cualquiera": ["confusion", "dificultad_caminar", "somnolencia_extrema", "convulsion"]},
+      "fuente": ["WMS-ALT-2019", "WMS-HIPO-2019"]
+    },
+    {
+      "id": "alarma_respiratoria",
+      "nivel": "rojo",
+      "condicion": "alarma_respiratoria",
+      "si": {"cualquiera": ["falta_aire_reposo", "tos_espuma", "labios_azules", "dolor_pecho"]},
+      "fuente": ["WMS-ALT-2019"]
+    },
+    {
+      "id": "perdida_conciencia",
+      "nivel": "rojo",
+      "condicion": "perdida_conciencia",
+      "si": {"cualquiera": ["desmayo"]},
+      "fuente": ["PA"]
+    },
+    {
+      "id": "hipotermia_grave",
+      "nivel": "rojo",
+      "condicion": "hipotermia_grave",
+      "si": {"cualquiera": ["temblor_dejo"]},
+      "fuente": ["WMS-HIPO-2019"]
+    },
+    {
+      "id": "mal_agudo_montana",
+      "nivel": "amarillo",
+      "condicion": "mal_agudo_montana",
+      "si": {
+        "todos": ["dolor_cabeza"],
+        "minimo": {"de": ["mareo", "nauseas", "vomito", "falta_apetito", "fatiga"], "n": 1},
+        "altitud_min_m": 2500
+      },
+      "fuente": ["LLS-2018", "WMS-ALT-2019"]
+    },
+    {
+      "id": "vomito",
+      "nivel": "amarillo",
+      "condicion": "vomito",
+      "si": {"cualquiera": ["vomito"]},
+      "fuente": ["WMS-ALT-2019"]
+    },
+    {
+      "id": "alerta_respiratoria",
+      "nivel": "amarillo",
+      "condicion": "alerta_respiratoria",
+      "si": {"todos": ["falta_aire_esfuerzo", "tos_persistente"], "altitud_min_m": 2500},
+      "fuente": ["WMS-ALT-2019"]
+    },
+    {
+      "id": "ascenso_rapido",
+      "nivel": "amarillo",
+      "condicion": "ascenso_rapido",
+      "si": {
+        "cualquiera": ["dolor_cabeza", "mareo", "nauseas", "fatiga"],
+        "altitud_min_m": 3500,
+        "ritmo_ascenso_min_m_h": 500
+      },
+      "fuente": ["WMS-ALT-2019"]
+    },
+    {
+      "id": "hipotermia_leve",
+      "nivel": "amarillo",
+      "condicion": "hipotermia_leve",
+      "si": {"cualquiera": ["temblor"]},
+      "fuente": ["WMS-HIPO-2019"]
+    },
+    {
+      "id": "congelacion",
+      "nivel": "amarillo",
+      "condicion": "congelacion",
+      "si": {"cualquiera": ["piel_blanca_dura"]},
+      "fuente": ["WMS-CONG-2019"]
+    },
+    {
+      "id": "cefalea",
+      "nivel": "verde",
+      "condicion": "cefalea",
+      "si": {"cualquiera": ["dolor_cabeza"]},
+      "fuente": ["LLS-2018"]
+    },
+    {
+      "id": "sintomas_leves_altura",
+      "nivel": "verde",
+      "condicion": "sintomas_leves_altura",
+      "si": {"cualquiera": ["mareo", "nauseas", "falta_apetito", "fatiga", "falta_aire_esfuerzo", "tos_persistente"]},
+      "fuente": ["WMS-ALT-2019"]
+    },
+    {
+      "id": "deshidratacion",
+      "nivel": "verde",
+      "condicion": "deshidratacion",
+      "si": {"cualquiera": ["sed_intensa", "boca_seca", "orina_oscura"]},
+      "fuente": ["PA"]
+    },
+    {
+      "id": "frio_extremidades",
+      "nivel": "verde",
+      "condicion": "frio_extremidades",
+      "si": {"cualquiera": ["entumecimiento"]},
+      "fuente": ["WMS-CONG-2019"]
+    }
+  ]
+}

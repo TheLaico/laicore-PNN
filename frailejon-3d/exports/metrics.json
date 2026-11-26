@@ -1,0 +1,145 @@
+{
+  "file": "exports\\frailejon.glb",
+  "file_bytes": 2615248,
+  "file_mb": 2.494,
+  "gltf_version": "2.0",
+  "generator": "Khronos glTF Blender I/O v5.3.43",
+  "extensions_used": [],
+  "gpu_vertices": 14569,
+  "triangles": 23580,
+  "primitives": [
+    {
+      "material": "M_Leaf",
+      "vertices": 9925,
+      "triangles": 15912,
+      "attributes": [
+        "JOINTS_0",
+        "NORMAL",
+        "POSITION",
+        "TEXCOORD_0",
+        "WEIGHTS_0"
+      ]
+    },
+    {
+      "material": "M_Body",
+      "vertices": 3684,
+      "triangles": 5968,
+      "attributes": [
+        "JOINTS_0",
+        "NORMAL",
+        "POSITION",
+        "TEXCOORD_0",
+        "WEIGHTS_0"
+      ]
+    },
+    {
+      "material": "M_Glow",
+      "vertices": 960,
+      "triangles": 1700,
+      "attributes": [
+        "JOINTS_0",
+        "NORMAL",
+        "POSITION",
+        "TEXCOORD_0",
+        "WEIGHTS_0"
+      ]
+    }
+  ],
+  "materials": [
+    "M_Leaf",
+    "M_Body",
+    "M_Glow"
+  ],
+  "images": [
+    {
+      "name": "leaf_normal",
+      "mime": "image/png",
+      "size": [
+        512,
+        512
+      ],
+      "bytes": 447987
+    },
+    {
+      "name": "leaf_atlas",
+      "mime": "image/png",
+      "size": [
+        1024,
+        1024
+      ],
+      "bytes": 1138744
+    },
+    {
+      "name": "body_palette",
+      "mime": "image/png",
+      "size": [
+        256,
+        256
+      ],
+      "bytes": 27021
+    }
+  ],
+  "joints": 21,
+  "joint_names": [
+    "root",
+    "leg.L",
+    "leg.R",
+    "question",
+    "spine",
+    "cape",
+    "cape.L",
+    "cape.R",
+    "head",
+    "antenna.L",
+    "antenna.R",
+    "eyes",
+    "leaf.L",
+    "leaf.R",
+    "leaf_back",
+    "leaf_top",
+    "mouth",
+    "upperarm.L",
+    "forearm.L",
+    "upperarm.R",
+    "forearm.R"
+  ],
+  "animations": [
+    {
+      "name": "Blink",
+      "channels": 63,
+      "duration_s": 0.5
+    },
+    {
+      "name": "Greeting",
+      "channels": 63,
+      "duration_s": 2.5
+    },
+    {
+      "name": "Idle",
+      "channels": 63,
+      "duration_s": 3
+    },
+    {
+      "name": "Thinking",
+      "channels": 63,
+      "duration_s": 3
+    }
+  ],
+  "blender_reimport": {
+    "ok": true,
+    "mesh_objects": 2,
+    "armatures": 1,
+    "triangles": 23660,
+    "actions": [
+      "Blink",
+      "Greeting",
+      "Idle",
+      "Thinking"
+    ],
+    "dimensions_m": [
+      0.789,
+      0.542,
+      1.181
+    ]
+  }
+}

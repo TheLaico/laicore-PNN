@@ -1,0 +1,15 @@
+/* Paleta de KumandAI (docs/paleta.md). Única fuente de colores y medidas de la página. */
+:root {
+  --fondo: #171A19;
+  --panel: #292E2D;
+  --frio: #718D9A;
+  --naturaleza: #78806A;
+  --destacado: #B49B62;
+  --texto-2: #AEB5B4;
+  --texto: #E3E2DC;
+
+  --fuente: Montserrat, Poppins, "Segoe UI", system-ui, sans-serif;
+  --fuente-ui: Inter, "Segoe UI", system-ui, sans-serif; /* navegación: letra más sobria */
+  --margen: clamp(16px, 5vw, 72px);
+  --ancho-max: 1440px;
+}

@@ -1,0 +1,41 @@
+{
+  "validacion": 0.8472,
+  "por_clase": {
+    "oso_andino": "41/50",
+    "danta_montana": "37/41",
+    "puma": "39/51",
+    "venado_cola_blanca": "39/49",
+    "conejo_paramo": "45/52",
+    "condor_andino": "56/66",
+    "aguila_paramuna": "43/65",
+    "caracara_paramuno": "54/57",
+    "periquito_nevados": "42/49",
+    "chivito_nevados": "40/43",
+    "pato_torrentes": "36/38",
+    "frailejon": "45/47",
+    "polylepis": "37/38",
+    "puya": "33/40",
+    "cojines": "40/43",
+    "pajonal": "45/48",
+    "musgo_sphagnum": "41/42",
+    "palma_cera": "44/44",
+    "otro": "180/243"
+  },
+  "confusiones": [
+    "otro -> aguila_paramuna: 9",
+    "otro -> venado_cola_blanca: 9",
+    "aguila_paramuna -> condor_andino: 7",
+    "aguila_paramuna -> otro: 7",
+    "condor_andino -> caracara_paramuno: 5",
+    "puma -> venado_cola_blanca: 4",
+    "otro -> puya: 4",
+    "otro -> conejo_paramo: 4",
+    "otro -> caracara_paramuno: 4",
+    "otro -> periquito_nevados: 4",
+    "otro -> polylepis: 4",
+    "oso_andino -> danta_montana: 3",
+    "danta_montana -> oso_andino: 3",
+    "venado_cola_blanca -> puma: 3",
+    "venado_cola_blanca -> otro: 3"
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "estado": "por confirmar con el parque",
+  "senderos": [
+    {"id": "valle_tumbas", "nombre": "Valle de las Tumbas"},
+    {"id": "laguna_otun", "nombre": "Laguna del Otún"},
+    {"id": "santa_isabel", "nombre": "Nevado Santa Isabel"},
+    {"id": "otro", "nombre": "Otro / no está en la lista"}
+  ]
+}

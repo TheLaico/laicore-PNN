@@ -1,0 +1,990 @@
+{
+ "voz": "pKLbIquQxrb0w4VGBvlq",
+ "tomas": {
+  "a93347a36e0a7554": {
+   "texto": "divertido\nNo reconozco esta especie. Pregúntale a un guardaparques.",
+   "guion": "[curious] Mmm... [whispers] esta no la conozco. [softly] Pregúntale a un guardaparques, seguro te cuenta qué es.",
+   "estilo": "expresivo"
+  },
+  "b3f2dd0d8d363e5a": {
+   "texto": "Esta orientación no reemplaza la atención médica.",
+   "guion": "Esta orientación no reemplaza la atención médica.",
+   "estilo": "sereno"
+  },
+  "d801c216fbb33d05": {
+   "texto": "Baja ya y pide ayuda",
+   "guion": "Baja ya y pide ayuda",
+   "estilo": "sereno"
+  },
+  "8c3719ba543db5b7": {
+   "texto": "Esto puede ser grave. Hay que bajar ahora mismo.",
+   "guion": "Esto puede ser grave. Hay que bajar ahora mismo.",
+   "estilo": "sereno"
+  },
+  "613688baf5679733": {
+   "texto": "Baja de inmediato y acompañado. No esperes a ver si mejora.",
+   "guion": "Baja de inmediato y acompañado. No esperes a ver si mejora.",
+   "estilo": "sereno"
+  },
+  "ccd9ae92d0465e83": {
+   "texto": "No dejes sola a la persona.",
+   "guion": "No dejes sola a la persona.",
+   "estilo": "sereno"
+  },
+  "a890ad6bca726be9": {
+   "texto": "Avisa al guía o al guardaparques.",
+   "guion": "Avisa al guía o al guardaparques.",
+   "estilo": "sereno"
+  },
+  "ab94d8cf30164e10": {
+   "texto": "Si puedes, desactiva el modo avión y llama al 123.",
+   "guion": "Si puedes, desactiva el modo avión y llama al 123.",
+   "estilo": "sereno"
+  },
+  "7e47eb069e1be809": {
+   "texto": "Detente y no subas más",
+   "guion": "Detente y no subas más",
+   "estilo": "sereno"
+  },
+  "93d615aa60c4a55c": {
+   "texto": "Tus síntomas necesitan atención. No sigas subiendo.",
+   "guion": "Tus síntomas necesitan atención. No sigas subiendo.",
+   "estilo": "sereno"
+  },
+  "84c4450144205e3e": {
+   "texto": "Detente y descansa al menos 30 minutos.",
+   "guion": "Detente y descansa al menos 30 minutos.",
+   "estilo": "sereno"
+  },
+  "d6440ab8c62a8b55": {
+   "texto": "No subas más hasta que los síntomas desaparezcan.",
+   "guion": "No subas más hasta que los síntomas desaparezcan.",
+   "estilo": "sereno"
+  },
+  "832170514c30e5e0": {
+   "texto": "Si no mejoras en 30 minutos, o empeoras, baja.",
+   "guion": "Si no mejoras en 30 minutos, o empeoras, baja.",
+   "estilo": "sereno"
+  },
+  "2f50cbd67a359932": {
+   "texto": "No te separes de tu grupo y avísale a tu guía.",
+   "guion": "No te separes de tu grupo y avísale a tu guía.",
+   "estilo": "sereno"
+  },
+  "1e1b337afa5da2e7": {
+   "texto": "Puedes seguir, con precaución",
+   "guion": "Puedes seguir, con precaución",
+   "estilo": "sereno"
+  },
+  "5424784b1b55d4cc": {
+   "texto": "Tus síntomas parecen leves. Cuídate y vigila si empeoran.",
+   "guion": "Tus síntomas parecen leves. Cuídate y vigila si empeoran.",
+   "estilo": "sereno"
+  },
+  "c332f9725418de1a": {
+   "texto": "Sube más despacio y descansa con frecuencia.",
+   "guion": "Sube más despacio y descansa con frecuencia.",
+   "estilo": "sereno"
+  },
+  "5bd42c24a5ec5b9a": {
+   "texto": "Si los síntomas empeoran o aparecen otros nuevos, vuelve a consultar.",
+   "guion": "Si los síntomas empeoran o aparecen otros nuevos, vuelve a consultar.",
+   "estilo": "sereno"
+  },
+  "590927a13ef954ce": {
+   "texto": "No entendí tus síntomas",
+   "guion": "No entendí tus síntomas",
+   "estilo": "sereno"
+  },
+  "30e723aad1025e70": {
+   "texto": "No pude reconocer lo que sientes. Respóndeme unas preguntas cortas.",
+   "guion": "No pude reconocer lo que sientes. Respóndeme unas preguntas cortas.",
+   "estilo": "sereno"
+  },
+  "c7b13ab99579ba51": {
+   "texto": "Responde el cuestionario de síntomas.",
+   "guion": "Responde el cuestionario de síntomas.",
+   "estilo": "sereno"
+  },
+  "0cb75e5223cf0791": {
+   "texto": "Si te sientes muy mal, estás confundido o te falta el aire estando quieto, baja ya y pide ayuda.",
+   "guion": "Si te sientes muy mal, estás confundido o te falta el aire estando quieto, baja ya y pide ayuda.",
+   "estilo": "sereno"
+  },
+  "7575b17b5276a5f8": {
+   "texto": "Si la persona está confundida o no puede caminar bien, no la dejes bajar sola: acompáñala o busca ayuda para moverla.",
+   "guion": "Si la persona está confundida o no puede caminar bien, no la dejes bajar sola: acompáñala o busca ayuda para moverla.",
+   "estilo": "sereno"
+  },
+  "2d48275d4767220c": {
+   "texto": "No le des comida ni bebida si está muy somnolienta o no responde bien.",
+   "guion": "No le des comida ni bebida si está muy somnolienta o no responde bien.",
+   "estilo": "sereno"
+  },
+  "d0bd80bc5b39dee5": {
+   "texto": "Que haga el menor esfuerzo posible mientras baja.",
+   "guion": "Que haga el menor esfuerzo posible mientras baja.",
+   "estilo": "sereno"
+  },
+  "ea5ceffc82a244be": {
+   "texto": "Al descansar, mantenla sentada y abrigada, no acostada.",
+   "guion": "Al descansar, mantenla sentada y abrigada, no acostada.",
+   "estilo": "sereno"
+  },
+  "f23d9d5fb6b0f661": {
+   "texto": "Si no responde, acuéstala de lado sobre algo que la aísle del suelo (mochila o chaqueta).",
+   "guion": "Si no responde, acuéstala de lado sobre algo que la aísle del suelo (mochila o chaqueta).",
+   "estilo": "sereno"
+  },
+  "4821bf37503f5058": {
+   "texto": "Revisa que respire.",
+   "guion": "Revisa que respire.",
+   "estilo": "sereno"
+  },
+  "850d4ab32ed3b497": {
+   "texto": "Mueve a la persona con suavidad y protégela del viento y del suelo frío.",
+   "guion": "Mueve a la persona con suavidad y protégela del viento y del suelo frío.",
+   "estilo": "sereno"
+  },
+  "34445012313f3fd9": {
+   "texto": "Quítale la ropa mojada y abrígala, incluida la cabeza.",
+   "guion": "Quítale la ropa mojada y abrígala, incluida la cabeza.",
+   "estilo": "sereno"
+  },
+  "4e41431d3c31c007": {
+   "texto": "No le frotes los brazos ni las piernas.",
+   "guion": "No le frotes los brazos ni las piernas.",
+   "estilo": "sereno"
+  },
+  "b7e700700a074e5a": {
+   "texto": "Toma agua y come algo liviano si lo toleras.",
+   "guion": "Toma agua y come algo liviano si lo toleras.",
+   "estilo": "sereno"
+  },
+  "4652d6b6678b5f12": {
+   "texto": "Evita el alcohol.",
+   "guion": "Evita el alcohol.",
+   "estilo": "sereno"
+  },
+  "120cff2dea96e19c": {
+   "texto": "Toma sorbos pequeños de agua con frecuencia.",
+   "guion": "Toma sorbos pequeños de agua con frecuencia.",
+   "estilo": "sereno"
+  },
+  "42e11fd9b55cffe1": {
+   "texto": "Si vomitas más de una vez, baja.",
+   "guion": "Si vomitas más de una vez, baja.",
+   "estilo": "sereno"
+  },
+  "22eb4a9890cdca95": {
+   "texto": "Si te falta el aire incluso estando quieto, o la tos trae flema rosada o con espuma, baja ya: es una señal grave.",
+   "guion": "Si te falta el aire incluso estando quieto, o la tos trae flema rosada o con espuma, baja ya: es una señal grave.",
+   "estilo": "sereno"
+  },
+  "b187c067d5d4b2ee": {
+   "texto": "Subiste muy rápido. El cuerpo necesita tiempo para adaptarse: quédate a esta altura o baja un poco.",
+   "guion": "Subiste muy rápido. El cuerpo necesita tiempo para adaptarse: quédate a esta altura o baja un poco.",
+   "estilo": "sereno"
+  },
+  "1b8e8ae189b80c59": {
+   "texto": "Protégete del viento y de la lluvia.",
+   "guion": "Protégete del viento y de la lluvia.",
+   "estilo": "sereno"
+  },
+  "b13a59b5bdf18410": {
+   "texto": "Cámbiate la ropa mojada y ponte capas secas, gorro y guantes.",
+   "guion": "Cámbiate la ropa mojada y ponte capas secas, gorro y guantes.",
+   "estilo": "sereno"
+  },
+  "a50ea58e64dd6a80": {
+   "texto": "Toma algo caliente y dulce, y come algo.",
+   "guion": "Toma algo caliente y dulce, y come algo.",
+   "estilo": "sereno"
+  },
+  "baf4bd9d39340366": {
+   "texto": "Si dejas de temblar pero sigues con frío, o te confundes, es grave: baja ya.",
+   "guion": "Si dejas de temblar pero sigues con frío, o te confundes, es grave: baja ya.",
+   "estilo": "sereno"
+  },
+  "850c10cef62df873": {
+   "texto": "No frotes la zona.",
+   "guion": "No frotes la zona.",
+   "estilo": "sereno"
+  },
+  "6567818a79930e83": {
+   "texto": "Caliéntala con el calor de tu cuerpo, por ejemplo con las manos bajo las axilas.",
+   "guion": "Caliéntala con el calor de tu cuerpo, por ejemplo con las manos bajo las axilas.",
+   "estilo": "sereno"
+  },
+  "49de00b6e2ac47b5": {
+   "texto": "No la calientes si se puede volver a congelar antes de bajar.",
+   "guion": "No la calientes si se puede volver a congelar antes de bajar.",
+   "estilo": "sereno"
+  },
+  "44b7a12f5582f104": {
+   "texto": "Baja para que la revisen.",
+   "guion": "Baja para que la revisen.",
+   "estilo": "sereno"
+  },
+  "52cd77bb03ef1779": {
+   "texto": "Toma agua y descansa unos minutos.",
+   "guion": "Toma agua y descansa unos minutos.",
+   "estilo": "sereno"
+  },
+  "5cbdd0978e41c5c1": {
+   "texto": "Bebe agua, come algo liviano y baja el ritmo.",
+   "guion": "Bebe agua, come algo liviano y baja el ritmo.",
+   "estilo": "sereno"
+  },
+  "af6d0eeef1c78cc5": {
+   "texto": "Bebe agua en sorbos frecuentes, aunque no tengas sed.",
+   "guion": "Bebe agua en sorbos frecuentes, aunque no tengas sed.",
+   "estilo": "sereno"
+  },
+  "2fd82c0d44eb583b": {
+   "texto": "Si tienes algo salado, cómelo.",
+   "guion": "Si tienes algo salado, cómelo.",
+   "estilo": "sereno"
+  },
+  "560b7952b189b57b": {
+   "texto": "Mueve los dedos y ponte guantes o medias secas.",
+   "guion": "Mueve los dedos y ponte guantes o medias secas.",
+   "estilo": "sereno"
+  },
+  "900555d35aeef4fe": {
+   "texto": "Si la piel se pone blanca, dura o sin sensibilidad, avisa al guía.",
+   "guion": "Si la piel se pone blanca, dura o sin sensibilidad, avisa al guía.",
+   "estilo": "sereno"
+  },
+  "799e53c0db47fbb3": {
+   "texto": "divertido\nOso andino (de anteojos)\nEs el único oso de Suramérica. Come sobre todo plantas, como el corazón de las puyas y los frailejones.\nAléjate despacio, sin darle la espalda y sin correr.",
+   "guion": "[gasps] ¡No puede ser! [excited] ¡Es un oso andino, el oso de anteojos! [whispers] Es el único oso de toda Suramérica... y casi no come carne: le encanta el corazón de las puyas y de los frailejones. [softly] Aléjate despacio, sin darle la espalda... y sin correr.",
+   "estilo": "expresivo"
+  },
+  "42e511db74163d87": {
+   "texto": "divertido\nPosiblemente: Oso andino (de anteojos)\nEs el único oso de Suramérica. Come sobre todo plantas, como el corazón de las puyas y los frailejones.\nAléjate despacio, sin darle la espalda y sin correr.",
+   "guion": "[curious] Mmm... no estoy del todo segura... [whispers] pero creo que es un oso andino. [whispers] Es el único oso de toda Suramérica... y casi no come carne: le encanta el corazón de las puyas y de los frailejones. [softly] Aléjate despacio, sin darle la espalda... y sin correr.",
+   "estilo": "expresivo"
+  },
+  "118060b4c6ea5aa1": {
+   "texto": "divertido\nDanta de montaña\nDispersa semillas de muchas plantas del bosque altoandino y el páramo.\nMantén distancia y guarda silencio.",
+   "guion": "[gasps] ¡Wow! [excited] ¡Una danta de montaña! [whispers] Es una jardinera del bosque: va regando semillas de muchísimas plantas del bosque altoandino y del páramo. [softly] Mantén la distancia... y guarda silencio.",
+   "estilo": "expresivo"
+  },
+  "ceb18cc699b9fe6e": {
+   "texto": "divertido\nPosiblemente: Danta de montaña\nDispersa semillas de muchas plantas del bosque altoandino y el páramo.\nMantén distancia y guarda silencio.",
+   "guion": "[curious] Mmm... no estoy del todo segura... [whispers] pero creo que es una danta de montaña. [whispers] Es una jardinera del bosque: va regando semillas de muchísimas plantas del bosque altoandino y del páramo. [softly] Mantén la distancia... y guarda silencio.",
+   "estilo": "expresivo"
+  },
+  "752a1cf495048f8e": {
+   "texto": "divertido\nPuma\nEs el mayor depredador del parque y rara vez se deja ver.\nNo corras. Hazte ver grande, habla fuerte y retrocede despacio.",
+   "guion": "[gasps] ¡Uy! [excited] ¡Un puma! [whispers] Es el mayor depredador del parque... y casi nunca se deja ver. Tuviste mucha suerte. [firmly] No corras. Hazte ver grande, habla fuerte y retrocede despacio.",
+   "estilo": "expresivo"
+  },
+  "256463b8d18960a9": {
+   "texto": "divertido\nPosiblemente: Puma\nEs el mayor depredador del parque y rara vez se deja ver.\nNo corras. Hazte ver grande, habla fuerte y retrocede despacio.",
+   "guion": "[curious] Mmm... no estoy del todo segura... [whispers] pero creo que es un puma. [whispers] Es el mayor depredador del parque... y casi nunca se deja ver. Tuviste mucha suerte. [firmly] No corras. Hazte ver grande, habla fuerte y retrocede despacio.",
+   "estilo": "expresivo"
+  },
+  "3504ddc5a7981455": {
+   "texto": "divertido\nVenado de cola blanca\nEn el páramo es más pequeño y de pelaje más denso que en tierra caliente.\nNo lo persigas ni lo alimentes.",
+   "guion": "[gasps] ¡Ay, qué belleza! [excited] ¡Un venado de cola blanca! [whispers] ¿Sabías que en el páramo es más pequeñito... y tiene el pelaje más denso que en tierra caliente? Así aguanta el frío. [softly] No lo persigas ni lo alimentes.",
+   "estilo": "expresivo"
+  },
+  "a35b12f2a373fcdc": {
+   "texto": "divertido\nPosiblemente: Venado de cola blanca\nEn el páramo es más pequeño y de pelaje más denso que en tierra caliente.\nNo lo persigas ni lo alimentes.",
+   "guion": "[curious] Mmm... no estoy del todo segura... [whispers] pero creo que es un venado de cola blanca. [whispers] ¿Sabías que en el páramo es más pequeñito... y tiene el pelaje más denso que en tierra caliente? Así aguanta el frío. [softly] No lo persigas ni lo alimentes.",
+   "estilo": "expresivo"
+  },
+  "5da50e15c47a6a43": {
+   "texto": "divertido\nConejo de páramo\nEs alimento de águilas, zorros y pumas.\nNo lo alimentes: la comida humana lo enferma.",
+   "guion": "[laughs softly] ¡Ay, mira! [excited] ¡Un conejo de páramo! [whispers] Es pequeñito, pero muy importante: de él se alimentan águilas, zorros y pumas. [softly] No le des comida: la comida humana lo enferma.",
+   "estilo": "expresivo"
+  },
+  "6da008dbf130f088": {
+   "texto": "divertido\nPosiblemente: Conejo de páramo\nEs alimento de águilas, zorros y pumas.\nNo lo alimentes: la comida humana lo enferma.",
+   "guion": "[curious] Mmm... no estoy del todo segura... [whispers] pero creo que es un conejo de páramo. [whispers] Es pequeñito, pero muy importante: de él se alimentan águilas, zorros y pumas. [softly] No le des comida: la comida humana lo enferma.",
+   "estilo": "expresivo"
+  },
+  "1b7ae9236bfe62b2": {
+   "texto": "divertido\nCóndor andino\nSus alas abiertas pueden medir más de 3 metros.\nRepórtalo a un guardaparques: cada avistamiento cuenta para su conservación.",
+   "guion": "[gasps] ¡Mira hacia arriba! [excited] ¡Es un cóndor andino! [whispers] Con las alas abiertas puede medir más de tres metros... ¡imagínate! [softly] Cuéntale a un guardaparques: cada avistamiento cuenta para su conservación.",
+   "estilo": "expresivo"
+  },
+  "539f505753484f79": {
+   "texto": "divertido\nPosiblemente: Cóndor andino\nSus alas abiertas pueden medir más de 3 metros.\nRepórtalo a un guardaparques: cada avistamiento cuenta para su conservación.",
+   "guion": "[curious] Mmm... no estoy del todo segura... [whispers] pero creo que es un cóndor andino. [whispers] Con las alas abiertas puede medir más de tres metros... ¡imagínate! [softly] Cuéntale a un guardaparques: cada avistamiento cuenta para su conservación.",
+   "estilo": "expresivo"
+  },
+  "0926e84f3c40483a": {
+   "texto": "divertido\nÁguila paramuna\nCaza conejos y roedores del páramo planeando con el viento.\nObsérvala de lejos; no te acerques a los nidos.",
+   "guion": "[gasps] ¡Wow! [excited] ¡Un águila paramuna! [whispers] Caza conejos y roedores del páramo... planeando con el viento, casi sin mover las alas. [softly] Obsérvala de lejos, y no te acerques a los nidos.",
+   "estilo": "expresivo"
+  },
+  "92d635b9a6917f39": {
+   "texto": "divertido\nPosiblemente: Águila paramuna\nCaza conejos y roedores del páramo planeando con el viento.\nObsérvala de lejos; no te acerques a los nidos.",
+   "guion": "[curious] Mmm... no estoy del todo segura... [whispers] pero creo que es un águila paramuna. [whispers] Caza conejos y roedores del páramo... planeando con el viento, casi sin mover las alas. [softly] Obsérvala de lejos, y no te acerques a los nidos.",
+   "estilo": "expresivo"
+  },
+  "d49b50f5c0d4334a": {
+   "texto": "divertido\nCaracara paramuno (curiquingue)\nBusca insectos y gusanos caminando entre los pajonales.\nNo le ofrezcas comida.",
+   "guion": "[excited] ¡Mira quién está aquí! ¡Un caracara paramuno, el curiquingue! [whispers] Camina entre los pajonales buscando insectos y gusanos... como si estuviera de paseo. [softly] No le ofrezcas comida.",
+   "estilo": "expresivo"
+  },
+  "42b310d76c99d5e3": {
+   "texto": "divertido\nPosiblemente: Caracara paramuno (curiquingue)\nBusca insectos y gusanos caminando entre los pajonales.\nNo le ofrezcas comida.",
+   "guion": "[curious] Mmm... no estoy del todo segura... [whispers] pero creo que es un caracara paramuno. [whispers] Camina entre los pajonales buscando insectos y gusanos... como si estuviera de paseo. [softly] No le ofrezcas comida.",
+   "estilo": "expresivo"
+  },
+  "6995401513a9c27a": {
+   "texto": "divertido\nPeriquito de los nevados\nEs endémico de la Cordillera Central de Colombia y depende de los frailejones.\nNo te acerques a sus nidos ni hagas ruido cerca de los grupos.",
+   "guion": "[gasps] ¡No lo puedo creer! [excited] ¡Un periquito de los nevados! [whispers] Solo existe aquí, en la Cordillera Central de Colombia... y depende de los frailejones para vivir. [softly] No te acerques a sus nidos, ni hagas ruido cerca de los grupos.",
+   "estilo": "expresivo"
+  },
+  "5e10be14841704e6": {
+   "texto": "divertido\nPosiblemente: Periquito de los nevados\nEs endémico de la Cordillera Central de Colombia y depende de los frailejones.\nNo te acerques a sus nidos ni hagas ruido cerca de los grupos.",
+   "guion": "[curious] Mmm... no estoy del todo segura... [whispers] pero creo que es un periquito de los nevados. [whispers] Solo existe aquí, en la Cordillera Central de Colombia... y depende de los frailejones para vivir. [softly] No te acerques a sus nidos, ni hagas ruido cerca de los grupos.",
+   "estilo": "expresivo"
+  },
+  "b55d9b52564f6733": {
+   "texto": "divertido\nChivito de los nevados\nEs uno de los colibríes que viven más alto en el mundo.\nObsérvalo sin flash y sin acercarte a las flores donde se alimenta.",
+   "guion": "[gasps] ¡Ay, mira ese brillo! [excited] ¡Un chivito de los nevados! [whispers] Es uno de los colibríes que viven más alto en todo el mundo. [softly] Obsérvalo sin flash, y sin acercarte a las flores donde se alimenta.",
+   "estilo": "expresivo"
+  },
+  "45ba2065619e96ad": {
+   "texto": "divertido\nPosiblemente: Chivito de los nevados\nEs uno de los colibríes que viven más alto en el mundo.\nObsérvalo sin flash y sin acercarte a las flores donde se alimenta.",
+   "guion": "[curious] Mmm... no estoy del todo segura... [whispers] pero creo que es un chivito de los nevados. [whispers] Es uno de los colibríes que viven más alto en todo el mundo. [softly] Obsérvalo sin flash, y sin acercarte a las flores donde se alimenta.",
+   "estilo": "expresivo"
+  },
+  "22bead8aeefebadb": {
+   "texto": "divertido\nPato de torrentes\nSolo vive en ríos limpios y torrentosos: es indicador de agua de buena calidad.\nNo arrojes nada al agua.",
+   "guion": "[excited] ¡Oye, mira! ¡Un pato de torrentes! [whispers] Solo vive en ríos limpios y torrentosos... así que si lo ves, el agua aquí es de buena calidad. [softly] No arrojes nada al agua.",
+   "estilo": "expresivo"
+  },
+  "184ccb10f958d85b": {
+   "texto": "divertido\nPosiblemente: Pato de torrentes\nSolo vive en ríos limpios y torrentosos: es indicador de agua de buena calidad.\nNo arrojes nada al agua.",
+   "guion": "[curious] Mmm... no estoy del todo segura... [whispers] pero creo que es un pato de torrentes. [whispers] Solo vive en ríos limpios y torrentosos... así que si lo ves, el agua aquí es de buena calidad. [softly] No arrojes nada al agua.",
+   "estilo": "expresivo"
+  },
+  "ff9914729281f587": {
+   "texto": "divertido\nFrailejón\nCrece alrededor de 1 cm por año: un frailejón de 1 metro puede tener cerca de 100 años. Capta agua de la niebla.\nNo arranques sus hojas: le sirven de abrigo contra las heladas.",
+   "guion": "[gasps] ¡Mira lo que encontraste! [excited] ¡Es un frailejón! [whispers] ¿Sabías que crece apenas un centímetro por año? Uno de un metro... puede tener cien años. Y atrapa el agua de la niebla. [softly] No arranques sus hojas: son su abrigo contra las heladas.",
+   "estilo": "expresivo"
+  },
+  "c786f18a693076a3": {
+   "texto": "divertido\nPosiblemente: Frailejón\nCrece alrededor de 1 cm por año: un frailejón de 1 metro puede tener cerca de 100 años. Capta agua de la niebla.\nNo arranques sus hojas: le sirven de abrigo contra las heladas.",
+   "guion": "[curious] Mmm... no estoy del todo segura... [whispers] pero creo que es un frailejón. [whispers] ¿Sabías que crece apenas un centímetro por año? Uno de un metro... puede tener cien años. Y atrapa el agua de la niebla. [softly] No arranques sus hojas: son su abrigo contra las heladas.",
+   "estilo": "expresivo"
+  },
+  "d35705a47cffa976": {
+   "texto": "divertido\nÁrbol de papel (colorado)\nForma los bosques que crecen más alto en el mundo.\nNo despegues la corteza: protege al árbol del frío.",
+   "guion": "[gasps] ¡Qué maravilla! [excited] ¡Un árbol de papel, el colorado! [whispers] Forma los bosques que crecen más alto en todo el mundo. [softly] No despegues su corteza: es lo que lo protege del frío.",
+   "estilo": "expresivo"
+  },
+  "63a6581993c3efae": {
+   "texto": "divertido\nPosiblemente: Árbol de papel (colorado)\nForma los bosques que crecen más alto en el mundo.\nNo despegues la corteza: protege al árbol del frío.",
+   "guion": "[curious] Mmm... no estoy del todo segura... [whispers] pero creo que es un árbol de papel. [whispers] Forma los bosques que crecen más alto en todo el mundo. [softly] No despegues su corteza: es lo que lo protege del frío.",
+   "estilo": "expresivo"
+  },
+  "79bfa32ae67621c9": {
+   "texto": "divertido\nPuya\nEl oso andino come el corazón tierno de estas plantas.\nCuidado con las espinas de los bordes de las hojas.",
+   "guion": "[excited] ¡Ooh, una puya! [whispers] El oso andino viene a comerse el corazón tierno de estas plantas. [softly] Cuidado con las espinas de los bordes de las hojas.",
+   "estilo": "expresivo"
+  },
+  "92dd56503bc2596c": {
+   "texto": "divertido\nPosiblemente: Puya\nEl oso andino come el corazón tierno de estas plantas.\nCuidado con las espinas de los bordes de las hojas.",
+   "guion": "[curious] Mmm... no estoy del todo segura... [whispers] pero creo que es una puya. [whispers] El oso andino viene a comerse el corazón tierno de estas plantas. [softly] Cuidado con las espinas de los bordes de las hojas.",
+   "estilo": "expresivo"
+  },
+  "7bd1d35b17039849": {
+   "texto": "divertido\nCojines del páramo\nGuardan agua como una esponja y alimentan lagunas y ríos.\nNo camines sobre ellos: una pisada deja huella por años.",
+   "guion": "[excited] ¡Mira esto! ¡Son cojines del páramo! [whispers] Guardan agua como una esponja... y con ella alimentan lagunas y ríos. [softly] No camines sobre ellos: una sola pisada deja huella por años.",
+   "estilo": "expresivo"
+  },
+  "285f40786759506c": {
+   "texto": "divertido\nPosiblemente: Cojines del páramo\nGuardan agua como una esponja y alimentan lagunas y ríos.\nNo camines sobre ellos: una pisada deja huella por años.",
+   "guion": "[curious] Mmm... no estoy del todo segura... [whispers] pero creo que es un cojín del páramo. [whispers] Guardan agua como una esponja... y con ella alimentan lagunas y ríos. [softly] No camines sobre ellos: una sola pisada deja huella por años.",
+   "estilo": "expresivo"
+  },
+  "98797d781faf7a91": {
+   "texto": "divertido\nPaja de páramo\nProtege el suelo del páramo y le da refugio a pequeños animales.\nNo hagas fogatas: el pajonal se quema con mucha facilidad.",
+   "guion": "[excited] ¡Ah, la paja de páramo! [whispers] Parece sencilla, pero protege el suelo del páramo... y le da refugio a pequeños animales. [softly] No hagas fogatas: el pajonal se quema con mucha facilidad.",
+   "estilo": "expresivo"
+  },
+  "6824e1a72bebf6af": {
+   "texto": "divertido\nPosiblemente: Paja de páramo\nProtege el suelo del páramo y le da refugio a pequeños animales.\nNo hagas fogatas: el pajonal se quema con mucha facilidad.",
+   "guion": "[curious] Mmm... no estoy del todo segura... [whispers] pero creo que es paja de páramo. [whispers] Parece sencilla, pero protege el suelo del páramo... y le da refugio a pequeños animales. [softly] No hagas fogatas: el pajonal se quema con mucha facilidad.",
+   "estilo": "expresivo"
+  },
+  "fa3aac0982a715b0": {
+   "texto": "divertido\nMusgo de turbera\nPuede retener muchas veces su peso en agua.\nNo lo arranques ni lo pises.",
+   "guion": "[curious] ¡Uy, mira de cerca! [excited] ¡Es musgo de turbera! [whispers] Puede guardar muchas veces su propio peso en agua. [softly] No lo arranques, ni lo pises.",
+   "estilo": "expresivo"
+  },
+  "76109147577a3508": {
+   "texto": "divertido\nPosiblemente: Musgo de turbera\nPuede retener muchas veces su peso en agua.\nNo lo arranques ni lo pises.",
+   "guion": "[curious] Mmm... no estoy del todo segura... [whispers] pero creo que es musgo de turbera. [whispers] Puede guardar muchas veces su propio peso en agua. [softly] No lo arranques, ni lo pises.",
+   "estilo": "expresivo"
+  },
+  "ca93fe680ee2526f": {
+   "texto": "divertido\nPalma de cera del Quindío\nPuede pasar de 50 metros de altura. Crece en las zonas más bajas del parque y sus alrededores.\nNo cortes sus hojas: está prohibido.",
+   "guion": "[gasps] ¡Mira qué alta! [excited] ¡Una palma de cera del Quindío, nuestro árbol nacional! [whispers] Puede pasar de cincuenta metros de altura. Crece en las zonas más bajas del parque y sus alrededores. [softly] No cortes sus hojas: está prohibido.",
+   "estilo": "expresivo"
+  },
+  "1940507923a2f507": {
+   "texto": "divertido\nPosiblemente: Palma de cera del Quindío\nPuede pasar de 50 metros de altura. Crece en las zonas más bajas del parque y sus alrededores.\nNo cortes sus hojas: está prohibido.",
+   "guion": "[curious] Mmm... no estoy del todo segura... [whispers] pero creo que es una palma de cera. [whispers] Puede pasar de cincuenta metros de altura. Crece en las zonas más bajas del parque y sus alrededores. [softly] No cortes sus hojas: está prohibido.",
+   "estilo": "expresivo"
+  },
+  "a3adf614607c6c5f": {
+   "texto": "profesional\nNo reconozco esta especie. Pregúntale a un guardaparques.",
+   "guion": "No fue posible identificar esta especie con la foto. Consulta a un guardaparques.",
+   "estilo": "profesional"
+  },
+  "9e85663c589c07ca": {
+   "texto": "profesional\nOso andino (de anteojos)\nEs el único oso de Suramérica. Come sobre todo plantas, como el corazón de las puyas y los frailejones.\nAléjate despacio, sin darle la espalda y sin correr.",
+   "guion": "Oso andino, de anteojos. Nombre científico: Tremarctos ornatus. Es el único oso de Suramérica. Come sobre todo plantas, como el corazón de las puyas y los frailejones. Recomendación: Aléjate despacio, sin darle la espalda y sin correr.",
+   "estilo": "profesional"
+  },
+  "8ac2cd09c6dbba83": {
+   "texto": "profesional\nPosiblemente: Oso andino (de anteojos)\nEs el único oso de Suramérica. Come sobre todo plantas, como el corazón de las puyas y los frailejones.\nAléjate despacio, sin darle la espalda y sin correr.",
+   "guion": "Identificación probable: Oso andino, de anteojos, Tremarctos ornatus. Confírmala con un guardaparques. Es el único oso de Suramérica. Come sobre todo plantas, como el corazón de las puyas y los frailejones. Recomendación: Aléjate despacio, sin darle la espalda y sin correr.",
+   "estilo": "profesional"
+  },
+  "a5ea7b16e9de0c3a": {
+   "texto": "profesional\nDanta de montaña\nDispersa semillas de muchas plantas del bosque altoandino y el páramo.\nMantén distancia y guarda silencio.",
+   "guion": "Danta de montaña. Nombre científico: Tapirus pinchaque. Dispersa semillas de muchas plantas del bosque altoandino y el páramo. Recomendación: Mantén distancia y guarda silencio.",
+   "estilo": "profesional"
+  },
+  "10dc5e1b718bdc87": {
+   "texto": "profesional\nPosiblemente: Danta de montaña\nDispersa semillas de muchas plantas del bosque altoandino y el páramo.\nMantén distancia y guarda silencio.",
+   "guion": "Identificación probable: Danta de montaña, Tapirus pinchaque. Confírmala con un guardaparques. Dispersa semillas de muchas plantas del bosque altoandino y el páramo. Recomendación: Mantén distancia y guarda silencio.",
+   "estilo": "profesional"
+  },
+  "d4e468830f6c7cf1": {
+   "texto": "profesional\nPuma\nEs el mayor depredador del parque y rara vez se deja ver.\nNo corras. Hazte ver grande, habla fuerte y retrocede despacio.",
+   "guion": "Puma. Nombre científico: Puma concolor. Es el mayor depredador del parque y rara vez se deja ver. Recomendación: No corras. Hazte ver grande, habla fuerte y retrocede despacio.",
+   "estilo": "profesional"
+  },
+  "64eae290374793f4": {
+   "texto": "profesional\nPosiblemente: Puma\nEs el mayor depredador del parque y rara vez se deja ver.\nNo corras. Hazte ver grande, habla fuerte y retrocede despacio.",
+   "guion": "Identificación probable: Puma, Puma concolor. Confírmala con un guardaparques. Es el mayor depredador del parque y rara vez se deja ver. Recomendación: No corras. Hazte ver grande, habla fuerte y retrocede despacio.",
+   "estilo": "profesional"
+  },
+  "7dc8766cf1b06242": {
+   "texto": "profesional\nVenado de cola blanca\nEn el páramo es más pequeño y de pelaje más denso que en tierra caliente.\nNo lo persigas ni lo alimentes.",
+   "guion": "Venado de cola blanca. Nombre científico: Odocoileus virginianus. En el páramo es más pequeño y de pelaje más denso que en tierra caliente. Recomendación: No lo persigas ni lo alimentes.",
+   "estilo": "profesional"
+  },
+  "0cd81feba2f51381": {
+   "texto": "profesional\nPosiblemente: Venado de cola blanca\nEn el páramo es más pequeño y de pelaje más denso que en tierra caliente.\nNo lo persigas ni lo alimentes.",
+   "guion": "Identificación probable: Venado de cola blanca, Odocoileus virginianus. Confírmala con un guardaparques. En el páramo es más pequeño y de pelaje más denso que en tierra caliente. Recomendación: No lo persigas ni lo alimentes.",
+   "estilo": "profesional"
+  },
+  "e135c9db6a437642": {
+   "texto": "profesional\nConejo de páramo\nEs alimento de águilas, zorros y pumas.\nNo lo alimentes: la comida humana lo enferma.",
+   "guion": "Conejo de páramo. Nombre científico: Sylvilagus sp.. Es alimento de águilas, zorros y pumas. Recomendación: No lo alimentes: la comida humana lo enferma.",
+   "estilo": "profesional"
+  },
+  "d673f4a3a4ac7870": {
+   "texto": "profesional\nPosiblemente: Conejo de páramo\nEs alimento de águilas, zorros y pumas.\nNo lo alimentes: la comida humana lo enferma.",
+   "guion": "Identificación probable: Conejo de páramo, Sylvilagus sp.. Confírmala con un guardaparques. Es alimento de águilas, zorros y pumas. Recomendación: No lo alimentes: la comida humana lo enferma.",
+   "estilo": "profesional"
+  },
+  "79b22fbdbde1ad8e": {
+   "texto": "profesional\nCóndor andino\nSus alas abiertas pueden medir más de 3 metros.\nRepórtalo a un guardaparques: cada avistamiento cuenta para su conservación.",
+   "guion": "Cóndor andino. Nombre científico: Vultur gryphus. Sus alas abiertas pueden medir más de 3 metros. Recomendación: Repórtalo a un guardaparques: cada avistamiento cuenta para su conservación.",
+   "estilo": "profesional"
+  },
+  "145cbed82a52c9aa": {
+   "texto": "profesional\nPosiblemente: Cóndor andino\nSus alas abiertas pueden medir más de 3 metros.\nRepórtalo a un guardaparques: cada avistamiento cuenta para su conservación.",
+   "guion": "Identificación probable: Cóndor andino, Vultur gryphus. Confírmala con un guardaparques. Sus alas abiertas pueden medir más de 3 metros. Recomendación: Repórtalo a un guardaparques: cada avistamiento cuenta para su conservación.",
+   "estilo": "profesional"
+  },
+  "f1486074d5811517": {
+   "texto": "profesional\nÁguila paramuna\nCaza conejos y roedores del páramo planeando con el viento.\nObsérvala de lejos; no te acerques a los nidos.",
+   "guion": "Águila paramuna. Nombre científico: Geranoaetus melanoleucus. Caza conejos y roedores del páramo planeando con el viento. Recomendación: Obsérvala de lejos; no te acerques a los nidos.",
+   "estilo": "profesional"
+  },
+  "54a9dd1177cc1730": {
+   "texto": "profesional\nPosiblemente: Águila paramuna\nCaza conejos y roedores del páramo planeando con el viento.\nObsérvala de lejos; no te acerques a los nidos.",
+   "guion": "Identificación probable: Águila paramuna, Geranoaetus melanoleucus. Confírmala con un guardaparques. Caza conejos y roedores del páramo planeando con el viento. Recomendación: Obsérvala de lejos; no te acerques a los nidos.",
+   "estilo": "profesional"
+  },
+  "33edb9e21f3303af": {
+   "texto": "profesional\nCaracara paramuno (curiquingue)\nBusca insectos y gusanos caminando entre los pajonales.\nNo le ofrezcas comida.",
+   "guion": "Caracara paramuno, curiquingue. Nombre científico: Phalcoboenus carunculatus. Busca insectos y gusanos caminando entre los pajonales. Recomendación: No le ofrezcas comida.",
+   "estilo": "profesional"
+  },
+  "d3fa0457dc16de4a": {
+   "texto": "profesional\nPosiblemente: Caracara paramuno (curiquingue)\nBusca insectos y gusanos caminando entre los pajonales.\nNo le ofrezcas comida.",
+   "guion": "Identificación probable: Caracara paramuno, curiquingue, Phalcoboenus carunculatus. Confírmala con un guardaparques. Busca insectos y gusanos caminando entre los pajonales. Recomendación: No le ofrezcas comida.",
+   "estilo": "profesional"
+  },
+  "38bb41be4223adcc": {
+   "texto": "profesional\nPeriquito de los nevados\nEs endémico de la Cordillera Central de Colombia y depende de los frailejones.\nNo te acerques a sus nidos ni hagas ruido cerca de los grupos.",
+   "guion": "Periquito de los nevados. Nombre científico: Bolborhynchus ferrugineifrons. Es endémico de la Cordillera Central de Colombia y depende de los frailejones. Recomendación: No te acerques a sus nidos ni hagas ruido cerca de los grupos.",
+   "estilo": "profesional"
+  },
+  "266d7fe2bffae788": {
+   "texto": "profesional\nPosiblemente: Periquito de los nevados\nEs endémico de la Cordillera Central de Colombia y depende de los frailejones.\nNo te acerques a sus nidos ni hagas ruido cerca de los grupos.",
+   "guion": "Identificación probable: Periquito de los nevados, Bolborhynchus ferrugineifrons. Confírmala con un guardaparques. Es endémico de la Cordillera Central de Colombia y depende de los frailejones. Recomendación: No te acerques a sus nidos ni hagas ruido cerca de los grupos.",
+   "estilo": "profesional"
+  },
+  "be7492b76ed9b9a9": {
+   "texto": "profesional\nChivito de los nevados\nEs uno de los colibríes que viven más alto en el mundo.\nObsérvalo sin flash y sin acercarte a las flores donde se alimenta.",
+   "guion": "Chivito de los nevados. Nombre científico: Oxypogon stuebelii. Es uno de los colibríes que viven más alto en el mundo. Recomendación: Obsérvalo sin flash y sin acercarte a las flores donde se alimenta.",
+   "estilo": "profesional"
+  },
+  "e12bb12b46f05535": {
+   "texto": "profesional\nPosiblemente: Chivito de los nevados\nEs uno de los colibríes que viven más alto en el mundo.\nObsérvalo sin flash y sin acercarte a las flores donde se alimenta.",
+   "guion": "Identificación probable: Chivito de los nevados, Oxypogon stuebelii. Confírmala con un guardaparques. Es uno de los colibríes que viven más alto en el mundo. Recomendación: Obsérvalo sin flash y sin acercarte a las flores donde se alimenta.",
+   "estilo": "profesional"
+  },
+  "02bd0efe0ed40b59": {
+   "texto": "profesional\nPato de torrentes\nSolo vive en ríos limpios y torrentosos: es indicador de agua de buena calidad.\nNo arrojes nada al agua.",
+   "guion": "Pato de torrentes. Nombre científico: Merganetta armata. Solo vive en ríos limpios y torrentosos: es indicador de agua de buena calidad. Recomendación: No arrojes nada al agua.",
+   "estilo": "profesional"
+  },
+  "428d263e168f34e4": {
+   "texto": "profesional\nPosiblemente: Pato de torrentes\nSolo vive en ríos limpios y torrentosos: es indicador de agua de buena calidad.\nNo arrojes nada al agua.",
+   "guion": "Identificación probable: Pato de torrentes, Merganetta armata. Confírmala con un guardaparques. Solo vive en ríos limpios y torrentosos: es indicador de agua de buena calidad. Recomendación: No arrojes nada al agua.",
+   "estilo": "profesional"
+  },
+  "9576a3c376344b02": {
+   "texto": "profesional\nFrailejón\nCrece alrededor de 1 cm por año: un frailejón de 1 metro puede tener cerca de 100 años. Capta agua de la niebla.\nNo arranques sus hojas: le sirven de abrigo contra las heladas.",
+   "guion": "Frailejón. Nombre científico: Espeletia hartwegiana. Crece alrededor de 1 cm por año: un frailejón de 1 metro puede tener cerca de 100 años. Capta agua de la niebla. Recomendación: No arranques sus hojas: le sirven de abrigo contra las heladas.",
+   "estilo": "profesional"
+  },
+  "8316bdfa86a15686": {
+   "texto": "profesional\nPosiblemente: Frailejón\nCrece alrededor de 1 cm por año: un frailejón de 1 metro puede tener cerca de 100 años. Capta agua de la niebla.\nNo arranques sus hojas: le sirven de abrigo contra las heladas.",
+   "guion": "Identificación probable: Frailejón, Espeletia hartwegiana. Confírmala con un guardaparques. Crece alrededor de 1 cm por año: un frailejón de 1 metro puede tener cerca de 100 años. Capta agua de la niebla. Recomendación: No arranques sus hojas: le sirven de abrigo contra las heladas.",
+   "estilo": "profesional"
+  },
+  "8824821ebc00b8c0": {
+   "texto": "profesional\nÁrbol de papel (colorado)\nForma los bosques que crecen más alto en el mundo.\nNo despegues la corteza: protege al árbol del frío.",
+   "guion": "Árbol de papel, colorado. Nombre científico: Polylepis sp.. Forma los bosques que crecen más alto en el mundo. Recomendación: No despegues la corteza: protege al árbol del frío.",
+   "estilo": "profesional"
+  },
+  "53b9d13a50f1c40b": {
+   "texto": "profesional\nPosiblemente: Árbol de papel (colorado)\nForma los bosques que crecen más alto en el mundo.\nNo despegues la corteza: protege al árbol del frío.",
+   "guion": "Identificación probable: Árbol de papel, colorado, Polylepis sp.. Confírmala con un guardaparques. Forma los bosques que crecen más alto en el mundo. Recomendación: No despegues la corteza: protege al árbol del frío.",
+   "estilo": "profesional"
+  },
+  "5752cff63d773d7f": {
+   "texto": "profesional\nPuya\nEl oso andino come el corazón tierno de estas plantas.\nCuidado con las espinas de los bordes de las hojas.",
+   "guion": "Puya. Nombre científico: Puya sp.. El oso andino come el corazón tierno de estas plantas. Recomendación: Cuidado con las espinas de los bordes de las hojas.",
+   "estilo": "profesional"
+  },
+  "fd81a0967eaa09e3": {
+   "texto": "profesional\nPosiblemente: Puya\nEl oso andino come el corazón tierno de estas plantas.\nCuidado con las espinas de los bordes de las hojas.",
+   "guion": "Identificación probable: Puya, Puya sp.. Confírmala con un guardaparques. El oso andino come el corazón tierno de estas plantas. Recomendación: Cuidado con las espinas de los bordes de las hojas.",
+   "estilo": "profesional"
+  },
+  "49a4e5b605bc9348": {
+   "texto": "profesional\nCojines del páramo\nGuardan agua como una esponja y alimentan lagunas y ríos.\nNo camines sobre ellos: una pisada deja huella por años.",
+   "guion": "Cojines del páramo. Nombre científico: Distichia muscoides. Guardan agua como una esponja y alimentan lagunas y ríos. Recomendación: No camines sobre ellos: una pisada deja huella por años.",
+   "estilo": "profesional"
+  },
+  "a07241f0bd34c89f": {
+   "texto": "profesional\nPosiblemente: Cojines del páramo\nGuardan agua como una esponja y alimentan lagunas y ríos.\nNo camines sobre ellos: una pisada deja huella por años.",
+   "guion": "Identificación probable: Cojines del páramo, Distichia muscoides. Confírmala con un guardaparques. Guardan agua como una esponja y alimentan lagunas y ríos. Recomendación: No camines sobre ellos: una pisada deja huella por años.",
+   "estilo": "profesional"
+  },
+  "d591eb079a4bb0d5": {
+   "texto": "profesional\nPaja de páramo\nProtege el suelo del páramo y le da refugio a pequeños animales.\nNo hagas fogatas: el pajonal se quema con mucha facilidad.",
+   "guion": "Paja de páramo. Nombre científico: Calamagrostis effusa. Protege el suelo del páramo y le da refugio a pequeños animales. Recomendación: No hagas fogatas: el pajonal se quema con mucha facilidad.",
+   "estilo": "profesional"
+  },
+  "8274bd74758203b7": {
+   "texto": "profesional\nPosiblemente: Paja de páramo\nProtege el suelo del páramo y le da refugio a pequeños animales.\nNo hagas fogatas: el pajonal se quema con mucha facilidad.",
+   "guion": "Identificación probable: Paja de páramo, Calamagrostis effusa. Confírmala con un guardaparques. Protege el suelo del páramo y le da refugio a pequeños animales. Recomendación: No hagas fogatas: el pajonal se quema con mucha facilidad.",
+   "estilo": "profesional"
+  },
+  "3698bb64a0ad16d2": {
+   "texto": "profesional\nMusgo de turbera\nPuede retener muchas veces su peso en agua.\nNo lo arranques ni lo pises.",
+   "guion": "Musgo de turbera. Nombre científico: Sphagnum sp.. Puede retener muchas veces su peso en agua. Recomendación: No lo arranques ni lo pises.",
+   "estilo": "profesional"
+  },
+  "7a8eda163292096c": {
+   "texto": "profesional\nPosiblemente: Musgo de turbera\nPuede retener muchas veces su peso en agua.\nNo lo arranques ni lo pises.",
+   "guion": "Identificación probable: Musgo de turbera, Sphagnum sp.. Confírmala con un guardaparques. Puede retener muchas veces su peso en agua. Recomendación: No lo arranques ni lo pises.",
+   "estilo": "profesional"
+  },
+  "c477eb8cf783b5c9": {
+   "texto": "profesional\nPalma de cera del Quindío\nPuede pasar de 50 metros de altura. Crece en las zonas más bajas del parque y sus alrededores.\nNo cortes sus hojas: está prohibido.",
+   "guion": "Palma de cera del Quindío. Nombre científico: Ceroxylon quindiuense. Puede pasar de 50 metros de altura. Crece en las zonas más bajas del parque y sus alrededores. Recomendación: No cortes sus hojas: está prohibido.",
+   "estilo": "profesional"
+  },
+  "cebdc1de7d0e639f": {
+   "texto": "profesional\nPosiblemente: Palma de cera del Quindío\nPuede pasar de 50 metros de altura. Crece en las zonas más bajas del parque y sus alrededores.\nNo cortes sus hojas: está prohibido.",
+   "guion": "Identificación probable: Palma de cera del Quindío, Ceroxylon quindiuense. Confírmala con un guardaparques. Puede pasar de 50 metros de altura. Crece en las zonas más bajas del parque y sus alrededores. Recomendación: No cortes sus hojas: está prohibido.",
+   "estilo": "profesional"
+  },
+  "8f8bb3c7da20c98e": {
+   "texto": "No reconozco esta especie. Pregúntale a un guardaparques.",
+   "guion": "No reconozco esta especie. Pregúntale a un guardaparques.",
+   "estilo": "sereno"
+  },
+  "b1bd1686f92f729f": {
+   "texto": "Oso andino (de anteojos)",
+   "guion": "Oso andino (de anteojos)",
+   "estilo": "sereno"
+  },
+  "2a8d02d01de40e02": {
+   "texto": "Es el único oso de Suramérica. Come sobre todo plantas, como el corazón de las puyas y los frailejones.",
+   "guion": "Es el único oso de Suramérica. Come sobre todo plantas, como el corazón de las puyas y los frailejones.",
+   "estilo": "sereno"
+  },
+  "19719894260f625a": {
+   "texto": "Aléjate despacio, sin darle la espalda y sin correr.",
+   "guion": "Aléjate despacio, sin darle la espalda y sin correr.",
+   "estilo": "sereno"
+  },
+  "c833f1e013302920": {
+   "texto": "Posiblemente: Oso andino (de anteojos)",
+   "guion": "Posiblemente: Oso andino (de anteojos)",
+   "estilo": "sereno"
+  },
+  "51903d0106f62454": {
+   "texto": "Danta de montaña",
+   "guion": "Danta de montaña",
+   "estilo": "sereno"
+  },
+  "152de51c16b08727": {
+   "texto": "Dispersa semillas de muchas plantas del bosque altoandino y el páramo.",
+   "guion": "Dispersa semillas de muchas plantas del bosque altoandino y el páramo.",
+   "estilo": "sereno"
+  },
+  "8e3c2f2a6e7b0983": {
+   "texto": "Mantén distancia y guarda silencio.",
+   "guion": "Mantén distancia y guarda silencio.",
+   "estilo": "sereno"
+  },
+  "146609cd7f57b89e": {
+   "texto": "Posiblemente: Danta de montaña",
+   "guion": "Posiblemente: Danta de montaña",
+   "estilo": "sereno"
+  },
+  "8dd8a260252bc9b4": {
+   "texto": "Puma",
+   "guion": "Puma",
+   "estilo": "sereno"
+  },
+  "07014e5b583ee16e": {
+   "texto": "Es el mayor depredador del parque y rara vez se deja ver.",
+   "guion": "Es el mayor depredador del parque y rara vez se deja ver.",
+   "estilo": "sereno"
+  },
+  "7cb7f7a09ecd3451": {
+   "texto": "No corras. Hazte ver grande, habla fuerte y retrocede despacio.",
+   "guion": "No corras. Hazte ver grande, habla fuerte y retrocede despacio.",
+   "estilo": "sereno"
+  },
+  "8f23e1ccf21384de": {
+   "texto": "Posiblemente: Puma",
+   "guion": "Posiblemente: Puma",
+   "estilo": "sereno"
+  },
+  "87c9a17a53325cf7": {
+   "texto": "Venado de cola blanca",
+   "guion": "Venado de cola blanca",
+   "estilo": "sereno"
+  },
+  "0e005fc9e2021725": {
+   "texto": "En el páramo es más pequeño y de pelaje más denso que en tierra caliente.",
+   "guion": "En el páramo es más pequeño y de pelaje más denso que en tierra caliente.",
+   "estilo": "sereno"
+  },
+  "504a5aecd26e19bd": {
+   "texto": "No lo persigas ni lo alimentes.",
+   "guion": "No lo persigas ni lo alimentes.",
+   "estilo": "sereno"
+  },
+  "79e81d158e7d8e07": {
+   "texto": "Posiblemente: Venado de cola blanca",
+   "guion": "Posiblemente: Venado de cola blanca",
+   "estilo": "sereno"
+  },
+  "3a4c1d0bce8d4b87": {
+   "texto": "Conejo de páramo",
+   "guion": "Conejo de páramo",
+   "estilo": "sereno"
+  },
+  "e3a2995c8d01d1c1": {
+   "texto": "Es alimento de águilas, zorros y pumas.",
+   "guion": "Es alimento de águilas, zorros y pumas.",
+   "estilo": "sereno"
+  },
+  "7ed68b2b4041d8c2": {
+   "texto": "No lo alimentes: la comida humana lo enferma.",
+   "guion": "No lo alimentes: la comida humana lo enferma.",
+   "estilo": "sereno"
+  },
+  "e217da5ae45fbf0b": {
+   "texto": "Posiblemente: Conejo de páramo",
+   "guion": "Posiblemente: Conejo de páramo",
+   "estilo": "sereno"
+  },
+  "bc4168a11780c010": {
+   "texto": "Cóndor andino",
+   "guion": "Cóndor andino",
+   "estilo": "sereno"
+  },
+  "988241c2ac504fe1": {
+   "texto": "Sus alas abiertas pueden medir más de 3 metros.",
+   "guion": "Sus alas abiertas pueden medir más de 3 metros.",
+   "estilo": "sereno"
+  },
+  "71ff1f017a77bc18": {
+   "texto": "Repórtalo a un guardaparques: cada avistamiento cuenta para su conservación.",
+   "guion": "Repórtalo a un guardaparques: cada avistamiento cuenta para su conservación.",
+   "estilo": "sereno"
+  },
+  "400d385aa64c8b2c": {
+   "texto": "Posiblemente: Cóndor andino",
+   "guion": "Posiblemente: Cóndor andino",
+   "estilo": "sereno"
+  },
+  "7a62c0b341ade090": {
+   "texto": "Águila paramuna",
+   "guion": "Águila paramuna",
+   "estilo": "sereno"
+  },
+  "553c4cde99df3774": {
+   "texto": "Caza conejos y roedores del páramo planeando con el viento.",
+   "guion": "Caza conejos y roedores del páramo planeando con el viento.",
+   "estilo": "sereno"
+  },
+  "48f2b2a7c20b7d7e": {
+   "texto": "Obsérvala de lejos; no te acerques a los nidos.",
+   "guion": "Obsérvala de lejos; no te acerques a los nidos.",
+   "estilo": "sereno"
+  },
+  "94a2ba6ec6487efd": {
+   "texto": "Posiblemente: Águila paramuna",
+   "guion": "Posiblemente: Águila paramuna",
+   "estilo": "sereno"
+  },
+  "ad5bcd2fcb81971d": {
+   "texto": "Caracara paramuno (curiquingue)",
+   "guion": "Caracara paramuno (curiquingue)",
+   "estilo": "sereno"
+  },
+  "400320a133bd03bf": {
+   "texto": "Busca insectos y gusanos caminando entre los pajonales.",
+   "guion": "Busca insectos y gusanos caminando entre los pajonales.",
+   "estilo": "sereno"
+  },
+  "b0ca37e0152c854d": {
+   "texto": "No le ofrezcas comida.",
+   "guion": "No le ofrezcas comida.",
+   "estilo": "sereno"
+  },
+  "63e4b17accee0ab4": {
+   "texto": "Posiblemente: Caracara paramuno (curiquingue)",
+   "guion": "Posiblemente: Caracara paramuno (curiquingue)",
+   "estilo": "sereno"
+  },
+  "649e7c5e422e99d8": {
+   "texto": "Periquito de los nevados",
+   "guion": "Periquito de los nevados",
+   "estilo": "sereno"
+  },
+  "811e8d927eb2db0b": {
+   "texto": "Es endémico de la Cordillera Central de Colombia y depende de los frailejones.",
+   "guion": "Es endémico de la Cordillera Central de Colombia y depende de los frailejones.",
+   "estilo": "sereno"
+  },
+  "b1b59e29050eb321": {
+   "texto": "No te acerques a sus nidos ni hagas ruido cerca de los grupos.",
+   "guion": "No te acerques a sus nidos ni hagas ruido cerca de los grupos.",
+   "estilo": "sereno"
+  },
+  "f9ec08adddd8de4c": {
+   "texto": "Posiblemente: Periquito de los nevados",
+   "guion": "Posiblemente: Periquito de los nevados",
+   "estilo": "sereno"
+  },
+  "aa5fbdf6823ae2c8": {
+   "texto": "Chivito de los nevados",
+   "guion": "Chivito de los nevados",
+   "estilo": "sereno"
+  },
+  "0156dd3ebe793e35": {
+   "texto": "Es uno de los colibríes que viven más alto en el mundo.",
+   "guion": "Es uno de los colibríes que viven más alto en el mundo.",
+   "estilo": "sereno"
+  },
+  "d4de32cebb46ea36": {
+   "texto": "Obsérvalo sin flash y sin acercarte a las flores donde se alimenta.",
+   "guion": "Obsérvalo sin flash y sin acercarte a las flores donde se alimenta.",
+   "estilo": "sereno"
+  },
+  "c5ca44eb8fb143d7": {
+   "texto": "Posiblemente: Chivito de los nevados",
+   "guion": "Posiblemente: Chivito de los nevados",
+   "estilo": "sereno"
+  },
+  "6eb5c7b237e1c46d": {
+   "texto": "Pato de torrentes",
+   "guion": "Pato de torrentes",
+   "estilo": "sereno"
+  },
+  "1951a57e85a37577": {
+   "texto": "Solo vive en ríos limpios y torrentosos: es indicador de agua de buena calidad.",
+   "guion": "Solo vive en ríos limpios y torrentosos: es indicador de agua de buena calidad.",
+   "estilo": "sereno"
+  },
+  "4bd8cd75973f47a5": {
+   "texto": "No arrojes nada al agua.",
+   "guion": "No arrojes nada al agua.",
+   "estilo": "sereno"
+  },
+  "8ec3acdbdbb8e048": {
+   "texto": "Posiblemente: Pato de torrentes",
+   "guion": "Posiblemente: Pato de torrentes",
+   "estilo": "sereno"
+  },
+  "97c4504c648a578d": {
+   "texto": "Frailejón",
+   "guion": "Frailejón",
+   "estilo": "sereno"
+  },
+  "9cbe4dee2dfe14ed": {
+   "texto": "Crece alrededor de 1 cm por año: un frailejón de 1 metro puede tener cerca de 100 años. Capta agua de la niebla.",
+   "guion": "Crece alrededor de 1 cm por año: un frailejón de 1 metro puede tener cerca de 100 años. Capta agua de la niebla.",
+   "estilo": "sereno"
+  },
+  "76ad02b4c5d7e6c0": {
+   "texto": "No arranques sus hojas: le sirven de abrigo contra las heladas.",
+   "guion": "No arranques sus hojas: le sirven de abrigo contra las heladas.",
+   "estilo": "sereno"
+  },
+  "fafa6a9e4d7f7f23": {
+   "texto": "Posiblemente: Frailejón",
+   "guion": "Posiblemente: Frailejón",
+   "estilo": "sereno"
+  },
+  "1a30bfcf3e3f5080": {
+   "texto": "Árbol de papel (colorado)",
+   "guion": "Árbol de papel (colorado)",
+   "estilo": "sereno"
+  },
+  "24c0d4fc236d5c1c": {
+   "texto": "Forma los bosques que crecen más alto en el mundo.",
+   "guion": "Forma los bosques que crecen más alto en el mundo.",
+   "estilo": "sereno"
+  },
+  "3333bb91fa78c542": {
+   "texto": "No despegues la corteza: protege al árbol del frío.",
+   "guion": "No despegues la corteza: protege al árbol del frío.",
+   "estilo": "sereno"
+  },
+  "da0564fafe78b3cd": {
+   "texto": "Posiblemente: Árbol de papel (colorado)",
+   "guion": "Posiblemente: Árbol de papel (colorado)",
+   "estilo": "sereno"
+  },
+  "c1e15913759b6ee7": {
+   "texto": "Puya",
+   "guion": "Puya",
+   "estilo": "sereno"
+  },
+  "3aeb51a616e4de16": {
+   "texto": "El oso andino come el corazón tierno de estas plantas.",
+   "guion": "El oso andino come el corazón tierno de estas plantas.",
+   "estilo": "sereno"
+  },
+  "7117ff2c05cb0744": {
+   "texto": "Cuidado con las espinas de los bordes de las hojas.",
+   "guion": "Cuidado con las espinas de los bordes de las hojas.",
+   "estilo": "sereno"
+  },
+  "5cfbc00c34a656b4": {
+   "texto": "Posiblemente: Puya",
+   "guion": "Posiblemente: Puya",
+   "estilo": "sereno"
+  },
+  "e88d5063d65ab93d": {
+   "texto": "Cojines del páramo",
+   "guion": "Cojines del páramo",
+   "estilo": "sereno"
+  },
+  "bd764ff036647584": {
+   "texto": "Guardan agua como una esponja y alimentan lagunas y ríos.",
+   "guion": "Guardan agua como una esponja y alimentan lagunas y ríos.",
+   "estilo": "sereno"
+  },
+  "ff06467c2141c9d4": {
+   "texto": "No camines sobre ellos: una pisada deja huella por años.",
+   "guion": "No camines sobre ellos: una pisada deja huella por años.",
+   "estilo": "sereno"
+  },
+  "9a54df8f899c87a7": {
+   "texto": "Posiblemente: Cojines del páramo",
+   "guion": "Posiblemente: Cojines del páramo",
+   "estilo": "sereno"
+  },
+  "853ffa36f9658589": {
+   "texto": "Paja de páramo",
+   "guion": "Paja de páramo",
+   "estilo": "sereno"
+  },
+  "99e12512a9042b1a": {
+   "texto": "Protege el suelo del páramo y le da refugio a pequeños animales.",
+   "guion": "Protege el suelo del páramo y le da refugio a pequeños animales.",
+   "estilo": "sereno"
+  },
+  "eb6c65d59f1de0f8": {
+   "texto": "No hagas fogatas: el pajonal se quema con mucha facilidad.",
+   "guion": "No hagas fogatas: el pajonal se quema con mucha facilidad.",
+   "estilo": "sereno"
+  },
+  "ffb1b264efbe2220": {
+   "texto": "Posiblemente: Paja de páramo",
+   "guion": "Posiblemente: Paja de páramo",
+   "estilo": "sereno"
+  },
+  "47a37244fe91af31": {
+   "texto": "Musgo de turbera",
+   "guion": "Musgo de turbera",
+   "estilo": "sereno"
+  },
+  "3fde44e079e88668": {
+   "texto": "Puede retener muchas veces su peso en agua.",
+   "guion": "Puede retener muchas veces su peso en agua.",
+   "estilo": "sereno"
+  },
+  "f905ab9f5933d1f8": {
+   "texto": "No lo arranques ni lo pises.",
+   "guion": "No lo arranques ni lo pises.",
+   "estilo": "sereno"
+  },
+  "8ba470ea59e741a6": {
+   "texto": "Posiblemente: Musgo de turbera",
+   "guion": "Posiblemente: Musgo de turbera",
+   "estilo": "sereno"
+  },
+  "000b0380cdecca68": {
+   "texto": "Palma de cera del Quindío",
+   "guion": "Palma de cera del Quindío",
+   "estilo": "sereno"
+  },
+  "0f16a08d5f3a0232": {
+   "texto": "Puede pasar de 50 metros de altura. Crece en las zonas más bajas del parque y sus alrededores.",
+   "guion": "Puede pasar de 50 metros de altura. Crece en las zonas más bajas del parque y sus alrededores.",
+   "estilo": "sereno"
+  },
+  "39eb056e2c2d1b06": {
+   "texto": "No cortes sus hojas: está prohibido.",
+   "guion": "No cortes sus hojas: está prohibido.",
+   "estilo": "sereno"
+  },
+  "05db6041405c0745": {
+   "texto": "Posiblemente: Palma de cera del Quindío",
+   "guion": "Posiblemente: Palma de cera del Quindío",
+   "estilo": "sereno"
+  }
+ }
+}

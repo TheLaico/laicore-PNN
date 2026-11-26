@@ -1,0 +1,110 @@
+/* Estación PNN Los Nevados — sin fuentes ni librerías externas: todo funciona sin internet. */
+:root {
+  --fondo: #f4f3ef;
+  --superficie: #ffffff;
+  --texto: #1d1f1e;
+  --suave: #5f6664;
+  --borde: #d9d7d0;
+  --primario: #1f5d4c;      /* verde páramo */
+  --primario-texto: #ffffff;
+  --rojo: #b3261e;
+  --rojo-fondo: #fbe9e7;
+  --ambar: #8a5a00;
+  --ambar-fondo: #fff4d6;
+  --verde: #2e7d32;
+  --radio: 14px;
+  --sombra: 0 1px 2px rgb(0 0 0 / 0.06), 0 4px 16px rgb(0 0 0 / 0.04);
+  color-scheme: light;
+}
+
+* { box-sizing: border-box; }
+
+html, body {
+  margin: 0;
+  background: var(--fondo);
+  color: var(--texto);
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  font-size: 18px;
+  line-height: 1.4;
+  -webkit-tap-highlight-color: transparent;
+}
+
+h1, h2, h3 { margin: 0; line-height: 1.15; }
+h1 { font-size: 1.6rem; }
+h2 { font-size: 1.25rem; }
+
+.barra {
+  display: flex; align-items: center; gap: 16px; flex-wrap: wrap;
+  padding: 14px 24px;
+  background: var(--primario); color: var(--primario-texto);
+}
+.barra .marca { font-weight: 700; font-size: 1.15rem; }
+.barra .marca small { display: block; font-weight: 400; font-size: 0.8rem; opacity: 0.8; }
+.barra .espacio { flex: 1; }
+.barra .dato { font-variant-numeric: tabular-nums; font-size: 0.95rem; opacity: 0.95; }
+
+.contenedor { max-width: 1100px; margin: 0 auto; padding: 24px; }
+
+.tarjeta {
+  background: var(--superficie);
+  border: 1px solid var(--borde);
+  border-radius: var(--radio);
+  box-shadow: var(--sombra);
+  padding: 24px;
+}
+
+label { display: block; font-weight: 600; margin-bottom: 6px; }
+.ayuda { color: var(--suave); font-size: 0.85rem; font-weight: 400; }
+
+input, select, textarea {
+  width: 100%;
+  font: inherit;
+  font-size: 1.1rem;
+  padding: 14px 16px;
+  border: 2px solid var(--borde);
+  border-radius: 10px;
+  background: #fff;
+  color: var(--texto);
+}
+input:focus, select:focus, textarea:focus { outline: none; border-color: var(--primario); }
+
+button {
+  font: inherit; font-weight: 600;
+  min-height: 56px; padding: 0 24px;
+  border-radius: 12px; border: 2px solid transparent;
+  cursor: pointer;
+  touch-action: manipulation;
+  transition: transform 80ms ease, background-color 120ms ease;
+}
+button:active { transform: scale(0.98); }
+button:disabled { opacity: 0.5; cursor: default; transform: none; }
+.btn-primario { background: var(--primario); color: var(--primario-texto); }
+.btn-secundario { background: transparent; color: var(--primario); border-color: var(--primario); }
+.btn-peligro { background: var(--rojo); color: #fff; }
+.btn-grande { width: 100%; min-height: 72px; font-size: 1.3rem; }
+
+.campo { margin-bottom: 20px; }
+.fila { display: flex; gap: 12px; flex-wrap: wrap; }
+.chips { display: flex; gap: 8px; flex-wrap: wrap; margin-top: 10px; }
+.chip {
+  min-height: 48px; padding: 0 18px;
+  background: #fff; color: var(--primario); border: 2px solid var(--borde);
+}
+.chip[aria-pressed="true"] { border-color: var(--primario); background: #e6f0ec; }
+
+.error {
+  background: var(--rojo-fondo); color: var(--rojo);
+  border-radius: 10px; padding: 12px 16px; font-weight: 600;
+}
+.oculto { display: none !important; }
+
+.codigo {
+  font-family: ui-monospace, "Cascadia Mono", Consolas, monospace;
+  font-weight: 700; letter-spacing: 0.25em;
+}
+
+@media (max-width: 640px) {
+  .contenedor { padding: 16px; }
+  .tarjeta { padding: 18px; }
+  .barra { padding: 12px 16px; }
+}

@@ -1,0 +1,341 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Espejo KumandAI</title>
+<style>
+  :root {
+    --negro: #050606; --panel: #121615; --panel2: #1B201F; --borde: #2A302E;
+    --dorado: #B49B62; --texto: #E3E2DC; --texto2: #AEB5B4; --alerta: #F28B82; --frio: #718D9A;
+  }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; height: 100%; background: var(--negro); color: var(--texto);
+    font: 14px/1.45 "Segoe UI", system-ui, sans-serif; }
+  button, input, textarea { font: inherit; color: inherit; }
+  header { display: flex; align-items: center; gap: 12px; padding: 10px 16px; border-bottom: 1px solid var(--borde); }
+  header h1 { margin: 0; font-size: 16px; font-weight: 600; letter-spacing: -.01em; }
+  header h1 b { color: #fff; }
+  header .serial { color: var(--texto2); font-size: 12px; margin-left: auto; }
+  main { display: grid; grid-template-columns: minmax(260px, auto) minmax(300px, 420px); gap: 20px;
+    padding: 16px; justify-content: center; height: calc(100% - 49px); }
+  @media (max-width: 760px) { main { grid-template-columns: 1fr; height: auto; } }
+
+  /* Teléfono */
+  .telefono { position: relative; height: 100%; min-height: 420px; display: flex; justify-content: center; }
+  .marco { position: relative; height: 100%; max-height: calc(100vh - 90px); aspect-ratio: 1080 / 2400;
+    border: 1px solid var(--borde); border-radius: 22px; overflow: hidden; background: #000; touch-action: none;
+    user-select: none; }
+  @media (max-width: 760px) {
+    .telefono { height: auto; min-height: 0; }
+    .marco { height: auto; max-height: none; width: min(100%, 380px); }
+    .marco img { height: auto; }
+  }
+  .marco img { width: 100%; height: 100%; object-fit: contain; display: block; pointer-events: none; }
+  .marco.inspeccionar { cursor: crosshair; outline: 2px solid var(--dorado); outline-offset: -2px; }
+  .marco.usar { cursor: pointer; }
+  .caja { position: absolute; pointer-events: none; border: 2px solid var(--dorado); border-radius: 4px;
+    background: rgb(180 155 98 / .12); display: none; }
+  .caja.elegida { border-color: #fff; background: rgb(255 255 255 / .10); box-shadow: 0 0 0 9999px rgb(0 0 0 / .35); }
+  .etiqueta { position: absolute; left: 0; top: -22px; background: var(--dorado); color: var(--negro);
+    font-size: 11px; font-weight: 600; padding: 2px 6px; border-radius: 4px; white-space: nowrap; max-width: 260px;
+    overflow: hidden; text-overflow: ellipsis; }
+  .aviso { position: absolute; inset: auto 12px 12px 12px; background: var(--panel2); border: 1px solid var(--alerta);
+    color: var(--alerta); padding: 10px 12px; border-radius: 10px; font-size: 13px; display: none; }
+
+  /* Panel lateral */
+  aside { display: flex; flex-direction: column; gap: 14px; overflow: auto; padding-right: 4px; }
+  .bloque { background: var(--panel); border: 1px solid var(--borde); border-radius: 14px; padding: 14px; }
+  .bloque h2 { margin: 0 0 10px; font-size: 12px; font-weight: 600; letter-spacing: .12em; text-transform: uppercase;
+    color: var(--dorado); }
+  .modos { display: grid; grid-template-columns: 1fr 1fr; background: var(--negro); border: 1px solid var(--borde);
+    border-radius: 10px; padding: 3px; }
+  .modos button { border: 0; background: none; padding: 8px; border-radius: 8px; cursor: pointer; color: var(--texto2); }
+  .modos button[aria-pressed="true"] { background: var(--dorado); color: var(--negro); font-weight: 600; }
+  .fila { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 10px; }
+  .btn { border: 1px solid var(--borde); background: var(--panel2); padding: 7px 12px; border-radius: 9px; cursor: pointer; }
+  .btn:hover { border-color: var(--dorado); }
+  .btn.principal { background: var(--dorado); color: var(--negro); border-color: var(--dorado); font-weight: 600; }
+  .btn:disabled { opacity: .45; cursor: default; }
+  .ayuda { color: var(--texto2); font-size: 12.5px; margin: 8px 0 0; }
+  input[type=text], textarea { width: 100%; background: var(--negro); border: 1px solid var(--borde); border-radius: 9px;
+    padding: 8px 10px; }
+  input[type=text]:focus, textarea:focus { outline: none; border-color: var(--dorado); }
+  textarea { min-height: 92px; resize: vertical; }
+  .info { display: grid; grid-template-columns: auto 1fr; gap: 3px 10px; font-size: 13px; margin-bottom: 10px; }
+  .info dt { color: var(--texto2); } .info dd { margin: 0; word-break: break-word; }
+  .info code { color: var(--dorado); font-size: 12px; }
+  .vacio { color: var(--texto2); font-size: 13px; }
+  .pedidos { display: flex; flex-direction: column; gap: 8px; }
+  .pedido { display: grid; grid-template-columns: 52px 1fr; gap: 10px; align-items: start; background: var(--panel2);
+    border-radius: 10px; padding: 8px; font-size: 13px; }
+  .pedido img { width: 52px; height: 52px; object-fit: cover; border-radius: 6px; background: #000; }
+  .pedido .estado { font-size: 11px; font-weight: 600; text-transform: uppercase; letter-spacing: .08em; color: var(--dorado); }
+  .pedido .estado.hecho { color: var(--naturaleza, #78806A); }
+  .ok { color: var(--dorado); font-size: 13px; margin-top: 8px; min-height: 1em; }
+</style>
+</head>
+<body>
+<header>
+  <h1>Kumand<b>AI</b> · espejo del emulador</h1>
+  <span class="serial" id="serial">conectando…</span>
+</header>
+<main>
+  <div class="telefono">
+    <div class="marco usar" id="marco">
+      <img id="pantalla" alt="Pantalla del emulador">
+      <div class="caja" id="caja"><span class="etiqueta" id="etiqueta"></span></div>
+      <div class="aviso" id="aviso"></div>
+    </div>
+  </div>
+
+  <aside>
+    <section class="bloque">
+      <div class="modos" role="group" aria-label="Modo">
+        <button id="bUsar" aria-pressed="true">Usar</button>
+        <button id="bInspeccionar" aria-pressed="false">Inspeccionar</button>
+      </div>
+      <p class="ayuda" id="ayudaModo"></p>
+      <div class="fila">
+        <button class="btn" data-tecla="atras">◀ Atrás</button>
+        <button class="btn" data-tecla="inicio">● Inicio</button>
+        <button class="btn" id="bAbrir">Abrir app</button>
+        <button class="btn" id="bReiniciar">Reiniciar app</button>
+        <button class="btn" id="bActualizar">↻</button>
+      </div>
+      <div class="fila">
+        <input type="text" id="tTexto" placeholder="Escribir en el campo enfocado (sin tildes)" style="flex:1">
+        <button class="btn" id="bTexto">Enviar</button>
+      </div>
+    </section>
+
+    <section class="bloque">
+      <h2>Componente</h2>
+      <div id="detalle"><p class="vacio">Pasa a «Inspeccionar» y haz clic en un botón, texto o tarjeta. También puedes arrastrar para marcar un área.</p></div>
+      <textarea id="nota" placeholder="¿Qué quieres mejorar? Ej.: más grande, en dorado, quitar el emoji, otro texto…" disabled></textarea>
+      <div class="fila">
+        <button class="btn principal" id="bEnviar" disabled>Enviar pedido a Claude</button>
+        <button class="btn" id="bLimpiar" disabled>Quitar selección</button>
+      </div>
+      <div class="ok" id="ok"></div>
+    </section>
+
+    <section class="bloque">
+      <h2>Pedidos</h2>
+      <p class="ayuda" style="margin-top:0">Quedan en <code>espejo-emulador/pedidos/</code>. Dile a Claude: «revisa los pedidos del espejo».</p>
+      <div class="pedidos" id="pedidos"></div>
+    </section>
+  </aside>
+</main>
+
+<script>
+const $ = (id) => document.getElementById(id);
+const marco = $("marco"), img = $("pantalla"), caja = $("caja"), etiqueta = $("etiqueta");
+let modo = "usar", nodos = [], elegido = null, ancho = 1080, alto = 2400, pidiendo = false, urlActual = null;
+
+// ---------- utilidades ----------
+async function api(ruta, datos) {
+  const r = await fetch(ruta, datos ? { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify(datos) } : {});
+  const j = r.headers.get("Content-Type")?.includes("json") ? await r.json() : null;
+  if (!r.ok) throw new Error(j?.error || r.statusText);
+  return j;
+}
+function avisar(msg) { const a = $("aviso"); a.textContent = msg || ""; a.style.display = msg ? "block" : "none"; }
+/** De píxeles del navegador a píxeles del teléfono. */
+function aTelefono(ev) {
+  const r = img.getBoundingClientRect();
+  // object-fit: contain → la imagen puede tener bandas; se calcula el área real.
+  const escala = Math.min(r.width / ancho, r.height / alto);
+  const ox = (r.width - ancho * escala) / 2, oy = (r.height - alto * escala) / 2;
+  return { x: Math.round((ev.clientX - r.left - ox) / escala), y: Math.round((ev.clientY - r.top - oy) / escala), escala, ox, oy };
+}
+function ponerCaja(n, clase) {
+  if (!n) { caja.style.display = "none"; return; }
+  const r = img.getBoundingClientRect(), escala = Math.min(r.width / ancho, r.height / alto);
+  const ox = (r.width - ancho * escala) / 2, oy = (r.height - alto * escala) / 2;
+  Object.assign(caja.style, { display: "block", left: ox + n.x1 * escala + "px", top: oy + n.y1 * escala + "px",
+    width: (n.x2 - n.x1) * escala + "px", height: (n.y2 - n.y1) * escala + "px" });
+  caja.className = "caja " + (clase || "");
+  etiqueta.textContent = n.area ? "Área" : (nombre(n) || n.clase || "componente");
+  etiqueta.style.top = n.y1 * escala < 24 ? "2px" : "-22px";
+}
+const dentro = (n, x, y) => x >= n.x1 && x <= n.x2 && y >= n.y1 && y <= n.y2;
+const area = (n) => (n.x2 - n.x1) * (n.y2 - n.y1);
+const textosDentro = (n) => nodos.filter((m) => m !== n && m.x1 >= n.x1 && m.y1 >= n.y1 && m.x2 <= n.x2 && m.y2 <= n.y2)
+  .map((m) => m.texto || m.descripcion).filter(Boolean);
+const nombre = (n) => n.texto || n.descripcion || textosDentro(n)[0] || "";
+/** El componente más pequeño bajo el puntero que signifique algo (texto, descripción o tocable). */
+function nodoEn(x, y) {
+  const app = nodos.filter((n) => n.paquete === "com.guardianaltura.app" || !n.paquete);
+  const bajo = (app.length ? app : nodos).filter((n) => dentro(n, x, y) && area(n) < ancho * alto * 0.9);
+  const utiles = bajo.filter((n) => n.texto || n.descripcion || n.tocable);
+  return (utiles.length ? utiles : bajo).sort((a, b) => area(a) - area(b))[0] || null;
+}
+
+// ---------- pantalla ----------
+async function refrescar() {
+  if (pidiendo) return;
+  pidiendo = true;
+  try {
+    const r = await fetch("/api/pantalla.png?t=" + Date.now(), { cache: "no-store" });
+    if (!r.ok) throw new Error((await r.json()).error);
+    const url = URL.createObjectURL(await r.blob());
+    await new Promise((ok) => { img.onload = ok; img.src = url; });
+    if (urlActual) URL.revokeObjectURL(urlActual);
+    urlActual = url; ancho = img.naturalWidth; alto = img.naturalHeight;
+    avisar("");
+  } catch (e) { avisar("Sin imagen: " + e.message); }
+  finally { pidiendo = false; }
+}
+async function bucle() {
+  if (modo === "usar" && !document.hidden) await refrescar();
+  setTimeout(bucle, 900);
+}
+async function cargarComponentes() {
+  try { nodos = await api("/api/componentes"); } catch (e) { avisar("No pude leer los componentes: " + e.message); }
+}
+
+// ---------- modos ----------
+function ponerModo(m) {
+  modo = m;
+  $("bUsar").setAttribute("aria-pressed", m === "usar");
+  $("bInspeccionar").setAttribute("aria-pressed", m === "inspeccionar");
+  marco.className = "marco " + m;
+  $("ayudaModo").textContent = m === "usar"
+    ? "Clic = tocar · arrastrar o rueda = deslizar. La imagen se actualiza sola."
+    : "La imagen queda quieta. Clic = elegir componente · arrastrar = marcar un área. Tecla I cambia de modo.";
+  if (m === "inspeccionar") { refrescar().then(cargarComponentes); }
+  else { elegir(null); ponerCaja(null); refrescar(); }
+}
+$("bUsar").onclick = () => ponerModo("usar");
+$("bInspeccionar").onclick = () => ponerModo("inspeccionar");
+document.addEventListener("keydown", (e) => {
+  if (e.key.toLowerCase() === "i" && !/INPUT|TEXTAREA/.test(document.activeElement.tagName))
+    ponerModo(modo === "usar" ? "inspeccionar" : "usar");
+});
+
+// ---------- puntero ----------
+let inicio = null;
+marco.addEventListener("pointerdown", (e) => { inicio = { ...aTelefono(e), t: Date.now() }; marco.setPointerCapture(e.pointerId); });
+marco.addEventListener("pointermove", (e) => {
+  if (modo !== "inspeccionar") return;
+  const p = aTelefono(e);
+  if (inicio && Math.hypot(p.x - inicio.x, p.y - inicio.y) > 20) {
+    ponerCaja({ area: true, x1: Math.min(inicio.x, p.x), y1: Math.min(inicio.y, p.y), x2: Math.max(inicio.x, p.x), y2: Math.max(inicio.y, p.y) });
+  } else if (!inicio && !elegido) {
+    ponerCaja(nodoEn(p.x, p.y));
+  }
+});
+marco.addEventListener("pointerleave", () => { if (modo === "inspeccionar" && !elegido && !inicio) ponerCaja(null); });
+marco.addEventListener("pointerup", async (e) => {
+  if (!inicio) return;
+  const p = aTelefono(e), d = Math.hypot(p.x - inicio.x, p.y - inicio.y), ms = Date.now() - inicio.t, a = inicio;
+  inicio = null;
+  if (modo === "inspeccionar") {
+    if (d > 20) elegir({ area: true, x1: Math.min(a.x, p.x), y1: Math.min(a.y, p.y), x2: Math.max(a.x, p.x), y2: Math.max(a.y, p.y) });
+    else elegir(nodoEn(p.x, p.y));
+    return;
+  }
+  try {
+    if (d < 12) await api("/api/tocar", { x: p.x, y: p.y });
+    else await api("/api/deslizar", { x1: a.x, y1: a.y, x2: p.x, y2: p.y, ms: Math.min(Math.max(ms, 120), 1500) });
+    setTimeout(refrescar, 250);
+  } catch (err) { avisar(err.message); }
+});
+let ruedaEspera = false;
+marco.addEventListener("wheel", async (e) => {
+  e.preventDefault();
+  if (modo !== "usar" || ruedaEspera) return;
+  ruedaEspera = true;
+  const y = Math.round(alto * 0.55), dy = Math.round(alto * 0.3) * Math.sign(e.deltaY);
+  try { await api("/api/deslizar", { x1: ancho / 2, y1: y + dy / 2, x2: ancho / 2, y2: y - dy / 2, ms: 350 }); } catch (err) { avisar(err.message); }
+  setTimeout(() => { ruedaEspera = false; refrescar(); }, 200);
+}, { passive: false });
+
+// ---------- selección ----------
+async function elegir(n) {
+  elegido = n;
+  $("nota").disabled = $("bEnviar").disabled = $("bLimpiar").disabled = !n;
+  $("ok").textContent = "";
+  if (!n) { $("detalle").innerHTML = '<p class="vacio">Haz clic en un componente o arrastra para marcar un área.</p>'; ponerCaja(null); return; }
+  ponerCaja(n, "elegida");
+  const fila = (k, v) => v ? `<dt>${k}</dt><dd>${v}</dd>` : "";
+  const esc = (s) => String(s).replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
+  const interior = n.area ? [] : textosDentro(n);
+  n.contiene = interior;
+  n.codigo = [];
+  const corta = (ruta) => ruta.replace("app-android/app/src/main/java/com/guardianaltura/app/", "");
+  const pintar = () => {
+    $("detalle").innerHTML = `<dl class="info">${n.area ? fila("Tipo", "Área marcada a mano")
+      : fila("Texto", esc(n.texto)) + fila("Descripción", esc(n.descripcion)) + fila("Contiene", esc(interior.slice(0, 4).join(" · ")))
+        + fila("Tipo", esc(n.clase) + (n.tocable ? " · tocable" : ""))}
+      ${fila("Tamaño", `${n.x2 - n.x1} × ${n.y2 - n.y1} px`)}
+      ${fila("Código", n.codigo.length ? n.codigo.map((c) => `<code title="${esc(c)}">${esc(corta(c))}</code>`).join("<br>") : (n.area ? "" : n.buscado ? "no encontrado (texto que cambia)" : "buscando…"))}</dl>`;
+  };
+  pintar();
+  if (!n.area) {
+    const t = n.texto || n.descripcion || interior[0] || "";
+    // Solo se busca en el código de KumandAI si el componente es de la app (no de Ajustes, el lanzador…).
+    const deLaApp = n.paquete === "com.guardianaltura.app";
+    try { n.codigo = t && deLaApp ? await api("/api/codigo?texto=" + encodeURIComponent(t)) : []; } catch { n.codigo = []; }
+    n.buscado = true;
+    if (elegido === n) pintar();
+  }
+  $("nota").focus();
+}
+$("bLimpiar").onclick = () => elegir(null);
+
+function recortes(n) {
+  const pad = 16, x = Math.max(0, n.x1 - pad), y = Math.max(0, n.y1 - pad);
+  const w = Math.min(ancho, n.x2 + pad) - x, h = Math.min(alto, n.y2 + pad) - y;
+  const c1 = document.createElement("canvas"); c1.width = w; c1.height = h;
+  c1.getContext("2d").drawImage(img, x, y, w, h, 0, 0, w, h);
+  const c2 = document.createElement("canvas"); c2.width = ancho; c2.height = alto;
+  const g = c2.getContext("2d"); g.drawImage(img, 0, 0);
+  g.strokeStyle = "#B49B62"; g.lineWidth = 6; g.strokeRect(n.x1, n.y1, n.x2 - n.x1, n.y2 - n.y1);
+  return { recorte: c1.toDataURL("image/png"), pantalla: c2.toDataURL("image/png") };
+}
+$("bEnviar").onclick = async () => {
+  if (!elegido) return;
+  const nota = $("nota").value.trim();
+  if (!nota) { $("nota").focus(); $("ok").textContent = "Escribe qué quieres mejorar."; return; }
+  $("bEnviar").disabled = true;
+  try {
+    const cerca = nodos.filter((m) => (m.texto || m.descripcion) && Math.abs((m.y1 + m.y2) / 2 - (elegido.y1 + elegido.y2) / 2) < 400)
+      .map((m) => m.texto || m.descripcion);
+    const r = await api("/api/pedido", { componente: elegido, nota, ancho, alto, contexto: [...new Set(cerca)], ...recortes(elegido) });
+    $("nota").value = ""; $("ok").textContent = "Pedido guardado (" + r.id + "). Puedes elegir otro componente.";
+    cargarPedidos();
+  } catch (e) { $("ok").textContent = "No se guardó: " + e.message; }
+  finally { $("bEnviar").disabled = !elegido; }
+};
+
+// ---------- pedidos ----------
+async function cargarPedidos() {
+  try {
+    const lista = await api("/api/pedidos");
+    $("pedidos").innerHTML = lista.length ? lista.map((p) => `<div class="pedido">
+        ${p.recorte ? `<img src="pedidos/${p.recorte}" alt="">` : "<span></span>"}
+        <div><div class="estado ${p.estado === "hecho" ? "hecho" : ""}">${p.estado}</div>${p.nota.replace(/</g, "&lt;")}</div></div>`).join("")
+      : '<p class="vacio">Aún no hay pedidos.</p>';
+  } catch { /* sin servidor */ }
+}
+
+// ---------- botones ----------
+document.querySelectorAll("[data-tecla]").forEach((b) => b.onclick = () => api("/api/tecla", { tecla: b.dataset.tecla }).then(() => setTimeout(refrescar, 300)).catch((e) => avisar(e.message)));
+$("bAbrir").onclick = () => api("/api/abrir-app", {}).then(() => setTimeout(refrescar, 800)).catch((e) => avisar(e.message));
+$("bReiniciar").onclick = () => api("/api/reiniciar-app", {}).then(() => setTimeout(refrescar, 800)).catch((e) => avisar(e.message));
+$("bActualizar").onclick = () => modo === "usar" ? refrescar() : refrescar().then(cargarComponentes);
+const enviarTexto = () => { const t = $("tTexto").value; if (!t) return; api("/api/texto", { texto: t }).then(() => { $("tTexto").value = ""; setTimeout(refrescar, 300); }).catch((e) => avisar(e.message)); };
+$("bTexto").onclick = enviarTexto;
+$("tTexto").addEventListener("keydown", (e) => { if (e.key === "Enter") enviarTexto(); });
+window.addEventListener("resize", () => ponerCaja(elegido, elegido ? "elegida" : ""));
+
+api("/api/estado").then((e) => $("serial").textContent = "Conectado a " + e.serial).catch((e) => { $("serial").textContent = "sin emulador"; avisar(e.message); });
+ponerModo("usar");
+cargarPedidos();
+setInterval(cargarPedidos, 8000);
+bucle();
+</script>
+</body>
+</html>

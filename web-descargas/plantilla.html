@@ -1,0 +1,149 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Guardián de altura · Descarga</title>
+<meta name="description" content="Asistente de seguridad en altura para el Parque Nacional Natural Los Nevados. Funciona sin internet.">
+<meta name="robots" content="noindex">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cpath d='M4 54 26 16l10 16 6-8 18 30z' fill='%23718D9A'/%3E%3Cpath d='m26 16 6 10-6 4-5-5z' fill='%23fff'/%3E%3C/svg%3E">
+<style>
+  /* Paleta del proyecto (docs/paleta.md). Tema oscuro siempre, como la maqueta. */
+  :root {
+    color-scheme: dark;
+    --fondo: #171A19; --tarjeta: #292E2D; --texto: #E3E2DC; --suave: #AEB5B4;
+    --frio: #718D9A; --naturaleza: #78806A; --destacado: #B49B62;
+    --borde: #353b3a; --verde: var(--destacado); --verde-claro: #212524;
+    --ambar: var(--destacado); --ambar-fondo: #2b2a24;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; background: var(--fondo); color: var(--texto);
+    font: 17px/1.55 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  }
+  a { color: var(--frio); }
+  h1 { font-family: Georgia, "Times New Roman", serif; font-weight: 500; }
+  h1 span { color: var(--destacado); }
+  .eyebrow { color: var(--suave); font-size: 12px; letter-spacing: .18em; text-transform: uppercase; margin: 0 0 4px; }
+  ul.funciones li span:first-child { color: var(--naturaleza); }
+  main { max-width: 760px; margin: 0 auto; padding: 32px 16px 48px; }
+  header { display: flex; gap: 14px; align-items: center; margin-bottom: 8px; }
+  header svg { flex: none; }
+  h1 { font-size: 30px; line-height: 1.15; margin: 0; letter-spacing: -0.01em; }
+  .sub { color: var(--suave); margin: 4px 0 24px; }
+  .tarjeta { background: var(--tarjeta); border: 1px solid var(--borde); border-radius: 16px; padding: 20px; margin-bottom: 16px; }
+  .boton {
+    display: flex; align-items: center; justify-content: center; gap: 10px; width: 100%;
+    background: var(--destacado); color: #171A19; text-decoration: none; font-weight: 650; font-size: 19px;
+    padding: 16px 20px; border-radius: 12px;
+  }
+  .boton:active { transform: translateY(1px); }
+  .meta { color: var(--suave); font-size: 14px; text-align: center; margin: 10px 0 0; word-break: break-all; }
+  h2 { font-size: 19px; margin: 0 0 10px; }
+  ul.funciones { list-style: none; padding: 0; margin: 0; display: grid; gap: 10px; }
+  ul.funciones li { display: grid; grid-template-columns: 28px 1fr; gap: 8px; }
+  ol { padding-left: 22px; margin: 0; }
+  ol li { margin-bottom: 6px; }
+  .aviso { background: var(--ambar-fondo); color: var(--texto); border-left: 4px solid var(--ambar); }
+  .aviso strong { color: var(--ambar); }
+  .ios { display: none; }
+  body.es-ios .ios { display: block; }
+  body.es-ios .android-solo { opacity: .55; }
+  .qr { display: grid; grid-template-columns: 132px 1fr; gap: 16px; align-items: center; }
+  .qr img { width: 132px; height: 132px; background: #fff; padding: 6px; border-radius: 8px; }
+  details summary { cursor: pointer; font-weight: 600; }
+  footer { color: var(--suave); font-size: 13px; margin-top: 24px; }
+  code { font-size: 14px; }
+  @media (max-width: 480px) {
+    h1 { font-size: 25px; }
+    .qr { grid-template-columns: 1fr; justify-items: center; text-align: center; }
+  }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <svg width="52" height="52" viewBox="0 0 64 64" aria-hidden="true">
+      <rect width="64" height="64" rx="14" fill="var(--tarjeta)"/>
+      <path d="M8 50 28 18l9 14 6-7 13 25z" fill="var(--frio)"/>
+      <path d="m28 18 5 8-5 3-4-4z" fill="var(--texto)"/>
+    </svg>
+    <div>
+      <p class="eyebrow">Explora · Aprende · Cuida</p>
+      <h1>Guardián de <span>altura</span></h1>
+    </div>
+  </header>
+  <p class="sub">Asistente de seguridad para el Parque Nacional Natural Los Nevados. <strong>Funciona sin internet</strong>, en modo avión.</p>
+
+  <section class="tarjeta ios aviso">
+    <strong>Estás en un iPhone.</strong> Por ahora la app es solo para Android. En el parque puedes hacer igual el registro de entrada y salida en la estación.
+  </section>
+
+  <section class="tarjeta android-solo">
+    <a class="boton" href="{{APK}}" download>
+      <svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m0 0-5-5m5 5 5-5M4 20h16" stroke="currentColor" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      Descargar para Android
+    </a>
+    <p class="meta">Versión {{VERSION}} · {{TAMANO}} · Android 8 o superior</p>
+  </section>
+
+  <section class="tarjeta">
+    <h2>Qué hace</h2>
+    <ul class="funciones">
+      <li><span>🩺</span><span><strong>Mal de altura:</strong> dile qué sientes y te dice si puedes seguir (verde), si debes bajar (amarillo) o si es una emergencia (rojo).</span></li>
+      <li><span>📍</span><span><strong>Altitud y ritmo de subida</strong> con el GPS del teléfono, sin datos móviles.</span></li>
+      <li><span>⏰</span><span><strong>Hora de regreso:</strong> escanea el QR de la entrada y te avisa cuándo empezar a bajar.</span></li>
+      <li><span>🌿</span><span><strong>Flora y fauna:</strong> toma una foto y te dice qué especie es y cómo cuidarla.</span></li>
+    </ul>
+  </section>
+
+  <section class="tarjeta">
+    <h2>Cómo instalarla</h2>
+    <ol>
+      <li>Toca <strong>Descargar para Android</strong>.</li>
+      <li>Abre el archivo descargado. Si Android avisa que es de un <em>origen desconocido</em>, toca <strong>Configuración</strong> y activa <strong>Permitir de esta fuente</strong>.</li>
+      <li>Toca <strong>Instalar</strong> y abre la app. Acepta los permisos de ubicación y cámara.</li>
+      <li><strong>Hazlo antes de salir de casa:</strong> en el páramo no hay señal.</li>
+    </ol>
+  </section>
+
+  <section class="tarjeta aviso">
+    <strong>Versión de prueba.</strong> Proyecto presentado en un hackatón; no es una app oficial de Parques Nacionales.
+    Las orientaciones no reemplazan la atención médica. En una emergencia llama al <strong>123</strong>.
+  </section>
+
+  <section class="tarjeta">
+    <div class="qr">
+      <img src="{{QR}}" alt="Código QR de esta página">
+      <div>
+        <h2>Compártela</h2>
+        <p style="margin:0">Escanea este código desde otro celular para abrir esta página.<br><code>{{URL}}</code></p>
+      </div>
+    </div>
+  </section>
+
+  <details class="tarjeta">
+    <summary>Modo completo (opcional, 2,6 GB)</summary>
+    <p>La app funciona sin esto. Con el modelo de lenguaje Gemma entiende mejor las frases libres
+      («no me duele la cabeza pero estoy muy cansado»). Necesita un teléfono con 8 GB de RAM y una computadora para copiarlo:</p>
+    <ol>
+      <li>Descarga <code>gemma-4-E2B-it.litertlm</code> de
+        <a href="https://huggingface.co/litert-community/gemma-4-E2B-it-litert-lm" rel="noopener">Hugging Face</a>.</li>
+      <li>Abre la app una vez y cópialo con el nombre <code>modelo.litertlm</code> en
+        <code>Android/data/com.guardianaltura.app/files/</code>.</li>
+    </ol>
+  </details>
+
+  <footer>
+    Fotos de entrenamiento del reconocimiento de especies: observaciones de iNaturalist con licencias Creative Commons.
+    <br>Actualizada: {{FECHA}} · SHA-256 del APK: <code>{{SHA_CORTO}}</code>
+  </footer>
+</main>
+<script>
+  // En iPhone/iPad el APK no sirve: se muestra el aviso.
+  if (/iPhone|iPad|iPod/.test(navigator.userAgent) || (navigator.platform === "MacIntel" && navigator.maxTouchPoints > 1)) {
+    document.body.classList.add("es-ios");
+  }
+</script>
+</body>
+</html>

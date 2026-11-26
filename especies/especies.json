@@ -1,0 +1,406 @@
+{
+  "version": "0.1-borrador",
+  "aviso": "Identificación aproximada hecha por el celular. Ante la duda, pregunta a un guardaparques.",
+  "consejos_generales": [
+    "No toques, no alimentes ni persigas a los animales.",
+    "No arranques plantas ni te lleves semillas.",
+    "Quédate en el sendero: el páramo tarda décadas en recuperarse."
+  ],
+  "especies": [
+    {
+      "id": "oso_andino",
+      "nombre": "Oso andino (de anteojos)",
+      "cientifico": "Tremarctos ornatus",
+      "tipo": "fauna",
+      "grupo": "mamífero",
+      "rasgos": "oso grande de pelaje negro o café oscuro con manchas claras amarillentas o blancas alrededor de los ojos, el hocico y el pecho",
+      "estado": "Vulnerable (UICN)",
+      "dato": "Es el único oso de Suramérica. Come sobre todo plantas, como el corazón de las puyas y los frailejones.",
+      "consejos": [
+        "Aléjate despacio, sin darle la espalda y sin correr.",
+        "No te acerques para la foto; avisa a un guardaparques del avistamiento."
+      ],
+      "alias": [
+        "oso andino",
+        "oso de anteojos",
+        "oso frontino",
+        "tremarctos",
+        "spectacled bear",
+        "andean bear"
+      ]
+    },
+    {
+      "id": "danta_montana",
+      "nombre": "Danta de montaña",
+      "cientifico": "Tapirus pinchaque",
+      "tipo": "fauna",
+      "grupo": "mamífero",
+      "rasgos": "mamífero robusto como un cerdo grande, pelaje lanudo negro o café oscuro, nariz alargada en forma de trompa corta, borde blanco en los labios y las orejas",
+      "estado": "En peligro (UICN)",
+      "dato": "Dispersa semillas de muchas plantas del bosque altoandino y el páramo.",
+      "consejos": [
+        "Mantén distancia y guarda silencio.",
+        "Reporta el avistamiento al guardaparques: ayuda a su monitoreo."
+      ],
+      "alias": [
+        "danta",
+        "tapir",
+        "tapirus"
+      ]
+    },
+    {
+      "id": "puma",
+      "nombre": "Puma",
+      "cientifico": "Puma concolor",
+      "tipo": "fauna",
+      "grupo": "mamífero",
+      "rasgos": "felino grande de color pardo o canela uniforme, sin manchas, cola larga con la punta oscura",
+      "estado": "Preocupación menor (UICN)",
+      "dato": "Es el mayor depredador del parque y rara vez se deja ver.",
+      "consejos": [
+        "No corras. Hazte ver grande, habla fuerte y retrocede despacio.",
+        "Mantén a los niños cerca y avisa a un guardaparques."
+      ],
+      "alias": [
+        "puma",
+        "león de montaña",
+        "cougar"
+      ]
+    },
+    {
+      "id": "venado_cola_blanca",
+      "nombre": "Venado de cola blanca",
+      "cientifico": "Odocoileus virginianus",
+      "tipo": "fauna",
+      "grupo": "mamífero",
+      "rasgos": "venado de pelaje gris pardo, parte inferior de la cola blanca, los machos con astas ramificadas",
+      "estado": "Preocupación menor (UICN); amenazado por cacería en los Andes",
+      "dato": "En el páramo es más pequeño y de pelaje más denso que en tierra caliente.",
+      "consejos": [
+        "No lo persigas ni lo alimentes."
+      ],
+      "alias": [
+        "venado",
+        "ciervo",
+        "odocoileus",
+        "deer"
+      ]
+    },
+    {
+      "id": "conejo_paramo",
+      "nombre": "Conejo de páramo",
+      "cientifico": "Sylvilagus sp.",
+      "tipo": "fauna",
+      "grupo": "mamífero",
+      "rasgos": "conejo pequeño de pelaje pardo grisáceo, orejas cortas y cola pequeña",
+      "estado": "Por confirmar",
+      "dato": "Es alimento de águilas, zorros y pumas.",
+      "consejos": [
+        "No lo alimentes: la comida humana lo enferma."
+      ],
+      "alias": [
+        "conejo",
+        "sylvilagus",
+        "rabbit"
+      ]
+    },
+    {
+      "id": "condor_andino",
+      "nombre": "Cóndor andino",
+      "cientifico": "Vultur gryphus",
+      "tipo": "fauna",
+      "grupo": "ave",
+      "rasgos": "ave enorme negra con grandes manchas blancas en las alas, collar blanco de plumas en el cuello y cabeza sin plumas; planea alto con las alas abiertas",
+      "estado": "Vulnerable (UICN); muy escaso en Colombia",
+      "dato": "Sus alas abiertas pueden medir más de 3 metros.",
+      "consejos": [
+        "Repórtalo a un guardaparques: cada avistamiento cuenta para su conservación."
+      ],
+      "alias": [
+        "cóndor",
+        "condor",
+        "vultur"
+      ]
+    },
+    {
+      "id": "aguila_paramuna",
+      "nombre": "Águila paramuna",
+      "cientifico": "Geranoaetus melanoleucus",
+      "tipo": "fauna",
+      "grupo": "ave",
+      "rasgos": "rapaz grande con dorso y pecho gris oscuro, vientre blanco y cola corta en forma de cuña",
+      "estado": "Preocupación menor (UICN)",
+      "dato": "Caza conejos y roedores del páramo planeando con el viento.",
+      "consejos": [
+        "Obsérvala de lejos; no te acerques a los nidos."
+      ],
+      "alias": [
+        "águila paramuna",
+        "águila mora",
+        "geranoaetus",
+        "black-chested buzzard-eagle"
+      ]
+    },
+    {
+      "id": "caracara_paramuno",
+      "nombre": "Caracara paramuno (curiquingue)",
+      "cientifico": "Phalcoboenus carunculatus",
+      "tipo": "fauna",
+      "grupo": "ave",
+      "rasgos": "rapaz mediana negra con el pecho rayado de blanco, cara desnuda roja o anaranjada y patas amarillas; suele caminar en el suelo",
+      "estado": "Preocupación menor (UICN)",
+      "dato": "Busca insectos y gusanos caminando entre los pajonales.",
+      "consejos": [
+        "No le ofrezcas comida."
+      ],
+      "alias": [
+        "caracara",
+        "curiquingue",
+        "phalcoboenus"
+      ]
+    },
+    {
+      "id": "periquito_nevados",
+      "nombre": "Periquito de los nevados",
+      "cientifico": "Bolborhynchus ferrugineifrons",
+      "tipo": "fauna",
+      "grupo": "ave",
+      "rasgos": "loro pequeño de color verde con una franja rojiza o café rojizo en la frente, junto al pico; anda en grupos",
+      "estado": "Vulnerable (UICN); solo vive en Colombia",
+      "dato": "Es endémico de la Cordillera Central de Colombia y depende de los frailejones.",
+      "consejos": [
+        "No te acerques a sus nidos ni hagas ruido cerca de los grupos."
+      ],
+      "alias": [
+        "periquito",
+        "perico",
+        "bolborhynchus",
+        "parakeet"
+      ]
+    },
+    {
+      "id": "chivito_nevados",
+      "nombre": "Chivito de los nevados",
+      "cientifico": "Oxypogon stuebelii",
+      "tipo": "fauna",
+      "grupo": "ave",
+      "rasgos": "colibrí de pico corto, con cresta y una barbita blanca de plumas bajo el pico en el macho; se posa en los frailejones",
+      "estado": "Amenazado; solo vive en este parque y sus alrededores (por confirmar categoría)",
+      "dato": "Es uno de los colibríes que viven más alto en el mundo.",
+      "consejos": [
+        "Obsérvalo sin flash y sin acercarte a las flores donde se alimenta."
+      ],
+      "alias": [
+        "chivito",
+        "oxypogon",
+        "helmetcrest",
+        "colibrí barbudo"
+      ]
+    },
+    {
+      "id": "pato_torrentes",
+      "nombre": "Pato de torrentes",
+      "cientifico": "Merganetta armata",
+      "tipo": "fauna",
+      "grupo": "ave",
+      "rasgos": "pato delgado que nada en ríos rápidos; el macho con cabeza blanca y rayas negras, la hembra con pecho anaranjado",
+      "estado": "Preocupación menor (UICN)",
+      "dato": "Solo vive en ríos limpios y torrentosos: es indicador de agua de buena calidad.",
+      "consejos": [
+        "No arrojes nada al agua."
+      ],
+      "alias": [
+        "pato de torrente",
+        "pato de torrentes",
+        "merganetta",
+        "torrent duck"
+      ]
+    },
+    {
+      "id": "frailejon",
+      "nombre": "Frailejón",
+      "cientifico": "Espeletia hartwegiana",
+      "tipo": "flora",
+      "grupo": "planta",
+      "rasgos": "ROSETA de hojas afelpadas y plateadas o gris verdosas en la punta de un TRONCO alto y erguido, cubierto de hojas secas que cuelgan como una falda; hojas sin espinas; flores amarillas como margaritas; suelen verse muchos juntos en el páramo",
+      "estado": "Protegida dentro del parque",
+      "dato": "Crece alrededor de 1 cm por año: un frailejón de 1 metro puede tener cerca de 100 años. Capta agua de la niebla.",
+      "consejos": [
+        "No arranques sus hojas: le sirven de abrigo contra las heladas.",
+        "No te sientes ni te recuestes sobre ellos para la foto."
+      ],
+      "alias": [
+        "frailejón",
+        "espeletia"
+      ]
+    },
+    {
+      "id": "polylepis",
+      "nombre": "Árbol de papel (colorado)",
+      "cientifico": "Polylepis sp.",
+      "tipo": "flora",
+      "grupo": "planta",
+      "rasgos": "ÁRBOL con tronco y ramas retorcidas; corteza rojiza que se pela en láminas delgadas; hojas muy pequeñas verde oscuro. No es una roseta de hojas",
+      "estado": "Bosques amenazados en los Andes",
+      "dato": "Forma los bosques que crecen más alto en el mundo.",
+      "consejos": [
+        "No despegues la corteza: protege al árbol del frío."
+      ],
+      "alias": [
+        "polylepis",
+        "colorado",
+        "árbol de papel",
+        "queñua"
+      ]
+    },
+    {
+      "id": "puya",
+      "nombre": "Puya",
+      "cientifico": "Puya sp.",
+      "tipo": "flora",
+      "grupo": "planta",
+      "rasgos": "ROSETA SIN tronco alto, pegada al suelo, de hojas duras, rígidas y angostas con ESPINAS como dientes de sierra en los bordes; a veces con una vara floral alta y gruesa en el centro",
+      "estado": "Protegida dentro del parque",
+      "dato": "El oso andino come el corazón tierno de estas plantas.",
+      "consejos": [
+        "Cuidado con las espinas de los bordes de las hojas."
+      ],
+      "alias": [
+        "puya"
+      ]
+    },
+    {
+      "id": "cojines",
+      "nombre": "Cojines del páramo",
+      "cientifico": "Distichia muscoides",
+      "tipo": "flora",
+      "grupo": "planta",
+      "rasgos": "plantas que forman almohadas o colchones verdes, compactos y brillantes, muy bajos, en zonas húmedas y encharcadas",
+      "estado": "Ecosistema frágil (turberas)",
+      "dato": "Guardan agua como una esponja y alimentan lagunas y ríos.",
+      "consejos": [
+        "No camines sobre ellos: una pisada deja huella por años."
+      ],
+      "alias": [
+        "distichia",
+        "cojín",
+        "cojines",
+        "cushion plant"
+      ]
+    },
+    {
+      "id": "pajonal",
+      "nombre": "Paja de páramo",
+      "cientifico": "Calamagrostis effusa",
+      "tipo": "flora",
+      "grupo": "planta",
+      "rasgos": "pasto en macollas o matas densas de hojas delgadas, color amarillo pajizo",
+      "estado": "Ecosistema protegido",
+      "dato": "Protege el suelo del páramo y le da refugio a pequeños animales.",
+      "consejos": [
+        "No hagas fogatas: el pajonal se quema con mucha facilidad."
+      ],
+      "alias": [
+        "calamagrostis",
+        "paja de páramo",
+        "pajonal",
+        "bunchgrass"
+      ]
+    },
+    {
+      "id": "musgo_sphagnum",
+      "nombre": "Musgo de turbera",
+      "cientifico": "Sphagnum sp.",
+      "tipo": "flora",
+      "grupo": "planta",
+      "rasgos": "musgo esponjoso y empapado, verde claro, rojizo o amarillento, que cubre el suelo húmedo",
+      "estado": "Ecosistema frágil (turberas)",
+      "dato": "Puede retener muchas veces su peso en agua.",
+      "consejos": [
+        "No lo arranques ni lo pises."
+      ],
+      "alias": [
+        "sphagnum",
+        "musgo de turbera",
+        "peat moss"
+      ]
+    },
+    {
+      "id": "palma_cera",
+      "nombre": "Palma de cera del Quindío",
+      "cientifico": "Ceroxylon quindiuense",
+      "tipo": "flora",
+      "grupo": "planta",
+      "rasgos": "palma muy alta y delgada de tronco liso blanquecino con anillos, copa pequeña de hojas en lo alto",
+      "estado": "En peligro (UICN); árbol nacional de Colombia",
+      "dato": "Puede pasar de 50 metros de altura. Crece en las zonas más bajas del parque y sus alrededores.",
+      "consejos": [
+        "No cortes sus hojas: está prohibido."
+      ],
+      "alias": [
+        "palma de cera",
+        "ceroxylon",
+        "wax palm"
+      ]
+    },
+    {
+      "id": "lupino_paramo",
+      "nombre": "Chocho de páramo (lupino)",
+      "cientifico": "Lupinus alopecuroides",
+      "tipo": "flora",
+      "grupo": "planta",
+      "rasgos": "espiga floral alta, gruesa y erguida cubierta de pelos plateados como lana, con florecitas violeta entre los pelos; en la base, roseta de hojas plateadas divididas como dedos de una mano",
+      "estado": "Protegida dentro del parque",
+      "dato": "Florece una sola vez en su vida y después muere. La lana plateada que cubre la espiga protege sus flores del frío de la noche.",
+      "consejos": [
+        "No la arranques ni cortes la espiga: ahí están sus semillas."
+      ],
+      "alias": [
+        "chocho de paramo",
+        "chocho",
+        "lupino",
+        "lupinus",
+        "altramuz",
+        "lupine"
+      ]
+    },
+    {
+      "id": "chite",
+      "nombre": "Chite",
+      "cientifico": "Hypericum sp.",
+      "tipo": "flora",
+      "grupo": "arbusto",
+      "rasgos": "arbusto bajo y ramificado de hojas pequeñísimas y angostas como agujas, con flores amarillas de cinco pétalos",
+      "estado": "Protegida dentro del parque",
+      "dato": "Es uno de los arbustos más comunes del páramo; sus hojas diminutas pierden poca agua con el sol y el viento.",
+      "consejos": [
+        "No cortes sus ramas para hacer fuego: está prohibido hacer fogatas en el parque."
+      ],
+      "alias": [
+        "chite",
+        "hypericum",
+        "hiperico",
+        "st john's wort"
+      ]
+    },
+    {
+      "id": "genciana",
+      "nombre": "Genciana de páramo",
+      "cientifico": "Gentianella sp.",
+      "tipo": "flora",
+      "grupo": "planta",
+      "rasgos": "planta pequeña pegada al suelo con flores en forma de copa o campana, moradas o violeta",
+      "estado": "Protegida dentro del parque",
+      "dato": "Sus flores se cierran cuando se nubla o empieza a hacer frío, y se abren de nuevo con el sol.",
+      "consejos": [
+        "Mira dónde pisas: es tan pequeña que se pisa sin querer fuera del sendero."
+      ],
+      "alias": [
+        "genciana",
+        "gentianella",
+        "gentiana",
+        "gentian"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,96 @@
+{
+ "_nota": "Lo que la app dice en voz alta al identificar una foto: una toma por especie y variante. 'intro' + 'cuerpo' cuando la app está segura; 'dudoso' + 'cuerpo' cuando la tarjeta dice 'Posiblemente'. Frases conectadas, sin etiquetas ni dos puntos, números en palabras y sin palabras con género para quien habla (la voz puede cambiar). Los datos deben decir lo mismo que especies.json.",
+ "no_reconozco": "Esta no la tengo en mi catálogo. Puede ser una especie que aún no conozco; pregúntale a un guardaparques y cuéntale dónde la viste.",
+ "especies": {
+  "oso_andino": {
+   "intro": "Es un oso andino, también llamado oso de anteojos.",
+   "dudoso": "Parece un oso andino, aunque no tengo total certeza.",
+   "cuerpo": "Es el único oso de Suramérica, y aunque es grande, come sobre todo plantas, como el corazón de las puyas y de los frailejones. Si lo ves, aléjate despacio, sin darle la espalda y sin correr."
+  },
+  "danta_montana": {
+   "intro": "Es una danta de montaña.",
+   "dudoso": "Parece una danta de montaña, aunque no tengo total certeza.",
+   "cuerpo": "Recorre el bosque altoandino y el páramo regando semillas de muchas plantas, así que ayuda a que el bosque crezca. Mantén la distancia y guarda silencio para no asustarla."
+  },
+  "puma": {
+   "intro": "Es un puma.",
+   "dudoso": "Parece un puma, aunque no tengo total certeza.",
+   "cuerpo": "Es el mayor depredador del parque y casi nunca se deja ver. Si te lo encuentras no corras; hazte ver grande, habla fuerte y retrocede despacio."
+  },
+  "venado_cola_blanca": {
+   "intro": "Es un venado de cola blanca.",
+   "dudoso": "Parece un venado de cola blanca, aunque no tengo total certeza.",
+   "cuerpo": "Aquí en el páramo es más pequeño y tiene el pelaje más denso que en tierra caliente, y así aguanta el frío. Por favor no lo persigas ni le des comida."
+  },
+  "conejo_paramo": {
+   "intro": "Es un conejo de páramo.",
+   "dudoso": "Parece un conejo de páramo, aunque no tengo total certeza.",
+   "cuerpo": "Es pequeño pero muy importante, porque de él se alimentan águilas, zorros y pumas. No le des comida, porque la comida humana lo enferma."
+  },
+  "condor_andino": {
+   "intro": "Es un cóndor andino.",
+   "dudoso": "Parece un cóndor andino, aunque no tengo total certeza.",
+   "cuerpo": "Con las alas abiertas puede medir más de tres metros, y en Colombia quedan muy pocos. Si lo ves, cuéntale a un guardaparques, porque cada avistamiento cuenta para su conservación."
+  },
+  "aguila_paramuna": {
+   "intro": "Es un águila paramuna.",
+   "dudoso": "Parece un águila paramuna, aunque no tengo total certeza.",
+   "cuerpo": "Caza conejos y roedores del páramo planeando con el viento, casi sin mover las alas. Obsérvala de lejos y no te acerques a los nidos."
+  },
+  "caracara_paramuno": {
+   "intro": "Es un caracara paramuno, al que también llaman curiquingue.",
+   "dudoso": "Parece un caracara paramuno, aunque no tengo total certeza.",
+   "cuerpo": "Camina entre los pajonales buscando insectos y gusanos, como si estuviera de paseo. Por favor no le ofrezcas comida."
+  },
+  "periquito_nevados": {
+   "intro": "Es un periquito de los nevados.",
+   "dudoso": "Parece un periquito de los nevados, aunque no tengo total certeza.",
+   "cuerpo": "Solo existe en la Cordillera Central de Colombia y depende de los frailejones para vivir. No te acerques a sus nidos ni hagas ruido cerca de los grupos."
+  },
+  "chivito_nevados": {
+   "intro": "Es un chivito de los nevados, un colibrí.",
+   "dudoso": "Parece un chivito de los nevados, aunque no tengo total certeza.",
+   "cuerpo": "Es uno de los colibríes que viven más alto en el mundo. Obsérvalo sin flash y sin acercarte a las flores donde se alimenta."
+  },
+  "pato_torrentes": {
+   "intro": "Es un pato de torrentes.",
+   "dudoso": "Parece un pato de torrentes, aunque no tengo total certeza.",
+   "cuerpo": "Solo vive en ríos limpios y torrentosos, así que si lo ves aquí, el agua es de buena calidad. Ayuda a que siga así y no arrojes nada al agua."
+  },
+  "frailejon": {
+   "intro": "Es un frailejón.",
+   "dudoso": "Parece un frailejón, aunque no tengo total certeza.",
+   "cuerpo": "Crece apenas un centímetro al año, así que uno de un metro puede tener cerca de cien años, y además atrapa el agua de la niebla. Por eso no hay que arrancarle las hojas, que son su abrigo contra las heladas."
+  },
+  "polylepis": {
+   "intro": "Es un árbol de papel, que también se llama colorado.",
+   "dudoso": "Parece un árbol de papel, aunque no tengo total certeza.",
+   "cuerpo": "Forma los bosques que crecen más alto en el mundo, y su corteza en láminas lo protege del frío. Por eso no hay que despegarla."
+  },
+  "puya": {
+   "intro": "Es una puya.",
+   "dudoso": "Parece una puya, aunque no tengo total certeza.",
+   "cuerpo": "El oso andino viene a comerse el corazón tierno de estas plantas. Ten cuidado con las espinas que tiene en los bordes de las hojas."
+  },
+  "cojines": {
+   "intro": "Son cojines del páramo.",
+   "dudoso": "Parecen cojines del páramo, aunque no tengo total certeza.",
+   "cuerpo": "Guardan agua como una esponja y con ella alimentan lagunas y ríos. No camines sobre ellos, porque una sola pisada deja huella por años."
+  },
+  "pajonal": {
+   "intro": "Es paja de páramo, la que forma los pajonales.",
+   "dudoso": "Parece paja de páramo, aunque no tengo total certeza.",
+   "cuerpo": "Parece sencilla, pero protege el suelo del páramo y le da refugio a pequeños animales. Nunca hagas fogatas aquí, porque el pajonal se quema con mucha facilidad."
+  },
+  "musgo_sphagnum": {
+   "intro": "Es musgo de turbera.",
+   "dudoso": "Parece musgo de turbera, aunque no tengo total certeza.",
+   "cuerpo": "Puede guardar muchas veces su propio peso en agua, por eso es tan importante para el páramo. No lo arranques ni lo pises."
+  },
+  "palma_cera": {
+   "intro": "Es una palma de cera del Quindío, el árbol nacional de Colombia.",
+   "dudoso": "Parece una palma de cera, aunque no tengo total certeza.",
+   "cuerpo": "Puede pasar de cincuenta metros de altura y crece en las zonas más bajas del parque y sus alrededores. Cortar sus hojas está prohibido."
+  }
+ }
+}

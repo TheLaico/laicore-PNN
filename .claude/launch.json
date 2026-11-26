@@ -1,0 +1,37 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "estacion",
+      "runtimeExecutable": "C:\\Users\\rbx56\\OneDrive\\Desktop\\WORK\\HAKATHON\\PNN-NEVADOS\\estacion\\.venv\\Scripts\\python.exe",
+      "runtimeArgs": [
+        "-m",
+        "uvicorn",
+        "--app-dir",
+        "C:\\Users\\rbx56\\OneDrive\\Desktop\\WORK\\HAKATHON\\PNN-NEVADOS\\estacion",
+        "backend.main:app",
+        "--port",
+        "8000"
+      ],
+      "port": 8000
+    },
+    {
+      "name": "web-descargas",
+      "runtimeExecutable": "python",
+      "runtimeArgs": [
+        "C:\\Users\\rbx56\\OneDrive\\Desktop\\WORK\\HAKATHON\\PNN-NEVADOS\\web-descargas\\servir.py",
+        "8090"
+      ],
+      "port": 8090
+    },
+    {
+      "name": "espejo-emulador",
+      "runtimeExecutable": "python",
+      "runtimeArgs": [
+        "C:\\Users\\rbx56\\OneDrive\\Desktop\\WORK\\HAKATHON\\PNN-NEVADOS\\espejo-emulador\\servidor.py",
+        "8765"
+      ],
+      "port": 8765
+    }
+  ]
+}

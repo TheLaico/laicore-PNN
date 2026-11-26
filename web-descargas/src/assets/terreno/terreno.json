@@ -1,0 +1,51 @@
+{
+  "fuente": "Terrain Tiles (AWS Open Data, Mapzen/Tilezen; SRTM y otros)",
+  "recorte": {
+    "sur": 4.6,
+    "norte": 4.98,
+    "oeste": -75.53,
+    "este": -75.15
+  },
+  "ancho_km": 42.15,
+  "alto_km": 42.02,
+  "altura_min": 1625,
+  "altura_max": 5285,
+  "picos": [
+    {
+      "nombre": "Nevado del Ruiz",
+      "u": 0.5424,
+      "v": 0.2256,
+      "altura": 5285
+    },
+    {
+      "nombre": "Nevado de Santa Isabel",
+      "u": 0.4329,
+      "v": 0.4263,
+      "altura": 4945
+    },
+    {
+      "nombre": "Nevado del Tolima",
+      "u": 0.5254,
+      "v": 0.8449,
+      "altura": 5215
+    },
+    {
+      "nombre": "Laguna del Otún",
+      "u": 0.3103,
+      "v": 0.5189,
+      "altura": 3911
+    }
+  ],
+  "lagos": [
+    {
+      "nombre": "Laguna del Otún",
+      "nivel": 3911,
+      "pixeles": 390
+    }
+  ],
+  "color_agua": [
+    38,
+    120,
+    168
+  ]
+}

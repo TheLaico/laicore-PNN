@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Paleta de KumandAI, la misma de la web de descargas (web-descargas/src/estilos/tokens.css). -->
+<resources>
+    <color name="kumandai_negro">#050606</color>
+    <color name="kumandai_dorado">#B49B62</color>
+</resources>

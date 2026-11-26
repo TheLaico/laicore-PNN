@@ -1,0 +1,2 @@
+elevenlabs api key 
+sk_b0fbe3bc504713acf33d32ba1ed1fe88cb8acd6c7390ee3d

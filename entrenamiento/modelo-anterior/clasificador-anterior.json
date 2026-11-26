@@ -1,0 +1,27 @@
+{
+  "clases": [
+    "oso_andino",
+    "danta_montana",
+    "puma",
+    "venado_cola_blanca",
+    "conejo_paramo",
+    "condor_andino",
+    "aguila_paramuna",
+    "caracara_paramuno",
+    "periquito_nevados",
+    "chivito_nevados",
+    "pato_torrentes",
+    "frailejon",
+    "polylepis",
+    "puya",
+    "cojines",
+    "pajonal",
+    "musgo_sphagnum",
+    "palma_cera",
+    "otro"
+  ],
+  "tam": 224,
+  "entrada": "RGB 0..1, NCHW",
+  "validacion": 0.8472,
+  "modelo": "MobileNetV3-Large (ImageNet) ajustado con fotos de iNaturalist"
+}

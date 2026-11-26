@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "estado": "borrador",
+  "revisado_por": null,
+  "sintomas": [
+    {"id": "dolor_cabeza", "nombre": "Dolor de cabeza", "pregunta": "¿Te duele la cabeza?", "sinonimos": ["cabeza", "jaqueca", "migraña", "cefalea"]},
+    {"id": "mareo", "nombre": "Mareo", "pregunta": "¿Te sientes mareado o con vértigo?", "sinonimos": ["mareado", "vértigo", "da vueltas"]},
+    {"id": "nauseas", "nombre": "Náuseas", "pregunta": "¿Tienes ganas de vomitar?", "sinonimos": ["asco", "estómago revuelto", "ganas de vomitar"]},
+    {"id": "vomito", "nombre": "Vómito", "pregunta": "¿Has vomitado?", "sinonimos": ["vomité", "devolví"]},
+    {"id": "falta_apetito", "nombre": "Falta de apetito", "pregunta": "¿Se te quitó el hambre?", "sinonimos": ["no tengo hambre", "sin apetito"]},
+    {"id": "fatiga", "nombre": "Cansancio inusual", "pregunta": "¿Estás mucho más cansado de lo normal?", "sinonimos": ["agotado", "sin fuerzas", "débil"]},
+    {"id": "falta_aire_esfuerzo", "nombre": "Falta de aire al caminar", "pregunta": "¿Te falta el aire al caminar o subir?", "sinonimos": ["me ahogo subiendo", "jadeo"]},
+    {"id": "falta_aire_reposo", "nombre": "Falta de aire en reposo", "pregunta": "¿Te falta el aire incluso estando quieto?", "sinonimos": ["no puedo respirar", "me ahogo sentado"]},
+    {"id": "tos_persistente", "nombre": "Tos persistente", "pregunta": "¿Tienes tos que no se quita?", "sinonimos": ["tos seca", "tosiendo"]},
+    {"id": "tos_espuma", "nombre": "Tos con flema rosada o espumosa", "pregunta": "¿La tos trae flema rosada o con espuma?", "sinonimos": ["flema rosada", "espuma", "sangre al toser"]},
+    {"id": "labios_azules", "nombre": "Labios o uñas azules", "pregunta": "¿Tienes los labios o las uñas morados o azules?", "sinonimos": ["labios morados", "cianosis"]},
+    {"id": "dolor_pecho", "nombre": "Dolor u opresión en el pecho", "pregunta": "¿Sientes dolor o presión en el pecho?", "sinonimos": ["opresión", "pecho apretado"]},
+    {"id": "confusion", "nombre": "Confusión", "pregunta": "¿La persona está confundida, desorientada o dice cosas sin sentido?", "sinonimos": ["desorientado", "no sabe dónde está", "incoherente"]},
+    {"id": "dificultad_caminar", "nombre": "No puede caminar en línea recta", "pregunta": "¿Le cuesta caminar en línea recta o pierde el equilibrio?", "sinonimos": ["tambalea", "pierde el equilibrio", "camina como borracho"]},
+    {"id": "somnolencia_extrema", "nombre": "Somnolencia extrema", "pregunta": "¿Está tan somnoliento que cuesta despertarlo?", "sinonimos": ["no despierta", "muy dormido"]},
+    {"id": "convulsion", "nombre": "Convulsión", "pregunta": "¿Ha tenido una convulsión?", "sinonimos": ["ataque", "temblores fuertes sin control"]},
+    {"id": "desmayo", "nombre": "Desmayo", "pregunta": "¿Se desmayó o perdió el conocimiento?", "sinonimos": ["se desmayó", "perdió el sentido", "no responde"]},
+    {"id": "temblor", "nombre": "Escalofríos o temblor por frío", "pregunta": "¿Estás temblando de frío sin parar?", "sinonimos": ["tiritando", "escalofríos", "mucho frío"]},
+    {"id": "temblor_dejo", "nombre": "Dejó de temblar pero sigue con mucho frío", "pregunta": "¿Estaba temblando de frío y dejó de temblar, pero sigue helado?", "sinonimos": ["ya no tiembla", "dejó de tiritar"]},
+    {"id": "entumecimiento", "nombre": "Dedos entumecidos u hormigueo", "pregunta": "¿Tienes los dedos de las manos o los pies entumecidos o con hormigueo?", "sinonimos": ["hormigueo", "no siento los dedos", "dedos dormidos"]},
+    {"id": "piel_blanca_dura", "nombre": "Piel blanca, dura o sin sensibilidad", "pregunta": "¿Alguna parte de la piel está blanca, dura o sin sensibilidad?", "sinonimos": ["piel dura", "piel blanca", "congelado"]},
+    {"id": "sed_intensa", "nombre": "Sed intensa", "pregunta": "¿Tienes mucha sed?", "sinonimos": ["mucha sed", "sediento"]},
+    {"id": "boca_seca", "nombre": "Boca seca", "pregunta": "¿Tienes la boca o los labios muy secos?", "sinonimos": ["labios secos", "boca reseca"]},
+    {"id": "orina_oscura", "nombre": "Orina oscura o escasa", "pregunta": "¿Tu orina es oscura o casi no orinas?", "sinonimos": ["orina amarilla oscura", "no orino"]}
+  ]
+}
